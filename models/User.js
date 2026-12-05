@@ -35,5 +35,6 @@ const userSchema = new Schema({
     }
 }, { timestamps: true });
 
+userSchema.index({ updatedAt: 1, _id: 1 });
 const User = mongoose.model('User', userSchema);
 module.exports = User;

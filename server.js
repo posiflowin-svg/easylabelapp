@@ -50,6 +50,7 @@ db.once('open', () => {
 });
 
 const app = express();
+app.get('/api/crm/registered-users', require('./controllers/CrmRegisteredUsersController'));
 app.disable('x-powered-by');
 app.use((req,res,next)=>{res.set('X-Content-Type-Options','nosniff');res.set('Referrer-Policy','strict-origin-when-cross-origin');res.set('X-Frame-Options','DENY');next();});
 // Render terminates HTTPS at its reverse proxy. Trust its forwarded protocol
