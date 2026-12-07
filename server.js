@@ -97,6 +97,8 @@ app.get('/coupons', adminSecurity.adminPage, (req, res) => {
     res.render('coupon');
 });
 
+app.get('/warranty-users', adminSecurity.adminPage, (req,res)=>res.render('warranty-users'));
+app.use('/api/warranty', require('./routes/warranty'));
 app.get('/users', adminSecurity.adminPage, (req, res) => {
     res.render('users');
 });
