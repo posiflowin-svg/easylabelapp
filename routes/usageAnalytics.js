@@ -3,8 +3,35 @@ const router = express.Router();
 const c = require('../controllers/UsageAnalyticsController');
 const cache = require('../middleware/usageCache');
 const admin = require('../middleware/adminSecurity').requireAdmin;
+function filterGroups(snap, query) {
+ const group=String(query.group||'').toUpperCase();
+ const q=String(query.customer||'').trim().toLowerCase();
+ return snap.rows.filter(r=>(!group||r.group===group)&&(!q||[r.name,r.mobile,r.email].some(v=>String(v||'').toLowerCase().includes(q))));
+}
 router.get('/groups', admin, async (req,res) => {
- try { const snap=await require('../services/usageGroups').get(); const group=String(req.query.group||''); const q=String(req.query.customer||'').trim().toLowerCase(); const page=Math.max(1,Math.min(100000,parseInt(req.query.page,10)||1)); const rows=snap.rows.filter(r=>(!group||r.group===group)&&(!q||[r.name,r.mobile,r.email].some(v=>String(v||'').toLowerCase().includes(q)))); res.json({success:true,counts:snap.counts,updatedAt:snap.updatedAt,from:snap.from,total:rows.length,page,rows:rows.slice((page-1)*100,page*100)}); } catch(e){console.error(e);res.status(503).json({success:false,message:'Usage groups temporarily unavailable'});}
+ try { const snap=await require('../services/usageGroups').get(); const page=Math.max(1,Math.min(100000,parseInt(req.query.page,10)||1)); const rows=filterGroups(snap,req.query); res.json({success:true,counts:snap.counts,updatedAt:snap.updatedAt,from:snap.from,total:rows.length,page,rows:rows.slice((page-1)*100,page*100)}); } catch(e){console.error(e);res.status(503).json({success:false,message:'Usage groups temporarily unavailable'});}
+});
+router.get('/groups/export', admin, async (req,res) => {
+ try {
+  const group=String(req.query.group||'').toUpperCase();
+  if(group&&!['A','B','C','D'].includes(group))return res.status(400).json({success:false,message:'Invalid group'});
+  const snap=await require('../services/usageGroups').get();
+  const rows=filterGroups(snap,req.query);
+  const ExcelJS=require('exceljs');
+  const workbook=new ExcelJS.Workbook();
+  const sheet=workbook.addWorksheet('Customer Usage',{views:[{state:'frozen',ySplit:1}]});
+  sheet.columns=[{header:'Customer',key:'name',width:32},{header:'Mobile',key:'mobile',width:20},{header:'Email',key:'email',width:35},{header:'12-month labels',key:'labels',width:20},{header:'Group',key:'group',width:12},{header:'Last activity (IST)',key:'activity',width:25}];
+  const dateFormat=new Intl.DateTimeFormat('en-IN',{timeZone:'Asia/Kolkata',dateStyle:'short',timeStyle:'medium'});
+  for(const r of rows)sheet.addRow({name:String(r.name||'Unknown'),mobile:String(r.mobile||''),email:String(r.email||''),labels:Number(r.labels||0),group:r.group,activity:r.lastActivity?dateFormat.format(new Date(r.lastActivity)):''});
+  sheet.getRow(1).font={bold:true,color:{argb:'FFFFFFFF'}};
+  sheet.getRow(1).fill={type:'pattern',pattern:'solid',fgColor:{argb:'FF293F55'}};
+  sheet.getColumn('labels').numFmt='#,##0';
+  sheet.autoFilter='A1:F1';
+  const buffer=await workbook.xlsx.writeBuffer();
+  res.set('Content-Type','application/vnd.openxmlformats-officedocument.spreadsheetml.sheet');
+  res.attachment(`EasyLabel-Usage-${group?'Group-'+group:'All-Groups'}-${new Date().toISOString().slice(0,10)}.xlsx`);
+  res.send(Buffer.from(buffer));
+ }catch(e){console.error('Usage export:',e);if(!res.headersSent)res.status(503).json({success:false,message:'Excel export temporarily unavailable'});}
 });
 // Shared-key endpoint for CRM background synchronization.
 router.post('/crm/usage-groups', async (req,res)=>{
