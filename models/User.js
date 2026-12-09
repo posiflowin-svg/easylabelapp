@@ -13,6 +13,12 @@ const userSchema = new Schema({
     phone: {
         type: String
     },
+    whatsappMarketing: {
+        optedIn: { type: Boolean, default: false },
+        phone: String,
+        recordedAt: Date,
+        noticeVersion: String
+    },
     password: {
         type: String
     },

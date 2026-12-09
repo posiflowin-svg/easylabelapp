@@ -7,6 +7,27 @@ const Product=require('../models/Product');
 const PromoCampaign=require('../models/PromoCampaign');
 const router=express.Router();
 router.use(auth);
+const User=require('../models/User');
+const {VERSION,NOTICE,eligible}=require('../utils/whatsappMarketing');
+router.get('/whatsapp-consent',async(req,res)=>{
+ try {
+  const user=await User.findById(req.authUserId).select('phone whatsappMarketing').lean();
+  if(!user)return res.sendStatus(404);
+  res.json({success:true,optedIn:eligible(user),phone:user.phone,notice:NOTICE,noticeVersion:VERSION});
+ }catch(e){res.sendStatus(500);}
+});
+router.put('/whatsapp-consent',async(req,res)=>{
+ try {
+  const {optedIn,noticeVersion,phone}=req.body||{};
+  if(typeof optedIn!=='boolean'||(optedIn&&(noticeVersion!==VERSION||typeof phone!=='string')))return res.sendStatus(400);
+  const user=await User.findById(req.authUserId).select('phone').lean();
+  if(!user)return res.sendStatus(404);
+  if(optedIn&&(!/^[6-9]\d{9}$/.test(user.phone||'')||phone!==user.phone))return res.sendStatus(409);
+  const result=await User.updateOne({_id:user._id,phone:user.phone},{$set:{whatsappMarketing:{optedIn,phone:user.phone,recordedAt:new Date(),noticeVersion:VERSION}}});
+  if(!result.matchedCount)return res.sendStatus(409);
+  res.json({success:true,optedIn});
+ }catch(e){res.sendStatus(500);}
+});
 router.get('/consent',async(req,res)=>{
  try {const row=await Consent.findOne({userId:req.authUserId}).lean();res.json({success:true,push:row?.push===true,banner:row?.banner===true});}
  catch(e){res.status(500).json({success:false,message:'Unable to read preferences'});}
