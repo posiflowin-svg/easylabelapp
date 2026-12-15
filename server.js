@@ -193,6 +193,7 @@ app.use('/api/premium', PremiumRoute);
 app.use('/api/billing/google', BillingRoute);
 app.use('/api/notifications', NotificationsApiRoute);
 app.use('/api/ai', AIRoute);
+app.use('/api/ai/menu-import', require('./routes/menuImport'));
 app.use('/api/borders', BorderRoute);
 app.use('/api/icon-library', IconLibraryRoute);
 app.use('/api/usage', UsageAnalyticsRoute);
