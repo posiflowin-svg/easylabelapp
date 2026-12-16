@@ -1,0 +1,20 @@
+const User=require('../models/User');
+const Usage=require('../models/UsageEvent');
+const Subscription=require('../models/UserSubscription');
+const Payment=require('../models/PaymentTransaction');
+const AI=require('../models/AIUsage');
+const Warranty=require('../models/WarrantyRegistration');
+const Enquiry=require('../models/PosEnquiry');
+exports.summary=async(req,res)=>{
+ const days=[7,30,90].includes(Number(req.query.days))?Number(req.query.days):30;
+ const now=new Date(), offset=19800000, day=86400000;
+ const today=new Date(Math.floor((now.getTime()+offset)/day)*day-offset);
+ const from=new Date(today.getTime()-(days-1)*day);
+ const range={ $gte:from,$lte:now };
+ const count=(model,filter)=>model.countDocuments(filter).maxTimeMS(10000);
+ const agg=(model,pipeline)=>model.aggregate(pipeline).option({maxTimeMS:10000});
+ const jobs={total:count(User,{}),today:count(User,{createdAt:{$gte:today,$lte:now}}),registrations:count(User,{createdAt:range}),premium:agg(Subscription,[{$match:{status:'active',expiryDate:{$gt:now},startDate:{$lte:now}}},{$group:{_id:'$userId'}},{$count:'value'}]),revenue:agg(Payment,[{$match:{status:'paid',currency:'INR',paidAt:range}},{$group:{_id:null,value:{$sum:'$amount'}}}]),ai:count(AI,{createdAt:range}),warranty:count(Warranty,{registeredAt:range}),enquiries:count(Enquiry,{createdAt:range}),bills:count(Usage,{eventType:'BILL_PRINT',occurredAt:range}),labels:count(Usage,{eventType:'LABEL_PRINT',occurredAt:range}),active:agg(Usage,[{$match:{occurredAt:range,customerId:{$exists:true,$nin:['',null]}}},{$group:{_id:'$customerId'}},{$count:'value'}]),growth:agg(User,[{$match:{createdAt:range}},{$group:{_id:{$dateToString:{format:'%Y-%m-%d',date:'$createdAt',timezone:'Asia/Kolkata'}},value:{$sum:1}}},{$sort:{_id:1}}]),printers:agg(Usage,[{$match:{occurredAt:range,eventType:{$in:['LABEL_PRINT','BILL_PRINT']},printerModelNormalized:{$exists:true,$nin:['',null]}}},{$group:{_id:'$printerModelNormalized',value:{$sum:1}}},{$sort:{value:-1}},{$limit:5}])};
+ const keys=Object.keys(jobs), results=await Promise.allSettled(Object.values(jobs));
+ const data={}; keys.forEach((k,i)=>{const r=results[i];data[k]=r.status==='fulfilled'?(Array.isArray(r.value)&&!['growth','printers'].includes(k)?r.value[0]?.value||0:r.value):null;});
+ res.json({days,from:from.toISOString(),data});
+};

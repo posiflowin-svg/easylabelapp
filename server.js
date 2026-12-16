@@ -91,6 +91,8 @@ app.get('/', adminSecurity.adminPage, (req, res) => {
     res.render('index');
 });
 
+app.get('/api/admin/overview', adminSecurity.requireAdmin, require('./controllers/AdminOverviewController').summary);
+
 app.get('/orderspage', adminSecurity.adminPage, (req, res) => {
     res.render('orders');
 });
