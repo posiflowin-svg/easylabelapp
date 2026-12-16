@@ -1,0 +1,251 @@
+package,product_id,product_name,category,image_filename
+Supermarket,demo-0-p0,Rice,Grocery,demo-0-p0.webp
+Supermarket,demo-0-p2,Flour,Grocery,demo-0-p2.webp
+Supermarket,demo-0-p4,Lentils,Grocery,demo-0-p4.webp
+Supermarket,demo-0-p6,Oats,Grocery,demo-0-p6.webp
+Supermarket,demo-0-p8,Pasta,Grocery,demo-0-p8.webp
+Supermarket,demo-0-p10,Milk,Dairy,demo-0-p10.webp
+Supermarket,demo-0-p12,Curd,Dairy,demo-0-p12.webp
+Supermarket,demo-0-p14,Butter,Dairy,demo-0-p14.webp
+Supermarket,demo-0-p16,Cheese,Dairy,demo-0-p16.webp
+Supermarket,demo-0-p18,Paneer,Dairy,demo-0-p18.webp
+Supermarket,demo-0-p20,Chips,Snacks,demo-0-p20.webp
+Supermarket,demo-0-p22,Biscuits,Snacks,demo-0-p22.webp
+Supermarket,demo-0-p24,Crackers,Snacks,demo-0-p24.webp
+Supermarket,demo-0-p26,Popcorn,Snacks,demo-0-p26.webp
+Supermarket,demo-0-p28,Namkeen,Snacks,demo-0-p28.webp
+Supermarket,demo-0-p30,Juice,Beverages,demo-0-p30.webp
+Supermarket,demo-0-p32,Tea,Beverages,demo-0-p32.webp
+Supermarket,demo-0-p34,Coffee,Beverages,demo-0-p34.webp
+Supermarket,demo-0-p36,Soda,Beverages,demo-0-p36.webp
+Supermarket,demo-0-p38,Water,Beverages,demo-0-p38.webp
+Supermarket,demo-0-p40,Oil,Essentials,demo-0-p40.webp
+Supermarket,demo-0-p42,Ghee,Essentials,demo-0-p42.webp
+Supermarket,demo-0-p44,Salt,Essentials,demo-0-p44.webp
+Supermarket,demo-0-p46,Sugar,Essentials,demo-0-p46.webp
+Supermarket,demo-0-p48,Spices,Essentials,demo-0-p48.webp
+Clothing & Fashion,demo-1-p0,T Shirt,Tops,demo-1-p0.webp
+Clothing & Fashion,demo-1-p2,Shirt,Tops,demo-1-p2.webp
+Clothing & Fashion,demo-1-p4,Polo,Tops,demo-1-p4.webp
+Clothing & Fashion,demo-1-p6,Top,Tops,demo-1-p6.webp
+Clothing & Fashion,demo-1-p8,Tunic,Tops,demo-1-p8.webp
+Clothing & Fashion,demo-1-p10,Jeans,Bottoms,demo-1-p10.webp
+Clothing & Fashion,demo-1-p12,Trousers,Bottoms,demo-1-p12.webp
+Clothing & Fashion,demo-1-p14,Shorts,Bottoms,demo-1-p14.webp
+Clothing & Fashion,demo-1-p16,Skirt,Bottoms,demo-1-p16.webp
+Clothing & Fashion,demo-1-p18,Leggings,Bottoms,demo-1-p18.webp
+Clothing & Fashion,demo-1-p20,Kurta,Traditional,demo-1-p20.webp
+Clothing & Fashion,demo-1-p22,Saree,Traditional,demo-1-p22.webp
+Clothing & Fashion,demo-1-p24,Dress,Traditional,demo-1-p24.webp
+Clothing & Fashion,demo-1-p26,Jacket,Traditional,demo-1-p26.webp
+Clothing & Fashion,demo-1-p28,Sweater,Traditional,demo-1-p28.webp
+Clothing & Fashion,demo-1-p30,Belt,Accessories,demo-1-p30.webp
+Clothing & Fashion,demo-1-p32,Cap,Accessories,demo-1-p32.webp
+Clothing & Fashion,demo-1-p34,Scarf,Accessories,demo-1-p34.webp
+Clothing & Fashion,demo-1-p36,Socks,Accessories,demo-1-p36.webp
+Clothing & Fashion,demo-1-p38,Wallet,Accessories,demo-1-p38.webp
+Electronics & Mobile,demo-2-p0,USB Cable,Charging,demo-2-p0.webp
+Electronics & Mobile,demo-2-p2,Charger,Charging,demo-2-p2.webp
+Electronics & Mobile,demo-2-p4,Power Bank,Charging,demo-2-p4.webp
+Electronics & Mobile,demo-2-p6,Adapter,Charging,demo-2-p6.webp
+Electronics & Mobile,demo-2-p8,Hub,Charging,demo-2-p8.webp
+Electronics & Mobile,demo-2-p10,Earphones,Audio,demo-2-p10.webp
+Electronics & Mobile,demo-2-p12,Headphones,Audio,demo-2-p12.webp
+Electronics & Mobile,demo-2-p14,Speaker,Audio,demo-2-p14.webp
+Electronics & Mobile,demo-2-p16,Microphone,Audio,demo-2-p16.webp
+Electronics & Mobile,demo-2-p18,Soundbar,Audio,demo-2-p18.webp
+Electronics & Mobile,demo-2-p20,Mouse,Computer,demo-2-p20.webp
+Electronics & Mobile,demo-2-p22,Keyboard,Computer,demo-2-p22.webp
+Electronics & Mobile,demo-2-p24,Webcam,Computer,demo-2-p24.webp
+Electronics & Mobile,demo-2-p26,Stand,Computer,demo-2-p26.webp
+Electronics & Mobile,demo-2-p28,Mouse Pad,Computer,demo-2-p28.webp
+Electronics & Mobile,demo-2-p30,Phone Case,Accessories,demo-2-p30.webp
+Electronics & Mobile,demo-2-p32,Screen Guard,Accessories,demo-2-p32.webp
+Electronics & Mobile,demo-2-p34,Tripod,Accessories,demo-2-p34.webp
+Electronics & Mobile,demo-2-p36,Car Mount,Accessories,demo-2-p36.webp
+Electronics & Mobile,demo-2-p38,Stylus,Accessories,demo-2-p38.webp
+Cosmetics & Beauty,demo-3-p0,Face Wash,Skin Care,demo-3-p0.webp
+Cosmetics & Beauty,demo-3-p2,Cleanser,Skin Care,demo-3-p2.webp
+Cosmetics & Beauty,demo-3-p4,Toner,Skin Care,demo-3-p4.webp
+Cosmetics & Beauty,demo-3-p6,Serum,Skin Care,demo-3-p6.webp
+Cosmetics & Beauty,demo-3-p8,Moisturiser,Skin Care,demo-3-p8.webp
+Cosmetics & Beauty,demo-3-p10,Shampoo,Hair Care,demo-3-p10.webp
+Cosmetics & Beauty,demo-3-p12,Conditioner,Hair Care,demo-3-p12.webp
+Cosmetics & Beauty,demo-3-p14,Hair Oil,Hair Care,demo-3-p14.webp
+Cosmetics & Beauty,demo-3-p16,Hair Mask,Hair Care,demo-3-p16.webp
+Cosmetics & Beauty,demo-3-p18,Comb,Hair Care,demo-3-p18.webp
+Cosmetics & Beauty,demo-3-p20,Lipstick,Makeup,demo-3-p20.webp
+Cosmetics & Beauty,demo-3-p22,Lip Balm,Makeup,demo-3-p22.webp
+Cosmetics & Beauty,demo-3-p24,Kajal,Makeup,demo-3-p24.webp
+Cosmetics & Beauty,demo-3-p26,Foundation,Makeup,demo-3-p26.webp
+Cosmetics & Beauty,demo-3-p28,Blush,Makeup,demo-3-p28.webp
+Cosmetics & Beauty,demo-3-p30,Soap,Body Care,demo-3-p30.webp
+Cosmetics & Beauty,demo-3-p32,Body Wash,Body Care,demo-3-p32.webp
+Cosmetics & Beauty,demo-3-p34,Lotion,Body Care,demo-3-p34.webp
+Cosmetics & Beauty,demo-3-p36,Deodorant,Body Care,demo-3-p36.webp
+Cosmetics & Beauty,demo-3-p38,Sunscreen,Body Care,demo-3-p38.webp
+Stationery & Gifts,demo-4-p0,Pen,Writing,demo-4-p0.webp
+Stationery & Gifts,demo-4-p2,Pencil,Writing,demo-4-p2.webp
+Stationery & Gifts,demo-4-p4,Marker,Writing,demo-4-p4.webp
+Stationery & Gifts,demo-4-p6,Highlighter,Writing,demo-4-p6.webp
+Stationery & Gifts,demo-4-p8,Eraser,Writing,demo-4-p8.webp
+Stationery & Gifts,demo-4-p10,Notebook,Paper,demo-4-p10.webp
+Stationery & Gifts,demo-4-p12,Diary,Paper,demo-4-p12.webp
+Stationery & Gifts,demo-4-p14,Sketchbook,Paper,demo-4-p14.webp
+Stationery & Gifts,demo-4-p16,Notepad,Paper,demo-4-p16.webp
+Stationery & Gifts,demo-4-p18,Folder,Paper,demo-4-p18.webp
+Stationery & Gifts,demo-4-p20,Glue,Office,demo-4-p20.webp
+Stationery & Gifts,demo-4-p22,Scissors,Office,demo-4-p22.webp
+Stationery & Gifts,demo-4-p24,Tape,Office,demo-4-p24.webp
+Stationery & Gifts,demo-4-p26,Stapler,Office,demo-4-p26.webp
+Stationery & Gifts,demo-4-p28,Ruler,Office,demo-4-p28.webp
+Stationery & Gifts,demo-4-p30,Gift Bag,Gifts,demo-4-p30.webp
+Stationery & Gifts,demo-4-p32,Card,Gifts,demo-4-p32.webp
+Stationery & Gifts,demo-4-p34,Keychain,Gifts,demo-4-p34.webp
+Stationery & Gifts,demo-4-p36,Mug,Gifts,demo-4-p36.webp
+Stationery & Gifts,demo-4-p38,Photo Frame,Gifts,demo-4-p38.webp
+General Store,demo-5-p0,Soap,Cleaning,demo-5-p0.webp
+General Store,demo-5-p2,Detergent,Cleaning,demo-5-p2.webp
+General Store,demo-5-p4,Dishwash,Cleaning,demo-5-p4.webp
+General Store,demo-5-p6,Floor Cleaner,Cleaning,demo-5-p6.webp
+General Store,demo-5-p8,Sponge,Cleaning,demo-5-p8.webp
+General Store,demo-5-p10,Rice,Grocery,demo-5-p10.webp
+General Store,demo-5-p12,Flour,Grocery,demo-5-p12.webp
+General Store,demo-5-p14,Sugar,Grocery,demo-5-p14.webp
+General Store,demo-5-p16,Salt,Grocery,demo-5-p16.webp
+General Store,demo-5-p18,Oil,Grocery,demo-5-p18.webp
+General Store,demo-5-p20,Biscuits,Snacks,demo-5-p20.webp
+General Store,demo-5-p22,Chips,Snacks,demo-5-p22.webp
+General Store,demo-5-p24,Tea,Snacks,demo-5-p24.webp
+General Store,demo-5-p26,Coffee,Snacks,demo-5-p26.webp
+General Store,demo-5-p28,Juice,Snacks,demo-5-p28.webp
+General Store,demo-5-p30,Battery,Household,demo-5-p30.webp
+General Store,demo-5-p32,Torch,Household,demo-5-p32.webp
+General Store,demo-5-p34,Candle,Household,demo-5-p34.webp
+General Store,demo-5-p36,Matches,Household,demo-5-p36.webp
+General Store,demo-5-p38,Tissue,Household,demo-5-p38.webp
+Restaurant,demo-6-p0,Paneer Tikka,Starters,demo-6-p0.webp
+Restaurant,demo-6-p2,Veg Kebab,Starters,demo-6-p2.webp
+Restaurant,demo-6-p4,Spring Roll,Starters,demo-6-p4.webp
+Restaurant,demo-6-p6,Manchurian,Starters,demo-6-p6.webp
+Restaurant,demo-6-p8,Samosa,Starters,demo-6-p8.webp
+Restaurant,demo-6-p10,Dal Tadka,Main Course,demo-6-p10.webp
+Restaurant,demo-6-p12,Paneer Masala,Main Course,demo-6-p12.webp
+Restaurant,demo-6-p14,Chole,Main Course,demo-6-p14.webp
+Restaurant,demo-6-p16,Veg Curry,Main Course,demo-6-p16.webp
+Restaurant,demo-6-p18,Palak Paneer,Main Course,demo-6-p18.webp
+Restaurant,demo-6-p20,Butter Naan,Bread & Rice,demo-6-p20.webp
+Restaurant,demo-6-p22,Roti,Bread & Rice,demo-6-p22.webp
+Restaurant,demo-6-p24,Paratha,Bread & Rice,demo-6-p24.webp
+Restaurant,demo-6-p26,Kulcha,Bread & Rice,demo-6-p26.webp
+Restaurant,demo-6-p28,Veg Biryani,Bread & Rice,demo-6-p28.webp
+Restaurant,demo-6-p30,Cold Coffee,Beverages,demo-6-p30.webp
+Restaurant,demo-6-p32,Lassi,Beverages,demo-6-p32.webp
+Restaurant,demo-6-p34,Lemon Soda,Beverages,demo-6-p34.webp
+Restaurant,demo-6-p36,Tea,Beverages,demo-6-p36.webp
+Restaurant,demo-6-p38,Juice,Beverages,demo-6-p38.webp
+Restaurant,demo-6-p40,Gulab Jamun,Desserts,demo-6-p40.webp
+Restaurant,demo-6-p42,Rasmalai,Desserts,demo-6-p42.webp
+Restaurant,demo-6-p44,Kheer,Desserts,demo-6-p44.webp
+Restaurant,demo-6-p46,Kulfi,Desserts,demo-6-p46.webp
+Restaurant,demo-6-p48,Ice Cream,Desserts,demo-6-p48.webp
+Café & Coffee Shop,demo-7-p0,Espresso,Hot Coffee,demo-7-p0.webp
+Café & Coffee Shop,demo-7-p2,Latte,Hot Coffee,demo-7-p2.webp
+Café & Coffee Shop,demo-7-p4,Cappuccino,Hot Coffee,demo-7-p4.webp
+Café & Coffee Shop,demo-7-p6,Mocha,Hot Coffee,demo-7-p6.webp
+Café & Coffee Shop,demo-7-p8,Americano,Hot Coffee,demo-7-p8.webp
+Café & Coffee Shop,demo-7-p10,Cold Coffee,Cold Drinks,demo-7-p10.webp
+Café & Coffee Shop,demo-7-p12,Frappe,Cold Drinks,demo-7-p12.webp
+Café & Coffee Shop,demo-7-p14,Iced Tea,Cold Drinks,demo-7-p14.webp
+Café & Coffee Shop,demo-7-p16,Lemonade,Cold Drinks,demo-7-p16.webp
+Café & Coffee Shop,demo-7-p18,Shake,Cold Drinks,demo-7-p18.webp
+Café & Coffee Shop,demo-7-p20,Sandwich,Snacks,demo-7-p20.webp
+Café & Coffee Shop,demo-7-p22,Toast,Snacks,demo-7-p22.webp
+Café & Coffee Shop,demo-7-p24,Wrap,Snacks,demo-7-p24.webp
+Café & Coffee Shop,demo-7-p26,Burger,Snacks,demo-7-p26.webp
+Café & Coffee Shop,demo-7-p28,Fries,Snacks,demo-7-p28.webp
+Café & Coffee Shop,demo-7-p30,Brownie,Bakery,demo-7-p30.webp
+Café & Coffee Shop,demo-7-p32,Muffin,Bakery,demo-7-p32.webp
+Café & Coffee Shop,demo-7-p34,Cookie,Bakery,demo-7-p34.webp
+Café & Coffee Shop,demo-7-p36,Croissant,Bakery,demo-7-p36.webp
+Café & Coffee Shop,demo-7-p38,Cake,Bakery,demo-7-p38.webp
+Fast Food,demo-8-p0,Veg Burger,Burgers,demo-8-p0.webp
+Fast Food,demo-8-p2,Cheese Burger,Burgers,demo-8-p2.webp
+Fast Food,demo-8-p4,Paneer Burger,Burgers,demo-8-p4.webp
+Fast Food,demo-8-p6,Wrap,Burgers,demo-8-p6.webp
+Fast Food,demo-8-p8,Hot Dog,Burgers,demo-8-p8.webp
+Fast Food,demo-8-p10,Margherita Pizza,Pizza,demo-8-p10.webp
+Fast Food,demo-8-p12,Corn Pizza,Pizza,demo-8-p12.webp
+Fast Food,demo-8-p14,Paneer Pizza,Pizza,demo-8-p14.webp
+Fast Food,demo-8-p16,Veg Pizza,Pizza,demo-8-p16.webp
+Fast Food,demo-8-p18,Garlic Bread,Pizza,demo-8-p18.webp
+Fast Food,demo-8-p20,Fries,Sides,demo-8-p20.webp
+Fast Food,demo-8-p22,Nuggets,Sides,demo-8-p22.webp
+Fast Food,demo-8-p24,Nachos,Sides,demo-8-p24.webp
+Fast Food,demo-8-p26,Momos,Sides,demo-8-p26.webp
+Fast Food,demo-8-p28,Spring Roll,Sides,demo-8-p28.webp
+Fast Food,demo-8-p30,Cola,Drinks,demo-8-p30.webp
+Fast Food,demo-8-p32,Lemonade,Drinks,demo-8-p32.webp
+Fast Food,demo-8-p34,Shake,Drinks,demo-8-p34.webp
+Fast Food,demo-8-p36,Juice,Drinks,demo-8-p36.webp
+Fast Food,demo-8-p38,Water,Drinks,demo-8-p38.webp
+Bakery,demo-9-p0,White Bread,Bread,demo-9-p0.webp
+Bakery,demo-9-p2,Brown Bread,Bread,demo-9-p2.webp
+Bakery,demo-9-p4,Bun,Bread,demo-9-p4.webp
+Bakery,demo-9-p6,Croissant,Bread,demo-9-p6.webp
+Bakery,demo-9-p8,Baguette,Bread,demo-9-p8.webp
+Bakery,demo-9-p10,Chocolate Cake,Cakes,demo-9-p10.webp
+Bakery,demo-9-p12,Vanilla Cake,Cakes,demo-9-p12.webp
+Bakery,demo-9-p14,Red Velvet Cake,Cakes,demo-9-p14.webp
+Bakery,demo-9-p16,Carrot Cake,Cakes,demo-9-p16.webp
+Bakery,demo-9-p18,Fruit Cake,Cakes,demo-9-p18.webp
+Bakery,demo-9-p20,Cookie,Desserts,demo-9-p20.webp
+Bakery,demo-9-p22,Brownie,Desserts,demo-9-p22.webp
+Bakery,demo-9-p24,Muffin,Desserts,demo-9-p24.webp
+Bakery,demo-9-p26,Tart,Desserts,demo-9-p26.webp
+Bakery,demo-9-p28,Donut,Desserts,demo-9-p28.webp
+Bakery,demo-9-p30,Puff,Savoury,demo-9-p30.webp
+Bakery,demo-9-p32,Roll,Savoury,demo-9-p32.webp
+Bakery,demo-9-p34,Quiche,Savoury,demo-9-p34.webp
+Bakery,demo-9-p36,Toast,Savoury,demo-9-p36.webp
+Bakery,demo-9-p38,Sandwich,Savoury,demo-9-p38.webp
+Sweet Shop,demo-10-p0,Gulab Jamun,Milk Sweets,demo-10-p0.webp
+Sweet Shop,demo-10-p2,Rasgulla,Milk Sweets,demo-10-p2.webp
+Sweet Shop,demo-10-p4,Rasmalai,Milk Sweets,demo-10-p4.webp
+Sweet Shop,demo-10-p6,Cham Cham,Milk Sweets,demo-10-p6.webp
+Sweet Shop,demo-10-p8,Kalakand,Milk Sweets,demo-10-p8.webp
+Sweet Shop,demo-10-p10,Kaju Katli,Traditional,demo-10-p10.webp
+Sweet Shop,demo-10-p12,Barfi,Traditional,demo-10-p12.webp
+Sweet Shop,demo-10-p14,Peda,Traditional,demo-10-p14.webp
+Sweet Shop,demo-10-p16,Ladoo,Traditional,demo-10-p16.webp
+Sweet Shop,demo-10-p18,Halwa,Traditional,demo-10-p18.webp
+Sweet Shop,demo-10-p20,Jalebi,Specials,demo-10-p20.webp
+Sweet Shop,demo-10-p22,Imarti,Specials,demo-10-p22.webp
+Sweet Shop,demo-10-p24,Malpua,Specials,demo-10-p24.webp
+Sweet Shop,demo-10-p26,Soan Papdi,Specials,demo-10-p26.webp
+Sweet Shop,demo-10-p28,Chikki,Specials,demo-10-p28.webp
+Sweet Shop,demo-10-p30,Samosa,Snacks,demo-10-p30.webp
+Sweet Shop,demo-10-p32,Kachori,Snacks,demo-10-p32.webp
+Sweet Shop,demo-10-p34,Dhokla,Snacks,demo-10-p34.webp
+Sweet Shop,demo-10-p36,Fafda,Snacks,demo-10-p36.webp
+Sweet Shop,demo-10-p38,Mathri,Snacks,demo-10-p38.webp
+Ice Cream Parlour,demo-11-p0,Vanilla,Classic,demo-11-p0.webp
+Ice Cream Parlour,demo-11-p2,Chocolate,Classic,demo-11-p2.webp
+Ice Cream Parlour,demo-11-p4,Strawberry,Classic,demo-11-p4.webp
+Ice Cream Parlour,demo-11-p6,Mango,Classic,demo-11-p6.webp
+Ice Cream Parlour,demo-11-p8,Butterscotch,Classic,demo-11-p8.webp
+Ice Cream Parlour,demo-11-p10,Pistachio,Premium,demo-11-p10.webp
+Ice Cream Parlour,demo-11-p12,Kesar,Premium,demo-11-p12.webp
+Ice Cream Parlour,demo-11-p14,Coffee,Premium,demo-11-p14.webp
+Ice Cream Parlour,demo-11-p16,Black Currant,Premium,demo-11-p16.webp
+Ice Cream Parlour,demo-11-p18,Coconut,Premium,demo-11-p18.webp
+Ice Cream Parlour,demo-11-p20,Sundae,Desserts,demo-11-p20.webp
+Ice Cream Parlour,demo-11-p22,Falooda,Desserts,demo-11-p22.webp
+Ice Cream Parlour,demo-11-p24,Kulfi,Desserts,demo-11-p24.webp
+Ice Cream Parlour,demo-11-p26,Ice Cream Sandwich,Desserts,demo-11-p26.webp
+Ice Cream Parlour,demo-11-p28,Float,Desserts,demo-11-p28.webp
+Ice Cream Parlour,demo-11-p30,Milkshake,Drinks,demo-11-p30.webp
+Ice Cream Parlour,demo-11-p32,Cold Coffee,Drinks,demo-11-p32.webp
+Ice Cream Parlour,demo-11-p34,Sorbet,Drinks,demo-11-p34.webp
+Ice Cream Parlour,demo-11-p36,Soft Serve,Drinks,demo-11-p36.webp
+Ice Cream Parlour,demo-11-p38,Ice Cream Cake,Drinks,demo-11-p38.webp
