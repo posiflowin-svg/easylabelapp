@@ -1,0 +1,6 @@
+const m=require('mongoose');
+const business=new m.Schema({owner:{type:m.Schema.Types.ObjectId,required:true,index:true},clientId:{type:String,required:true},name:{type:String,required:true},type:{type:String,enum:['Retail','Restaurant','Cafe'],required:true},platform:{type:String,enum:['Android','iOS','Windows','Mac'],required:true},productCount:{type:Number,default:0},lastActive:Date,enabled:{type:Boolean,default:true},restaurantEnabled:{type:Boolean,default:true},aiImportEnabled:{type:Boolean,default:true},excelImportEnabled:{type:Boolean,default:true},productLimit:{type:Number,default:0},monthlyBillLimit:{type:Number,default:0},subscription:{type:String,enum:['Free','Premium'],default:'Free'}},{timestamps:true});
+business.index({owner:1,clientId:1},{unique:true});
+const bill=new m.Schema({business:{type:m.Schema.Types.ObjectId,ref:'QuickBillingBusiness',required:true,index:true},clientId:{type:String,required:true},amountPaise:{type:Number,required:true},payment:{type:String,enum:['Cash','Card','UPI','Other'],required:true},issuedAt:{type:Date,required:true,index:true},printer:{type:String,default:''}},{timestamps:true});
+bill.index({business:1,clientId:1},{unique:true});
+module.exports={Business:m.model('QuickBillingBusiness',business),Bill:m.model('QuickBillingBill',bill)};

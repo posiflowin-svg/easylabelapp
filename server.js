@@ -91,6 +91,9 @@ app.get('/', adminSecurity.adminPage, (req, res) => {
     res.render('index');
 });
 
+app.get('/quick-billing-management', adminSecurity.adminPage, (req,res)=>res.render('quick-billing'));
+app.use('/api/quick-billing', require('./routes/quickBilling').app);
+app.use('/api/admin/quick-billing', require('./routes/quickBilling').management);
 app.get('/api/admin/overview', adminSecurity.requireAdmin, require('./controllers/AdminOverviewController').summary);
 
 app.get('/orderspage', adminSecurity.adminPage, (req, res) => {
