@@ -78,6 +78,8 @@ app.use('/border-assets', express.static(path.join(__dirname, 'public', 'border-
 app.use('/template-assets-v2', express.static(path.join(__dirname, 'public', 'template-assets-v2')));
 
 
+app.use('/admin-ui', express.static(path.join(__dirname, 'public', 'admin-ui')));
+
 // Set the view engine
 app.set('view engine', 'ejs');
 app.set('views', path.join(__dirname, 'views'));

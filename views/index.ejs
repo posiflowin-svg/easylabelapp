@@ -447,25 +447,28 @@
       }
 
     </style>
-  </head>
-  <body>
+  <link rel="stylesheet" href="/admin-ui/premium.css">
+</head>
+  <body class="el-home">
     <div class="sidebar">
-      <h1>EasyLabel</h1>
+      <h1>Easy Label</h1><div class="el-brand-sub">ADMIN CONSOLE</div>
       <div class="nav-links">
-        <a href="/sells_users" id="orders-tab">Users Wallet</a>
+<div class="el-nav-label">Workspace</div>
+<a href="#" id="overview-tab" class="active" onclick="showTab('overview');return false"><i class="fas fa-th-large"></i> Overview</a>
+        <a href="/sells_users" id="wallet-tab">Users Wallet</a>
         <a href="/orderspage" id="orders-tab">Orders</a>
-        <a href="#" id="app-version-tab" onclick="showTab('app-version')">App Version</a>
+        <div class="el-nav-label">App management</div><a href="#" id="app-version-tab" onclick="showTab('app-version')">App Version</a>
         <a href="#" id="show-ad-tab" onclick="showTab('show-ad')">Show AD</a>
         <a href="#" id="templates-tab" onclick="showTab('templates')">Templates</a>
         <a href="/api/template-bulk/admin" id="bulk-template-tab">Bulk Template Upload</a>
-        <a href="/warranty-users"><i class="fas fa-shield-alt"></i> Register Warranty User</a>
+        <div class="el-nav-label">Business tools</div><a href="/shop-management"><i class="fas fa-store"></i> Shop Manager</a><a href="/coupons"><i class="fas fa-ticket-alt"></i> Coupons</a><a href="/border-management"><i class="fas fa-border-all"></i> Borders</a><a href="/icon-library"><i class="fas fa-icons"></i> Icon Library</a><a href="/warranty-users"><i class="fas fa-shield-alt"></i> Register Warranty User</a>
         <a href="/usage-analytics" id="usage-tab"><i class="fas fa-chart-line"></i> Usage Analytics</a>
         <a href="/premium-management" id="premium-tab"><i class="fas fa-crown"></i> Subscription Management</a>
         <a href="#" id="users-tab" onclick="showTab('users')">Users</a>
       </div>
     </div>
 
-    <div class="main-content">
+    <div class="main-content"><div class="el-top"><span>Workspace / Administration</span><span>Easy Label V2</span></div><div id="overview" class="tab-content active"><div class="el-hero"><div class="el-eyebrow">EASY LABEL V2</div><h2>Business Overview</h2><p>Manage your app, customers, content and business operations from one workspace.</p></div><h2>Quick Access</h2><div class="el-grid"><a class="el-tile" href="#" onclick="showTab('users');return false"><i class="fas fa-users" aria-hidden="true"></i><strong>Users</strong><span>Registered app accounts</span></a><a class="el-tile" href="/usage-analytics"><i class="fas fa-chart-line" aria-hidden="true"></i><strong>Usage Analytics</strong><span>Printing and billing activity</span></a><a class="el-tile" href="/orderspage"><i class="fas fa-shopping-bag" aria-hidden="true"></i><strong>Orders</strong><span>Manage customer orders</span></a><a class="el-tile" href="/premium-management"><i class="fas fa-crown" aria-hidden="true"></i><strong>Subscription Management</strong><span>Plans, campaigns and AI usage</span></a><a class="el-tile" href="#" onclick="showTab('templates');return false"><i class="fas fa-layer-group" aria-hidden="true"></i><strong>Templates</strong><span>Manage label designs</span></a><a class="el-tile" href="/shop-management"><i class="fas fa-store" aria-hidden="true"></i><strong>Shop Manager</strong><span>Products and catalogue</span></a><a class="el-tile" href="/warranty-users"><i class="fas fa-shield-alt" aria-hidden="true"></i><strong>Warranty</strong><span>Printer registrations</span></a><a class="el-tile" href="#" onclick="showTab('app-version');return false"><i class="fas fa-mobile-alt" aria-hidden="true"></i><strong>App Version</strong><span>Manage app releases</span></a></div></div>
       <!-- App Version Tab -->
       <div id="app-version" class="tab-content">
         <h2>Manage App Versions</h2>
@@ -867,7 +870,7 @@
 
 
       <!-- Manual EasyLabel Template Manager -->
-      <div id="templates" class="tab-content active">
+      <div id="templates" class="tab-content">
         <style>
           .template-panel {
             background:#fff;
@@ -1899,6 +1902,7 @@
         tabs.forEach((tab) => tab.classList.remove("active"));
 
         document.getElementById(tabId).classList.add("active");
+        document.querySelectorAll(".nav-links a").forEach(link => link.classList.toggle("active", link.id === tabId + "-tab"));
         if (tabId === "users") {
             fetchUsers();
         }
