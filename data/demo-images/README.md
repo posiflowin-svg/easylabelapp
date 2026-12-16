@@ -1,1 +1,0 @@
-Place licensed product photos here using exact filenames in ../demo-image-manifest.csv. WebP, JPG, JPEG and PNG accepted. Recommended 512x512, max 512 KiB per file. Missing files retain Phase 5 illustrations. Commit files and redeploy. No public upload endpoint is exposed. Existing API returns raw base64 as before.
