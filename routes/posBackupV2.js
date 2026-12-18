@@ -6,6 +6,7 @@ const zlib = require('zlib');
 const User = require('../models/User');
 const UserSubscription = require('../models/UserSubscription');
 const Backup = require('../models/PosBackupV2');
+const incremental = require('../services/posIncrementalBackup');
 
 const router = express.Router();
 const LIMIT = 6 * 1024 * 1024;
@@ -18,6 +19,7 @@ const status = (res, code, message) => res.status(code).json({success:false,mess
 const wrap = (fn) => async (req,res,next) => {
   try { await fn(req,res,next); }
   catch (e) {
+    if (e instanceof incremental.BackupError) return status(res,e.status,e.message);
     if (e.code === 11000) return status(res,409,'Backup changed on another device. Restore the latest copy before uploading.');
     console.error('POS Backup V2:', e.name); // Do not log customer data, credentials or payloads.
     if (!res.headersSent) status(res,500,'Backup service could not complete the request.');
@@ -116,8 +118,43 @@ function unseal(copy,user) {
   d.setAAD(aad(user,copy.revision));d.setAuthTag(copy.tag);
   return Buffer.concat([d.update(copy.ciphertext),d.final()]);
 }
+// Use the same Phase 80 authentication and Business-plan eligibility.
+// New endpoints support account-scoped delta blocks, not monolithic uploads.
+router.get('/incremental/status',wrap(async(req,res)=>{
+  const user=req.backupUser;
+  res.json({success:true,...await incremental.head(user._id,Backup),
+    uploadAllowed:await canUpload(user._id),sessionToken:token(user)});
+}));
+router.post('/incremental/begin',wrap(async(req,res)=>{
+  const user=req.backupUser;
+  if(!await canUpload(user._id))return status(res,403,'Cloud uploads require the Business plan. Local backup remains available.');
+  const result=await incremental.begin(user._id,Backup,req.body?.expectedRevision,req.body?.manifest);
+  res.json({success:true,...result,sessionToken:token(user)});
+}));
+router.put('/incremental/chunk/:hash',wrap(async(req,res)=>{
+  const user=req.backupUser;
+  if(!await canUpload(user._id))return status(res,403,'Cloud uploads require the Business plan.');
+  res.json({success:true,...await incremental.upload(user._id,req.body?.transferId,req.params.hash,req.body?.data)});
+}));
+router.post('/incremental/commit',wrap(async(req,res)=>{
+  const user=req.backupUser;
+  if(!await canUpload(user._id))return status(res,403,'Cloud uploads require the Business plan.');
+  res.json({success:true,...await incremental.commit(user._id,Backup,req.body?.transferId),sessionToken:token(user)});
+}));
+router.get('/incremental/latest',wrap(async(req,res)=>{
+  const user=req.backupUser;
+  res.json({success:true,...await incremental.latest(user._id),sessionToken:token(user)});
+}));
+router.get('/incremental/chunk/:hash',wrap(async(req,res)=>{
+  const user=req.backupUser;
+  const revision=Number(req.query.revision);
+  res.json({success:true,...await incremental.download(user._id,revision,req.params.hash)});
+}));
+
 router.get('/status',wrap(async(req,res)=>{
   const user=req.backupUser;
+  const current=await incremental.head(user._id,Backup);
+  if(current.format===3&&current.revision>0)return status(res,409,'Update Easy Label to recover your incremental backup.');
   const doc=await Backup.findById(user._id).select('revision latest.savedAt latest.bytes previous.revision').lean();
   res.json({success:true,...meta(doc),uploadAllowed:await canUpload(user._id),sessionToken:token(user)});
 }));
@@ -125,6 +162,8 @@ router.get('/latest',wrap(async(req,res)=>{
   const user=req.backupUser;
   // Recovery of a previously paid backup remains accessible after expiry.
   // Write access is still restricted to the existing Business plan.
+  const current=await incremental.head(user._id,Backup);
+  if(current.format===3&&current.revision>0)return status(res,409,'Update Easy Label to recover your incremental backup.');
   const doc=await Backup.findById(user._id);
   if(!doc) return status(res,404,'No cloud backup exists for this account.');
   const data=unseal(doc.latest,user._id);
@@ -138,14 +177,19 @@ router.put('/latest',wrap(async(req,res)=>{
   let bytes;
   try { bytes=parseData(req.body?.data); }
   catch (_) { return status(res,400,'Invalid snapshot or 6 MiB compressed cloud limit exceeded.'); }
-  const previous=await Backup.findById(user._id);
-  if((previous?.revision||0)!==expected) return status(res,409,'Backup changed on another device. Review or restore the latest copy.');
-  const latest=seal(bytes,user._id,expected+1);
-  let doc;
-  if(!previous) doc=await Backup.create({_id:user._id,revision:1,latest});
-  else doc=await Backup.findOneAndUpdate({_id:user._id,revision:expected},
-    {$set:{revision:expected+1,latest,previous:previous.latest}},{new:true,runValidators:true});
-  if(!doc) return status(res,409,'Backup changed on another device. Review or restore the latest copy.');
+  // Fence legacy updates against incremental migration in the same Mongo
+  // transaction. Old clients cannot overwrite an account after migration.
+  const doc=await incremental.serialLegacy(user._id,async session=>{
+    const previous=await Backup.findById(user._id).session(session);
+    if((previous?.revision||0)!==expected)throw new incremental.BackupError(409,'Backup changed on another device. Review or restore the latest copy.');
+    const latest=seal(bytes,user._id,expected+1);
+    let next;
+    if(!previous)next=(await Backup.create([{_id:user._id,revision:1,latest}],{session}))[0];
+    else next=await Backup.findOneAndUpdate({_id:user._id,revision:expected},
+      {$set:{revision:expected+1,latest,previous:previous.latest}},{new:true,runValidators:true,session});
+    if(!next)throw new incremental.BackupError(409,'Backup changed on another device. Review or restore the latest copy.');
+    return next;
+  });
   res.json({success:true,...meta(doc),sessionToken:token(user)});
 }));
 module.exports=router;
