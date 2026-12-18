@@ -208,6 +208,8 @@ app.use('/api/usage', UsageAnalyticsRoute);
 app.use('/api/targeting', require('./routes/targeting'));
 app.use('/api/campaign-customer', require('./routes/campaignCustomer'));
 app.use('/api/cloud-backup', CloudBackupRoute);
+// Phase 80: isolated account-authenticated V2 backup; never accepts client-supplied user IDs.
+app.use('/api/pos-backup-v2', require('./routes/posBackupV2'));
 app.use('/api/account-deletion', AccountDeletionRoute);
 
 // Import users CSV route
