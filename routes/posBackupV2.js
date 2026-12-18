@@ -95,7 +95,7 @@ function meta(doc) {
     bytes:doc?.latest?.bytes||0,hasPrevious:!!doc?.previous};
 }
 function validKey(k) {
-  return ['quick_billing.v1','quick_billing.categories','printer.profiles.v1','barcode.studio.format.v1','billing.catalog.showSubcategories'].includes(k)
+  return ['quick_billing.v1','quick_billing.categories','quick_billing.legacy_archive.v1','printer.profiles.v1','barcode.studio.format.v1','billing.catalog.showSubcategories'].includes(k)
     || k.startsWith('label_project_') || /^billing\.selector\.grid\.(desktop|tablet|mobile)$/.test(k);
 }
 function parseData(encoded) {
