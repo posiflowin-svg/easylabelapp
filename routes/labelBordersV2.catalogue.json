@@ -1,0 +1,1082 @@
+[
+  {
+    "id": "on-01-01",
+    "name": "Classic Diamond Line",
+    "category": "Classic",
+    "frame": "single",
+    "motif": "diamond",
+    "placement": "corners",
+    "weight": 0.93
+  },
+  {
+    "id": "on-01-02",
+    "name": "Classic Diamond Double",
+    "category": "Classic",
+    "frame": "double",
+    "motif": "diamond",
+    "placement": "corners",
+    "weight": 1.2
+  },
+  {
+    "id": "on-01-03",
+    "name": "Classic Clover Curve",
+    "category": "Classic",
+    "frame": "rounded",
+    "motif": "clover",
+    "placement": "band",
+    "weight": 1.38
+  },
+  {
+    "id": "on-01-04",
+    "name": "Classic Spark Twin curve",
+    "category": "Classic",
+    "frame": "roundDouble",
+    "motif": "spark",
+    "placement": "corners",
+    "weight": 0.93
+  },
+  {
+    "id": "on-01-05",
+    "name": "Classic Pearl Corners",
+    "category": "Classic",
+    "frame": "corner",
+    "motif": "dot",
+    "placement": "centres",
+    "weight": 1.2
+  },
+  {
+    "id": "on-01-06",
+    "name": "Classic Scroll Flourish",
+    "category": "Classic",
+    "frame": "ornate",
+    "motif": "loop",
+    "placement": "band",
+    "weight": 1.38
+  },
+  {
+    "id": "on-01-07",
+    "name": "Classic Scroll Line",
+    "category": "Classic",
+    "frame": "single",
+    "motif": "loop",
+    "placement": "corners",
+    "weight": 0.93
+  },
+  {
+    "id": "on-01-08",
+    "name": "Classic Diamond Double Band",
+    "category": "Classic",
+    "frame": "double",
+    "motif": "diamond",
+    "placement": "band",
+    "weight": 1.2
+  },
+  {
+    "id": "on-01-09",
+    "name": "Classic Diamond Curve",
+    "category": "Classic",
+    "frame": "rounded",
+    "motif": "diamond",
+    "placement": "band",
+    "weight": 1.38
+  },
+  {
+    "id": "on-01-10",
+    "name": "Classic Clover Twin curve",
+    "category": "Classic",
+    "frame": "roundDouble",
+    "motif": "clover",
+    "placement": "corners",
+    "weight": 0.93
+  },
+  {
+    "id": "on-01-11",
+    "name": "Classic Spark Corners",
+    "category": "Classic",
+    "frame": "corner",
+    "motif": "spark",
+    "placement": "centres",
+    "weight": 1.2
+  },
+  {
+    "id": "on-01-12",
+    "name": "Classic Pearl Flourish",
+    "category": "Classic",
+    "frame": "ornate",
+    "motif": "dot",
+    "placement": "band",
+    "weight": 1.38
+  },
+  {
+    "id": "on-02-01",
+    "name": "Merchandise Diamond Ticket",
+    "category": "Retail",
+    "frame": "ticket",
+    "motif": "diamond",
+    "placement": "centres",
+    "weight": 1.2
+  },
+  {
+    "id": "on-02-02",
+    "name": "Merchandise Star Rail",
+    "category": "Retail",
+    "frame": "bar",
+    "motif": "star",
+    "placement": "band",
+    "weight": 1.38
+  },
+  {
+    "id": "on-02-03",
+    "name": "Merchandise Star Bevel",
+    "category": "Retail",
+    "frame": "cut",
+    "motif": "star",
+    "placement": "centres",
+    "weight": 0.93
+  },
+  {
+    "id": "on-02-04",
+    "name": "Merchandise Spark Stitch",
+    "category": "Retail",
+    "frame": "stitched",
+    "motif": "spark",
+    "placement": "centres",
+    "weight": 1.2
+  },
+  {
+    "id": "on-02-05",
+    "name": "Merchandise Chevron Twin curve",
+    "category": "Retail",
+    "frame": "roundDouble",
+    "motif": "chevron",
+    "placement": "band",
+    "weight": 1.38
+  },
+  {
+    "id": "on-02-06",
+    "name": "Merchandise Pearl Dash",
+    "category": "Retail",
+    "frame": "dashed",
+    "motif": "dot",
+    "placement": "corners",
+    "weight": 0.93
+  },
+  {
+    "id": "on-02-07",
+    "name": "Merchandise Pearl Ticket",
+    "category": "Retail",
+    "frame": "ticket",
+    "motif": "dot",
+    "placement": "centres",
+    "weight": 1.2
+  },
+  {
+    "id": "on-02-08",
+    "name": "Merchandise Diamond Rail",
+    "category": "Retail",
+    "frame": "bar",
+    "motif": "diamond",
+    "placement": "band",
+    "weight": 1.38
+  },
+  {
+    "id": "on-02-09",
+    "name": "Merchandise Star Bevel Band",
+    "category": "Retail",
+    "frame": "cut",
+    "motif": "star",
+    "placement": "band",
+    "weight": 0.93
+  },
+  {
+    "id": "on-02-10",
+    "name": "Merchandise Star Stitch",
+    "category": "Retail",
+    "frame": "stitched",
+    "motif": "star",
+    "placement": "centres",
+    "weight": 1.2
+  },
+  {
+    "id": "on-02-11",
+    "name": "Merchandise Spark Twin curve",
+    "category": "Retail",
+    "frame": "roundDouble",
+    "motif": "spark",
+    "placement": "band",
+    "weight": 1.38
+  },
+  {
+    "id": "on-02-12",
+    "name": "Merchandise Chevron Dash",
+    "category": "Retail",
+    "frame": "dashed",
+    "motif": "chevron",
+    "placement": "corners",
+    "weight": 0.93
+  },
+  {
+    "id": "on-03-01",
+    "name": "Artisan Berry Curve",
+    "category": "Food & beverage",
+    "frame": "rounded",
+    "motif": "berry",
+    "placement": "band",
+    "weight": 1.38
+  },
+  {
+    "id": "on-03-02",
+    "name": "Artisan Leaf Scallop",
+    "category": "Food & beverage",
+    "frame": "scallop",
+    "motif": "leaf",
+    "placement": "corners",
+    "weight": 0.93
+  },
+  {
+    "id": "on-03-03",
+    "name": "Artisan Wave Double",
+    "category": "Food & beverage",
+    "frame": "double",
+    "motif": "wave",
+    "placement": "centres",
+    "weight": 1.2
+  },
+  {
+    "id": "on-03-04",
+    "name": "Artisan Sunburst Dots",
+    "category": "Food & beverage",
+    "frame": "dotted",
+    "motif": "sun",
+    "placement": "band",
+    "weight": 1.38
+  },
+  {
+    "id": "on-03-05",
+    "name": "Artisan Scroll Ticket",
+    "category": "Food & beverage",
+    "frame": "ticket",
+    "motif": "loop",
+    "placement": "corners",
+    "weight": 0.93
+  },
+  {
+    "id": "on-03-06",
+    "name": "Artisan Petal Stitch",
+    "category": "Food & beverage",
+    "frame": "stitched",
+    "motif": "flower",
+    "placement": "centres",
+    "weight": 1.2
+  },
+  {
+    "id": "on-03-07",
+    "name": "Artisan Petal Curve",
+    "category": "Food & beverage",
+    "frame": "rounded",
+    "motif": "flower",
+    "placement": "band",
+    "weight": 1.38
+  },
+  {
+    "id": "on-03-08",
+    "name": "Artisan Berry Scallop",
+    "category": "Food & beverage",
+    "frame": "scallop",
+    "motif": "berry",
+    "placement": "corners",
+    "weight": 0.93
+  },
+  {
+    "id": "on-03-09",
+    "name": "Artisan Leaf Double",
+    "category": "Food & beverage",
+    "frame": "double",
+    "motif": "leaf",
+    "placement": "centres",
+    "weight": 1.2
+  },
+  {
+    "id": "on-03-10",
+    "name": "Artisan Wave Dots",
+    "category": "Food & beverage",
+    "frame": "dotted",
+    "motif": "wave",
+    "placement": "band",
+    "weight": 1.38
+  },
+  {
+    "id": "on-03-11",
+    "name": "Artisan Sunburst Ticket",
+    "category": "Food & beverage",
+    "frame": "ticket",
+    "motif": "sun",
+    "placement": "corners",
+    "weight": 0.93
+  },
+  {
+    "id": "on-03-12",
+    "name": "Artisan Scroll Stitch",
+    "category": "Food & beverage",
+    "frame": "stitched",
+    "motif": "loop",
+    "placement": "centres",
+    "weight": 1.2
+  },
+  {
+    "id": "on-04-01",
+    "name": "Couture Ribbon Deco",
+    "category": "Fashion & jewellery",
+    "frame": "deco",
+    "motif": "bow",
+    "placement": "corners",
+    "weight": 0.93
+  },
+  {
+    "id": "on-04-02",
+    "name": "Couture Diamond Bevel",
+    "category": "Fashion & jewellery",
+    "frame": "cut",
+    "motif": "diamond",
+    "placement": "band",
+    "weight": 1.2
+  },
+  {
+    "id": "on-04-03",
+    "name": "Couture Pearl Double",
+    "category": "Fashion & jewellery",
+    "frame": "double",
+    "motif": "dot",
+    "placement": "band",
+    "weight": 1.38
+  },
+  {
+    "id": "on-04-04",
+    "name": "Couture Star Twin curve",
+    "category": "Fashion & jewellery",
+    "frame": "roundDouble",
+    "motif": "star",
+    "placement": "corners",
+    "weight": 0.93
+  },
+  {
+    "id": "on-04-05",
+    "name": "Couture Scroll Stitch",
+    "category": "Fashion & jewellery",
+    "frame": "stitched",
+    "motif": "loop",
+    "placement": "corners",
+    "weight": 1.2
+  },
+  {
+    "id": "on-04-06",
+    "name": "Couture Spark Flourish",
+    "category": "Fashion & jewellery",
+    "frame": "ornate",
+    "motif": "spark",
+    "placement": "band",
+    "weight": 1.38
+  },
+  {
+    "id": "on-04-07",
+    "name": "Couture Spark Deco",
+    "category": "Fashion & jewellery",
+    "frame": "deco",
+    "motif": "spark",
+    "placement": "corners",
+    "weight": 0.93
+  },
+  {
+    "id": "on-04-08",
+    "name": "Couture Ribbon Bevel",
+    "category": "Fashion & jewellery",
+    "frame": "cut",
+    "motif": "bow",
+    "placement": "centres",
+    "weight": 1.2
+  },
+  {
+    "id": "on-04-09",
+    "name": "Couture Ribbon Double",
+    "category": "Fashion & jewellery",
+    "frame": "double",
+    "motif": "bow",
+    "placement": "band",
+    "weight": 1.38
+  },
+  {
+    "id": "on-04-10",
+    "name": "Couture Pearl Twin curve",
+    "category": "Fashion & jewellery",
+    "frame": "roundDouble",
+    "motif": "dot",
+    "placement": "corners",
+    "weight": 0.93
+  },
+  {
+    "id": "on-04-11",
+    "name": "Couture Star Stitch",
+    "category": "Fashion & jewellery",
+    "frame": "stitched",
+    "motif": "star",
+    "placement": "corners",
+    "weight": 1.2
+  },
+  {
+    "id": "on-04-12",
+    "name": "Couture Scroll Flourish",
+    "category": "Fashion & jewellery",
+    "frame": "ornate",
+    "motif": "loop",
+    "placement": "corners",
+    "weight": 1.38
+  },
+  {
+    "id": "on-05-01",
+    "name": "Botanical Leaf Curve",
+    "category": "Floral & nature",
+    "frame": "rounded",
+    "motif": "leaf",
+    "placement": "centres",
+    "weight": 1.2
+  },
+  {
+    "id": "on-05-02",
+    "name": "Botanical Petal Line",
+    "category": "Floral & nature",
+    "frame": "single",
+    "motif": "flower",
+    "placement": "band",
+    "weight": 1.38
+  },
+  {
+    "id": "on-05-03",
+    "name": "Botanical Wave Scallop",
+    "category": "Floral & nature",
+    "frame": "scallop",
+    "motif": "wave",
+    "placement": "corners",
+    "weight": 0.93
+  },
+  {
+    "id": "on-05-04",
+    "name": "Botanical Sunburst Corners",
+    "category": "Floral & nature",
+    "frame": "corner",
+    "motif": "sun",
+    "placement": "centres",
+    "weight": 1.2
+  },
+  {
+    "id": "on-05-05",
+    "name": "Botanical Berry Double",
+    "category": "Floral & nature",
+    "frame": "double",
+    "motif": "berry",
+    "placement": "band",
+    "weight": 1.38
+  },
+  {
+    "id": "on-05-06",
+    "name": "Botanical Clover Dots",
+    "category": "Floral & nature",
+    "frame": "dotted",
+    "motif": "clover",
+    "placement": "corners",
+    "weight": 0.93
+  },
+  {
+    "id": "on-05-07",
+    "name": "Botanical Clover Curve",
+    "category": "Floral & nature",
+    "frame": "rounded",
+    "motif": "clover",
+    "placement": "centres",
+    "weight": 1.2
+  },
+  {
+    "id": "on-05-08",
+    "name": "Botanical Leaf Line",
+    "category": "Floral & nature",
+    "frame": "single",
+    "motif": "leaf",
+    "placement": "centres",
+    "weight": 1.38
+  },
+  {
+    "id": "on-05-09",
+    "name": "Botanical Petal Scallop",
+    "category": "Floral & nature",
+    "frame": "scallop",
+    "motif": "flower",
+    "placement": "corners",
+    "weight": 0.93
+  },
+  {
+    "id": "on-05-10",
+    "name": "Botanical Wave Corners",
+    "category": "Floral & nature",
+    "frame": "corner",
+    "motif": "wave",
+    "placement": "centres",
+    "weight": 1.2
+  },
+  {
+    "id": "on-05-11",
+    "name": "Botanical Sunburst Double",
+    "category": "Floral & nature",
+    "frame": "double",
+    "motif": "sun",
+    "placement": "band",
+    "weight": 1.38
+  },
+  {
+    "id": "on-05-12",
+    "name": "Botanical Berry Dots",
+    "category": "Floral & nature",
+    "frame": "dotted",
+    "motif": "berry",
+    "placement": "corners",
+    "weight": 0.93
+  },
+  {
+    "id": "on-06-01",
+    "name": "Signature Spark Deco",
+    "category": "Luxury & gifting",
+    "frame": "deco",
+    "motif": "spark",
+    "placement": "band",
+    "weight": 1.38
+  },
+  {
+    "id": "on-06-02",
+    "name": "Signature Diamond Flourish",
+    "category": "Luxury & gifting",
+    "frame": "ornate",
+    "motif": "diamond",
+    "placement": "corners",
+    "weight": 0.93
+  },
+  {
+    "id": "on-06-03",
+    "name": "Signature Pearl Twin curve",
+    "category": "Luxury & gifting",
+    "frame": "roundDouble",
+    "motif": "dot",
+    "placement": "band",
+    "weight": 1.2
+  },
+  {
+    "id": "on-06-04",
+    "name": "Signature Scroll Double",
+    "category": "Luxury & gifting",
+    "frame": "double",
+    "motif": "loop",
+    "placement": "band",
+    "weight": 1.38
+  },
+  {
+    "id": "on-06-05",
+    "name": "Signature Sunburst Bevel",
+    "category": "Luxury & gifting",
+    "frame": "cut",
+    "motif": "sun",
+    "placement": "corners",
+    "weight": 0.93
+  },
+  {
+    "id": "on-06-06",
+    "name": "Signature Ribbon Dots",
+    "category": "Luxury & gifting",
+    "frame": "dotted",
+    "motif": "bow",
+    "placement": "centres",
+    "weight": 1.2
+  },
+  {
+    "id": "on-06-07",
+    "name": "Signature Ribbon Deco",
+    "category": "Luxury & gifting",
+    "frame": "deco",
+    "motif": "bow",
+    "placement": "band",
+    "weight": 1.38
+  },
+  {
+    "id": "on-06-08",
+    "name": "Signature Spark Flourish",
+    "category": "Luxury & gifting",
+    "frame": "ornate",
+    "motif": "spark",
+    "placement": "corners",
+    "weight": 0.93
+  },
+  {
+    "id": "on-06-09",
+    "name": "Signature Diamond Twin curve",
+    "category": "Luxury & gifting",
+    "frame": "roundDouble",
+    "motif": "diamond",
+    "placement": "centres",
+    "weight": 1.2
+  },
+  {
+    "id": "on-06-10",
+    "name": "Signature Pearl Double",
+    "category": "Luxury & gifting",
+    "frame": "double",
+    "motif": "dot",
+    "placement": "corners",
+    "weight": 1.38
+  },
+  {
+    "id": "on-06-11",
+    "name": "Signature Scroll Bevel",
+    "category": "Luxury & gifting",
+    "frame": "cut",
+    "motif": "loop",
+    "placement": "corners",
+    "weight": 0.93
+  },
+  {
+    "id": "on-06-12",
+    "name": "Signature Sunburst Dots",
+    "category": "Luxury & gifting",
+    "frame": "dotted",
+    "motif": "sun",
+    "placement": "centres",
+    "weight": 1.2
+  },
+  {
+    "id": "on-07-01",
+    "name": "Playtime Star Curve",
+    "category": "Kids & pets",
+    "frame": "rounded",
+    "motif": "star",
+    "placement": "corners",
+    "weight": 0.93
+  },
+  {
+    "id": "on-07-02",
+    "name": "Playtime Paw Scallop",
+    "category": "Kids & pets",
+    "frame": "scallop",
+    "motif": "paw",
+    "placement": "centres",
+    "weight": 1.2
+  },
+  {
+    "id": "on-07-03",
+    "name": "Playtime Petal Ticket",
+    "category": "Kids & pets",
+    "frame": "ticket",
+    "motif": "flower",
+    "placement": "band",
+    "weight": 1.38
+  },
+  {
+    "id": "on-07-04",
+    "name": "Playtime Spark Dots",
+    "category": "Kids & pets",
+    "frame": "dotted",
+    "motif": "spark",
+    "placement": "corners",
+    "weight": 0.93
+  },
+  {
+    "id": "on-07-05",
+    "name": "Playtime Wave Twin curve",
+    "category": "Kids & pets",
+    "frame": "roundDouble",
+    "motif": "wave",
+    "placement": "centres",
+    "weight": 1.2
+  },
+  {
+    "id": "on-07-06",
+    "name": "Playtime Heart Stitch",
+    "category": "Kids & pets",
+    "frame": "stitched",
+    "motif": "heart",
+    "placement": "band",
+    "weight": 1.38
+  },
+  {
+    "id": "on-07-07",
+    "name": "Playtime Heart Curve",
+    "category": "Kids & pets",
+    "frame": "rounded",
+    "motif": "heart",
+    "placement": "corners",
+    "weight": 0.93
+  },
+  {
+    "id": "on-07-08",
+    "name": "Playtime Star Scallop",
+    "category": "Kids & pets",
+    "frame": "scallop",
+    "motif": "star",
+    "placement": "centres",
+    "weight": 1.2
+  },
+  {
+    "id": "on-07-09",
+    "name": "Playtime Paw Ticket",
+    "category": "Kids & pets",
+    "frame": "ticket",
+    "motif": "paw",
+    "placement": "band",
+    "weight": 1.38
+  },
+  {
+    "id": "on-07-10",
+    "name": "Playtime Petal Dots",
+    "category": "Kids & pets",
+    "frame": "dotted",
+    "motif": "flower",
+    "placement": "corners",
+    "weight": 0.93
+  },
+  {
+    "id": "on-07-11",
+    "name": "Playtime Spark Twin curve",
+    "category": "Kids & pets",
+    "frame": "roundDouble",
+    "motif": "spark",
+    "placement": "centres",
+    "weight": 1.2
+  },
+  {
+    "id": "on-07-12",
+    "name": "Playtime Wave Stitch",
+    "category": "Kids & pets",
+    "frame": "stitched",
+    "motif": "wave",
+    "placement": "band",
+    "weight": 1.38
+  },
+  {
+    "id": "on-08-01",
+    "name": "Festive Snowflake Double",
+    "category": "Festive",
+    "frame": "double",
+    "motif": "snow",
+    "placement": "centres",
+    "weight": 1.2
+  },
+  {
+    "id": "on-08-02",
+    "name": "Festive Spark Bevel",
+    "category": "Festive",
+    "frame": "cut",
+    "motif": "spark",
+    "placement": "band",
+    "weight": 1.38
+  },
+  {
+    "id": "on-08-03",
+    "name": "Festive Star Curve",
+    "category": "Festive",
+    "frame": "rounded",
+    "motif": "star",
+    "placement": "centres",
+    "weight": 0.93
+  },
+  {
+    "id": "on-08-04",
+    "name": "Festive Ribbon Twin curve",
+    "category": "Festive",
+    "frame": "roundDouble",
+    "motif": "bow",
+    "placement": "corners",
+    "weight": 1.2
+  },
+  {
+    "id": "on-08-05",
+    "name": "Festive Heart Flourish",
+    "category": "Festive",
+    "frame": "ornate",
+    "motif": "heart",
+    "placement": "band",
+    "weight": 1.38
+  },
+  {
+    "id": "on-08-06",
+    "name": "Festive Sunburst Scallop",
+    "category": "Festive",
+    "frame": "scallop",
+    "motif": "sun",
+    "placement": "corners",
+    "weight": 0.93
+  },
+  {
+    "id": "on-08-07",
+    "name": "Festive Sunburst Double",
+    "category": "Festive",
+    "frame": "double",
+    "motif": "sun",
+    "placement": "corners",
+    "weight": 1.2
+  },
+  {
+    "id": "on-08-08",
+    "name": "Festive Snowflake Bevel",
+    "category": "Festive",
+    "frame": "cut",
+    "motif": "snow",
+    "placement": "band",
+    "weight": 1.38
+  },
+  {
+    "id": "on-08-09",
+    "name": "Festive Spark Curve",
+    "category": "Festive",
+    "frame": "rounded",
+    "motif": "spark",
+    "placement": "corners",
+    "weight": 0.93
+  },
+  {
+    "id": "on-08-10",
+    "name": "Festive Star Twin curve",
+    "category": "Festive",
+    "frame": "roundDouble",
+    "motif": "star",
+    "placement": "centres",
+    "weight": 1.2
+  },
+  {
+    "id": "on-08-11",
+    "name": "Festive Ribbon Flourish",
+    "category": "Festive",
+    "frame": "ornate",
+    "motif": "bow",
+    "placement": "band",
+    "weight": 1.38
+  },
+  {
+    "id": "on-08-12",
+    "name": "Festive Heart Scallop",
+    "category": "Festive",
+    "frame": "scallop",
+    "motif": "heart",
+    "placement": "centres",
+    "weight": 0.93
+  },
+  {
+    "id": "on-09-01",
+    "name": "Utility Cross Rail",
+    "category": "Industrial & logistics",
+    "frame": "bar",
+    "motif": "cross",
+    "placement": "band",
+    "weight": 1.38
+  },
+  {
+    "id": "on-09-02",
+    "name": "Utility Chevron Dash",
+    "category": "Industrial & logistics",
+    "frame": "dashed",
+    "motif": "chevron",
+    "placement": "centres",
+    "weight": 0.93
+  },
+  {
+    "id": "on-09-03",
+    "name": "Utility Chevron Bevel",
+    "category": "Industrial & logistics",
+    "frame": "cut",
+    "motif": "chevron",
+    "placement": "centres",
+    "weight": 1.2
+  },
+  {
+    "id": "on-09-04",
+    "name": "Utility Chevron Line",
+    "category": "Industrial & logistics",
+    "frame": "single",
+    "motif": "chevron",
+    "placement": "band",
+    "weight": 1.38
+  },
+  {
+    "id": "on-09-05",
+    "name": "Utility Pearl Corners",
+    "category": "Industrial & logistics",
+    "frame": "corner",
+    "motif": "dot",
+    "placement": "corners",
+    "weight": 0.93
+  },
+  {
+    "id": "on-09-06",
+    "name": "Utility Bolt Stitch",
+    "category": "Industrial & logistics",
+    "frame": "stitched",
+    "motif": "bolt",
+    "placement": "centres",
+    "weight": 1.2
+  },
+  {
+    "id": "on-09-07",
+    "name": "Utility Bolt Rail",
+    "category": "Industrial & logistics",
+    "frame": "bar",
+    "motif": "bolt",
+    "placement": "band",
+    "weight": 1.38
+  },
+  {
+    "id": "on-09-08",
+    "name": "Utility Cross Dash",
+    "category": "Industrial & logistics",
+    "frame": "dashed",
+    "motif": "cross",
+    "placement": "corners",
+    "weight": 0.93
+  },
+  {
+    "id": "on-09-09",
+    "name": "Utility Chevron Bevel Corners",
+    "category": "Industrial & logistics",
+    "frame": "cut",
+    "motif": "chevron",
+    "placement": "corners",
+    "weight": 1.2
+  },
+  {
+    "id": "on-09-10",
+    "name": "Utility Diamond Line",
+    "category": "Industrial & logistics",
+    "frame": "single",
+    "motif": "diamond",
+    "placement": "band",
+    "weight": 1.38
+  },
+  {
+    "id": "on-09-11",
+    "name": "Utility Plain Corners",
+    "category": "Industrial & logistics",
+    "frame": "corner",
+    "motif": "none",
+    "placement": "corners",
+    "weight": 0.93
+  },
+  {
+    "id": "on-09-12",
+    "name": "Utility Pearl Stitch",
+    "category": "Industrial & logistics",
+    "frame": "stitched",
+    "motif": "dot",
+    "placement": "centres",
+    "weight": 1.2
+  },
+  {
+    "id": "on-10-01",
+    "name": "Studio Pearl Bevel",
+    "category": "Modern & geometric",
+    "frame": "cut",
+    "motif": "dot",
+    "placement": "corners",
+    "weight": 0.93
+  },
+  {
+    "id": "on-10-02",
+    "name": "Studio Diamond Dots",
+    "category": "Modern & geometric",
+    "frame": "dotted",
+    "motif": "diamond",
+    "placement": "centres",
+    "weight": 1.2
+  },
+  {
+    "id": "on-10-03",
+    "name": "Studio Spark Dash",
+    "category": "Modern & geometric",
+    "frame": "dashed",
+    "motif": "spark",
+    "placement": "band",
+    "weight": 1.38
+  },
+  {
+    "id": "on-10-04",
+    "name": "Studio Chevron Deco",
+    "category": "Modern & geometric",
+    "frame": "deco",
+    "motif": "chevron",
+    "placement": "corners",
+    "weight": 0.93
+  },
+  {
+    "id": "on-10-05",
+    "name": "Studio Wave Scallop",
+    "category": "Modern & geometric",
+    "frame": "scallop",
+    "motif": "wave",
+    "placement": "band",
+    "weight": 1.2
+  },
+  {
+    "id": "on-10-06",
+    "name": "Studio Cross Corners",
+    "category": "Modern & geometric",
+    "frame": "corner",
+    "motif": "cross",
+    "placement": "band",
+    "weight": 1.38
+  },
+  {
+    "id": "on-10-07",
+    "name": "Studio Cross Bevel",
+    "category": "Modern & geometric",
+    "frame": "cut",
+    "motif": "cross",
+    "placement": "corners",
+    "weight": 0.93
+  },
+  {
+    "id": "on-10-08",
+    "name": "Studio Pearl Dots",
+    "category": "Modern & geometric",
+    "frame": "dotted",
+    "motif": "dot",
+    "placement": "centres",
+    "weight": 1.2
+  },
+  {
+    "id": "on-10-09",
+    "name": "Studio Diamond Dash",
+    "category": "Modern & geometric",
+    "frame": "dashed",
+    "motif": "diamond",
+    "placement": "band",
+    "weight": 1.38
+  },
+  {
+    "id": "on-10-10",
+    "name": "Studio Spark Deco",
+    "category": "Modern & geometric",
+    "frame": "deco",
+    "motif": "spark",
+    "placement": "centres",
+    "weight": 0.93
+  },
+  {
+    "id": "on-10-11",
+    "name": "Studio Chevron Scallop",
+    "category": "Modern & geometric",
+    "frame": "scallop",
+    "motif": "chevron",
+    "placement": "centres",
+    "weight": 1.2
+  },
+  {
+    "id": "on-10-12",
+    "name": "Studio Wave Corners",
+    "category": "Modern & geometric",
+    "frame": "corner",
+    "motif": "wave",
+    "placement": "band",
+    "weight": 1.38
+  }
+]
