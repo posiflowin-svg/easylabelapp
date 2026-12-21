@@ -1,0 +1,115 @@
+# Art | product A | product B | descriptor | detail A | detail B | highlight
+# Clothing And Accessories
+shirt|Cotton Oxford|Linen Shirt|MENSWEAR|Size: M / L / XL|Colour: Navy|MRP ₹899
+dress|Everyday Kurti|Pleated Dress|WOMENSWEAR|Size: M|Colour: Ivory|MRP ₹799
+shirt|Junior Tee|Playtime Shorts|KIDS COLLECTION|Age: 6–8 years|Size: 28|MRP ₹399
+baby|Baby Romper|Cotton Bib|LITTLE COLLECTION|Size: 6–12 months|Fabric: Cotton|MRP ₹349
+dress|Handloom Saree|Silk Saree|SAREE COLLECTION|Length: 5.5 m|Blouse: Included|MRP ₹1,499
+dress|Festive Kurta|Embroidered Set|ETHNIC COLLECTION|Size: L|Colour: Maroon|MRP ₹999
+dress|Studio Dress|Tailored Co-ord|BOUTIQUE|Size: S|Style: Cut 01|MRP ₹1,299
+shirt|Cotton Vest|Everyday Brief|INNERWEAR|Size: L|Pack: 1 piece|MRP ₹249
+shirt|School Shirt|Work Uniform|UNIFORM|Size: 36|Colour: White|MRP ₹499
+fabric|Linen Fabric|Cotton Roll|TEXTILE|Width: 44 in|Unit: metre|MRP ₹199
+shoe|Canvas Sneakers|Leather Loafers|FOOTWEAR|UK size: 8|Colour: Black|MRP ₹1,299
+bag|Travel Backpack|Canvas Tote|BAGS & LUGGAGE|Capacity: 20 L|Colour: Tan|MRP ₹899
+glasses|Classic Belt|Fashion Sunglasses|ACCESSORIES|Style: A01|Colour: Black|MRP ₹499
+diamond|Silver Earrings|Pendant Necklace|JEWELLERY|Weight: ____ g|Finish: Silver tone|Item code: J01
+watch|Classic Watch|Mesh Strap Watch|TIMEPIECES|Dial: 38 mm|Strap: Steel|MRP ₹1,999
+# Grocery
+basket|Basmati Rice|Toor Dal|GROCERY|Net wt: 1 kg|Batch: ____|MRP ₹149
+basket|Breakfast Oats|Pasta Pack|DAILY ESSENTIALS|Net wt: 500 g|Best before: ____|MRP ₹129
+basket|Family Rice Pack|Cooking Oil|VALUE PACK|Net qty: ____|Batch: ____|MRP ₹499
+basket|Home Essentials|Kitchen Supplies|DEPARTMENT STORE|Pack: 1 unit|SKU: ____|MRP ₹199
+fruit|Fresh Apples|Mixed Vegetables|FRESH PRODUCE|Net wt: 500 g|Packed on: ____|Price ₹99
+grain|Premium Almonds|Cashew Kernels|DRY FRUITS|Net wt: 250 g|Batch: ____|MRP ₹299
+leaf|Millet Mix|Whole Wheat Flour|PANTRY|Net wt: 500 g|Packed on: ____|MRP ₹129
+milk|Fresh Milk|Paneer Pack|DAIRY|Net qty: 500 ml|Use by: ____|MRP ₹30
+basket|Hand Wash|Paper Napkins|GENERAL STORE|Pack: 1 unit|SKU: ____|MRP ₹79
+box|Bulk Sugar|Wholesale Rice|TRADE PACK|Net wt: 25 kg|Lot: ____|Rate: ____
+# Food & Beverage
+meal|Paneer Bowl|Veg Thali|KITCHEN|Order: ____|Packed at: ____|Serve fresh
+coffee|House Blend|Cold Coffee|CAFE|Size: 250 ml|Prepared: ____|Price ₹149
+burger|Veg Burger|French Fries|TAKEAWAY|Order: ____|Packed at: ____|Price ₹99
+meal|Rice Bowl|Meal Combo|CLOUD KITCHEN|Order: ____|Packed on: ____|Check order
+bakery|Butter Croissant|Multigrain Bread|BAKERY|Net wt: ____ g|Best before: ____|Price ₹89
+cake|Chocolate Cake|Cupcake Box|CAKE STUDIO|Net wt: ____ g|Made on: ____|MRP ₹499
+cake|Kaju Katli|Motichoor Laddu|SWEET SHOP|Net wt: 250 g|Best before: ____|MRP ₹249
+grain|Masala Chivda|Roasted Makhana|SNACKS|Net wt: 100 g|Batch: ____|MRP ₹79
+icecream|Vanilla Scoop|Chocolate Cup|ICE CREAM|Net qty: 100 ml|Keep frozen|Price ₹59
+cake|Dark Chocolate|Truffle Box|CONFECTIONERY|Net wt: ____ g|Batch: ____|MRP ₹199
+coffee|Masala Tea|Loose Leaf Tea|TEA HOUSE|Net wt: 100 g|Packed on: ____|MRP ₹149
+drink|Orange Juice|Mineral Water|BEVERAGES|Net qty: 250 ml|Packed on: ____|MRP ₹60
+snow|Frozen Peas|Frozen Corn|FROZEN FOODS|Net wt: 500 g|Storage: ____|MRP ₹129
+meal|Chicken Cuts|Fresh Mince|MEAT COUNTER|Net wt: ____ g|Pack date: ____|Price: ____
+fish|Fresh Fish|Prawn Pack|SEAFOOD|Net wt: ____ g|Pack date: ____|Price: ____
+# Healthcare & Beauty
+medical|Pharmacy Stock|Medicine Batch Tag|PHARMACY|Batch: ____|Expiry: ____|MRP: ____
+medical|Ward Asset|Hospital Supplies|HOSPITAL|Ward: ____|Asset ID: ____|Inventory
+medical|Clinic File|Clinic Supplies|CLINIC|File ID: ____|Date: ____|Reference
+medical|Sample Label|Lab Container|DIAGNOSTICS|Sample ID: ____|Collected: ____|For lab use
+medical|Equipment Asset|Service Tag|MEDICAL EQUIPMENT|Model: ____|Serial: ____|Asset ID
+bottle|Lip Color|Face Cream|COSMETICS|Shade: ____|Batch: ____|MRP ₹299
+bottle|Body Lotion|Cleansing Gel|BEAUTY|Net qty: 100 ml|Batch: ____|MRP ₹249
+scissors|Salon Product|Hair Care Pack|SALON|Product: ____|Batch: ____|Price: ____
+leaf|Massage Oil|Spa Essentials|SPA|Net qty: 100 ml|Batch: ____|MRP ₹399
+glasses|Optical Frame|Lens Case|EYEWEAR|Frame: ____|Style: ____|MRP ₹999
+# Electronics
+phone|Smartphone Box|Display Unit|MOBILE|Model: ____|Serial: ____|MRP: ____
+plug|USB Cable|Power Adapter|ACCESSORIES|Type: USB-C|Length: 1 m|MRP ₹299
+computer|Keyboard|Desktop Mouse|COMPUTER|Model: ____|Serial: ____|MRP ₹799
+computer|Laptop Stock|Laptop Charger|LAPTOP|Model: ____|Serial: ____|Stock ID
+plug|Bluetooth Speaker|Digital Clock|ELECTRONICS|Model: ____|Serial: ____|MRP: ____
+home|Mixer Grinder|Electric Kettle|APPLIANCES|Model: ____|Serial: ____|MRP: ____
+plug|LED Bulb|Switch Module|ELECTRICAL|Rating: ____|Model: ____|Price: ____
+camera|CCTV Camera|Security Recorder|SECURITY|Model: ____|Serial: ____|Asset ID
+phone|Phone Repair|Service Intake|SERVICE|Job ID: ____|Received: ____|Status: ____
+computer|Computer Repair|Device Service|SERVICE|Job ID: ____|Received: ____|Status: ____
+# Home
+tool|Door Hinge|Screw Set|HARDWARE|Size: ____|Pack: ____|MRP ₹149
+tool|Spanner Set|Measuring Tape|TOOLS|Size: ____|Model: ____|MRP ₹399
+chair|Dining Chair|Side Table|FURNITURE|Finish: ____|Model: ____|Price: ____
+home|Decor Vase|Wall Art|HOME DECOR|Material: ____|Colour: ____|MRP ₹499
+meal|Storage Jar|Kitchen Utensil|KITCHENWARE|Capacity: ____|Material: ____|MRP ₹299
+cup|Stoneware Mug|Dinner Plate|CROCKERY|Pack: 1 piece|Colour: ____|MRP ₹249
+home|Basin Fitting|Bathroom Set|SANITARYWARE|Model: ____|Finish: ____|Price: ____
+tool|Pipe Coupler|PVC Connector|PLUMBING|Size: ____|Material: ____|Price: ____
+bottle|Wall Paint|Wood Finish|PAINT|Volume: ____|Shade: ____|MRP: ____
+tile|Ceramic Tile|Floor Tile|TILES|Size: ____|Batch: ____|Rate: ____
+box|Cement Stock|Building Supplies|CONSTRUCTION|Net wt: ____|Lot: ____|Rate: ____
+tool|Steel Rod|Metal Sheet|METAL STOCK|Grade: ____|Size: ____|Lot: ____
+# Lifestyle
+gift|Gift Box|Thank You Tag|GIFT STUDIO|Packed by: ____|Collection: ____|With care
+toy|Wooden Toy|Puzzle Set|PLAY COLLECTION|Age: ____|Item: ____|MRP ₹399
+book|Notebook|Pen Set|STATIONERY|Size: A5|Pack: ____|MRP ₹99
+book|Book Stock|Reading Journal|BOOK SHOP|Author: ____|ISBN: ____|MRP: ____
+shoe|Training Gear|Sports Ball|SPORTS|Size: ____|Colour: ____|MRP ₹599
+tool|Dumbbell|Resistance Band|FITNESS|Weight: ____|Model: ____|MRP ₹799
+flower|Seasonal Bouquet|Flower Pot|FLORIST|Packed on: ____|Order: ____|Price: ____
+gift|Pooja Kit|Incense Pack|POOJA ITEMS|Pack: ____|Batch: ____|MRP ₹149
+gift|Handcrafted Basket|Artisan Decor|HANDICRAFT|Material: ____|Collection: ____|MRP ₹499
+gift|Party Favor|Celebration Pack|PARTY SUPPLIES|Pieces: ____|Theme: ____|MRP ₹199
+# Auto
+tool|Brake Pad Set|Oil Filter|AUTO PARTS|Part no: ____|Fitment: ____|MRP: ____
+car|Car Phone Mount|Car Mat Set|CAR ACCESSORIES|Model: ____|Colour: ____|MRP ₹499
+car|Bike Grip Set|Helmet Accessory|BIKE ACCESSORIES|Model: ____|Fitment: ____|MRP ₹399
+wheel|Tyre Stock|Wheel Tag|TYRES|Size: ____|Batch: ____|Stock ID
+plug|Automotive Battery|Battery Terminal|BATTERY|Rating: ____|Serial: ____|MRP: ____
+tool|Vehicle Job Card|Service Due Tag|WORKSHOP|Job: ____|Vehicle: ____|Due: ____
+# Agriculture
+leaf|Garden Soil|Farm Supplies|AGRICULTURE|Net wt: ____|Lot: ____|Price: ____
+grain|Seed Packet|Fertilizer Pack|GROWING SUPPLIES|Net wt: ____|Batch: ____|MRP: ____
+plant|Indoor Plant|Herb Seedling|PLANT NURSERY|Plant: ____|Care: ____|Price ₹199
+paw|Pet Food Pack|Pet Treats|PET SUPPLIES|Net wt: ____|Batch: ____|MRP ₹299
+# Manufacturer
+shirt|Garment Carton|Production Tag|GARMENT UNIT|Style: ____|Batch: ____|Qty: ____
+meal|Food Batch|Packing Lot|FOOD UNIT|Batch: ____|Packed: ____|Net wt: ____
+tool|Production Lot|QC Tag|MANUFACTURING|Lot: ____|Checked by: ____|Status: ____
+box|Carton Material|Label Roll|PACKAGING|Size: ____|Qty: ____|Batch: ____
+box|Trade Carton|Wholesale SKU|DISTRIBUTION|SKU: ____|Units: ____|Case ID
+box|Shelf Bin|Stock Location|WAREHOUSE|Aisle: ____|Bin: ____|Location ID
+# Courier
+truck|Courier Parcel|Dispatch Sticker|COURIER|To: ____|PIN: ____|AWB: ____
+truck|Consignment|Route Label|LOGISTICS|Route: ____|Hub: ____|Track ID
+truck|Transport Carton|Freight Tag|TRANSPORT|LR no: ____|Destination: ____|Weight: ____
+box|Online Order|Return Parcel|E-COMMERCE|Order: ____|To: ____|AWB: ____
+box|Moving Carton|Room Inventory|PACKERS & MOVERS|Room: ____|Box: ____|Handle with care

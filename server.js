@@ -180,6 +180,7 @@ app.post('/api/verify-admin-password', adminSecurity.loginLimiter, (req, res) =>
 
 // Enforce admin authorization BEFORE mounting existing routes.
 app.use(adminSecurity.apiPolicy);
+app.use('/api/label-templates-v2', require('./routes/labelTemplatesV2'));
 app.use('/api/label-borders-v2', require('./routes/labelBordersV2'));
 
 // Mount other routes
