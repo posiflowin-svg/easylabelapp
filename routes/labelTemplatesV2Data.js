@@ -1,5 +1,6 @@
 'use strict';
 const rows=require('./labelTemplatesV2.catalogue.json');
+const visualRows=require('./labelTemplatesV2.visual.catalogue.json');
 const taxonomy=require('../data/industryTaxonomy.json');
 function str(value,max=120){return typeof value==='string'?value.trim().slice(0,max):'';}
 function filters(q={}){
@@ -9,7 +10,8 @@ function filters(q={}){
 }
 function pageTemplates(query){
  const f=filters(query);
- const matches=rows.filter(r=>(!f.main||r.mainCategory===f.main)&&(!f.sub||r.subCategory===f.sub)&&(!f.size||r.width+'x'+r.height===f.size)&&(!f.q||[r.name,r.mainCategory,r.subCategory,r.style,r.width+'x'+r.height,...r.items.filter(i=>i.type==='Text').map(i=>i.value)].join(' ').toLowerCase().includes(f.q)));
+ const catalogue=String(query?.revision)==='88'?[...visualRows,...rows]:rows;
+ const matches=catalogue.filter(r=>(!f.main||r.mainCategory===f.main)&&(!f.sub||r.subCategory===f.sub)&&(!f.size||r.width+'x'+r.height===f.size)&&(!f.q||[r.name,r.mainCategory,r.subCategory,r.style,r.width+'x'+r.height,...r.items.filter(i=>i.type==='Text').map(i=>i.value)].join(' ').toLowerCase().includes(f.q)));
  const items=matches.slice(f.offset,f.offset+f.limit);
  return {version:1,total:matches.length,nextOffset:f.offset+items.length<matches.length?f.offset+items.length:null,items};
 }
