@@ -123,5 +123,8 @@
     "Transport Company",
     "E-commerce Shipping",
     "Packers & Movers"
+  ],
+  "Other": [
+    "General"
   ]
 }
