@@ -133,22 +133,33 @@ async function requestDeletion(token){
     {new:true,upsert:true,setDefaultsOnInsert:true});
   return {success:true,status:request.status};
 }
-const {registrationInput,businessInput}=require('./registration-domain');
+const {registrationInput,businessInput,storedMobileRevision,provisionalMobileDecision,verifiedMobileDecision}=require('./registration-domain');
 async function provisional(body,ip){
   const data=registrationInput(body);await ready();
   await rate('registration-ip:'+ip,120);await rate('registration-key:'+data.id,30);
   const {id,...fields}=data;
-  // Only the holder of a high-entropy device secret may update this record.
-  // Never find/merge a registration by phone alone and never demote a verified row.
-  let row=await Registration.findById(id);
-  if(!row){
-    try{row=await Registration.create({_id:id,...fields,mobileVerified:false});}
-    catch(e){if(e.code!==11000)throw e;row=await Registration.findById(id);}
+  // A device secret may update only its own unverified registration.
+  // A stale request is ignored; it cannot revert a later correction or
+  // demote a verified row. Never look up or merge records by phone alone.
+  for(let attempt=0;attempt<5;attempt++){
+    let row=await Registration.findById(id);
+    if(!row){
+      try{
+        await Registration.create({_id:id,...fields,mobileVerified:false});
+        return {success:true};
+      }catch(e){if(e.code!==11000)throw e;continue;}
+    }
+    if(provisionalMobileDecision(row,data)==='ignore')return {success:true};
+    const revision=storedMobileRevision(row);
+    const filter={_id:id,mobileVerified:false,linkedUserId:null,phone:row.phone,
+      countryIso:row.countryIso,dialCode:row.dialCode,
+      ...(revision===0?{$or:[{mobileRevision:0},{mobileRevision:{$exists:false}}]}:{mobileRevision:revision})};
+    const updated=await Registration.updateOne(filter,{$set:fields});
+    if(updated.matchedCount===1)return {success:true};
+    // A concurrent correction or OTP transaction won. Read the new revision
+    // and re-evaluate instead of overwriting it.
   }
-  d.check(row&&row.phone===fields.phone&&row.dialCode===fields.dialCode&&row.countryIso===fields.countryIso,409,'Registration number changed. Start a new profile.');
-  if(!row.mobileVerified)await Registration.updateOne({_id:id,mobileVerified:false},{$set:fields});
-  // Return no account identity, verification state or other private data.
-  return {success:true};
+  d.fail(409,'Registration changed. Please retry.');
 }
 // This is called inside the verified OTP transaction and is also safe to
 // retry using an authenticated session when synchronising business choices.
@@ -159,9 +170,14 @@ async function linkVerifiedRegistration(data,phone,userId,s){
   if(!row){
     [row]=await Registration.create([{_id:id,...fields,mobileVerified:false}],{session:s});
   }
-  d.check(row.phone===phone&&row.countryIso==='IN'&&row.dialCode==='91'&&(!row.linkedUserId||String(row.linkedUserId)===userId),403,'Mobile verification does not match this profile.');
+  verifiedMobileDecision(row,data,phone,userId);
   const business=businessInput(data);
-  await Registration.updateOne({_id:id},{$set:{mobileVerified:true,linkedUserId:userId,verifiedAt:row.verifiedAt||new Date(),...(!row.mobileVerified?{name:fields.name}:{}),...business}},{session:s});
+  // OTP is for the corrected number. The correction and verification become
+  // one transaction, including when provisional sync was delayed/offline.
+  const pending=!row.mobileVerified&&!row.linkedUserId;
+  await Registration.updateOne({_id:id},{$set:{mobileVerified:true,linkedUserId:userId,verifiedAt:row.verifiedAt||new Date(),
+    ...(pending?{name:fields.name,phone:fields.phone,countryIso:fields.countryIso,dialCode:fields.dialCode,mobileRevision:fields.mobileRevision}:{}),
+    ...business}},{session:s});
   if(business.businessCategory)await User.updateOne({_id:userId},{$set:business},{session:s});
   return {success:true};
 }

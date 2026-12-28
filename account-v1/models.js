@@ -23,6 +23,7 @@ const claimSchema=new Schema({
 const registrationSchema=new Schema({
   _id:{type:String,required:true},name:{type:String,required:true},
   phone:{type:String,required:true,index:true},countryIso:{type:String,required:true},dialCode:{type:String,required:true},
+  mobileRevision:{type:Number,default:0},
   mobileVerified:{type:Boolean,default:false,index:true},linkedUserId:{type:Schema.Types.ObjectId,index:true},verifiedAt:Date,
   businessCategory:String,businessSubcategory:String
 },{timestamps:true,collection:'easy_label_account_registrations'});
