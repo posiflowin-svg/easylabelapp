@@ -4,6 +4,7 @@ const security=require('../middleware/adminSecurity');
 const d=require('./domain');
 const {Product,Media,Order,Outbox,ready,transaction}=require('./models');
 const orders=require('./orders');
+const accounts=require('../account-v1/service');
 const router=express.Router();
 function errorResponse(err,req,res){
   if(err.code===11000)return res.status(409).json({error:'SKU or order ID already exists. Please use unique SKUs.'});
@@ -54,8 +55,24 @@ function limitCheckout(req,res,next){
   next();
 }
 router.post('/quote',limitCheckout,wrap(async(req,res)=>res.json(await orders.quote(req.body))));
-router.post('/orders',limitCheckout,wrap(async(req,res)=>res.status(201).json(await orders.createOrder(req.body,orders.orderToken(req)))));
-router.get('/orders/current',limitCheckout,wrap(async(req,res)=>res.json(await orders.current(orders.orderToken(req)))));
+async function shopAccount(req,required=false){
+  const token=req.get('x-easy-label-account');
+  if(!token&&!required)return null; // old guest clients continue to work
+  d.check(token,'Please verify your mobile number before shopping.',401);
+  return accounts.authenticate(token);
+}
+router.post('/orders',limitCheckout,wrap(async(req,res)=>{
+  const account=await shopAccount(req,process.env.SHOP_V2_REQUIRE_ACCOUNT==='true');
+  res.status(201).json(await orders.createOrder(req.body,orders.orderToken(req),account?.id||null));
+}));
+router.get('/orders/current',limitCheckout,wrap(async(req,res)=>{
+  const account=await shopAccount(req);
+  res.json(await orders.current(orders.orderToken(req),account?.id||null));
+}));
+router.get('/my-orders',limitCheckout,wrap(async(req,res)=>{
+  const account=await shopAccount(req,true);
+  res.json(await orders.myOrders(account.id));
+}));
 
 // Reuse existing Easy Label administrator session and enforce same-origin writes.
 router.use('/admin',security.requireAdmin,(req,res,next)=>{

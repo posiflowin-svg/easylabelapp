@@ -77,7 +77,21 @@ const register = async (req, res) => {
         // Create the referral code before the first save. This avoids a duplicate
         // null value on older MongoDB unique referralCode indexes.
         user.referralCode = generateReferralCode(user._id.toString());
-        await user.save();
+        // Keep legacy registration functional, but share the new mobile-claim
+        // transaction when mobile OTP is enabled. Never mark old registrations
+        // OTP verified until the customer actually completes verification.
+        if (process.env.ACCOUNT_SESSION_SECRET && /^[6-9][0-9]{9}$/.test(phone)) {
+            const { transaction, Claim } = require('../account-v1/models');
+            const { findLegacy } = require('../account-v1/service');
+            await transaction(async session => {
+                const { user: existing, claim } = await findLegacy(phone, session);
+                if (existing || claim) throw Object.assign(new Error('Mobile number already registered. Please login.'), { status: 409 });
+                await User.create([user.toObject()], { session });
+                await Claim.create([{ _id: phone, userId: user._id }], { session });
+            });
+        } else {
+            await user.save();
+        }
 
         return res.status(201).json({
             success: true,
@@ -87,7 +101,8 @@ const register = async (req, res) => {
             user: publicUser(user)
         });
     } catch (error) {
-        console.error('Register error:', error);
+        if (error.status === 409) return res.status(409).json({ success: false, message: error.message });
+        console.error('Register error:', error.code || error.name);
         if (error && error.code === 11000) {
             return res.status(409).json({ success: false, message: 'Email, mobile number, or referral code already exists' });
         }

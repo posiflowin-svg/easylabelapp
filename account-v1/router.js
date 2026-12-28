@@ -1,0 +1,26 @@
+'use strict';
+const express=require('express');
+const service=require('./service');
+const router=express.Router();
+const {adminPage}=require('../middleware/adminSecurity');
+const {renderRegistrations}=require('./registration-admin');
+const wrap=fn=>(req,res)=>Promise.resolve().then(()=>fn(req,res)).catch(err=>{
+  if(err.status>=400&&err.status<600)return res.status(err.status).json({error:err.message});
+  if(err.code===11000)return res.status(409).json({error:'Account changed while verifying. Please request a new OTP.'});
+  console.error('[ACCOUNT_V1]',req.method,req.path,err.code||err.name);
+  return res.status(503).json({error:'Account service is temporarily unavailable. Please try again.'});
+});
+const bearer=req=>(req.get('authorization')||'').replace(/^Bearer /,'');
+router.use((req,res,next)=>{res.set('Cache-Control','no-store');res.set('X-Content-Type-Options','nosniff');next();});
+router.get('/admin/registrations',adminPage,wrap(renderRegistrations));
+router.post('/registration',wrap(async(req,res)=>res.json(await service.provisional(req.body,req.ip||'unknown'))));
+router.post('/registration/link',wrap(async(req,res)=>res.json(await service.linkRegistration(bearer(req),req.body,req.ip||'unknown'))));
+router.patch('/profile/business',wrap(async(req,res)=>res.json(await service.updateBusiness(bearer(req),req.body))));
+router.post('/otp/request',wrap(async(req,res)=>res.json(await service.requestOtp(req.body?.phone,req.ip||'unknown'))));
+router.post('/otp/verify',wrap(async(req,res)=>res.json(await service.verifyOtp(req.body?.challengeId,req.body?.code,req.ip||'unknown',req.body?.registration))));
+router.post('/register',wrap(async(req,res)=>res.json(await service.register(req.body?.registrationToken,req.body?.name,req.body?.registration))));
+router.post('/session/refresh',wrap(async(req,res)=>res.json(await service.refresh(req.body?.refreshToken))));
+router.get('/profile',wrap(async(req,res)=>res.json({profile:await service.authenticate(bearer(req))})));
+router.patch('/profile',wrap(async(req,res)=>res.json({profile:await service.updateProfile(bearer(req),req.body?.name)})));
+router.post('/deletion-request',wrap(async(req,res)=>res.json(await service.requestDeletion(bearer(req)))));
+module.exports=router;

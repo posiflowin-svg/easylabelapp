@@ -28,17 +28,18 @@ async function razorpay(path,method='GET',data){
   if(!response.ok)throw Error('Payment provider unavailable.');
   return response.json();
 }
-async function createOrder(body,token){
+const sameOwner=(o,accountUserId)=>String(o.accountUserId||'')===String(accountUserId||'');
+async function createOrder(body,token,accountUserId=null){
   const tokenHash=d.sha(token),requestHash=d.requestFingerprint(body);
   let existing=await Order.findOne({tokenHash}).select('+requestHash').lean();
-  if(existing){d.check(existing.requestHash===requestHash,'An earlier checkout attempt exists. Open My Orders to recover it.',409);return publicOrder(existing);}
+  if(existing){d.check(sameOwner(existing,accountUserId)&&existing.requestHash===requestHash,'An earlier checkout attempt exists. Open My Orders to recover it.',409);return publicOrder(existing);}
   const cfg=d.config();
   let result;
   try{
     result=await transaction(async session=>{
       existing=await Order.findOne({tokenHash}).select('+requestHash').session(session).lean();
       if(existing){
-        d.check(existing.requestHash===requestHash,'An earlier checkout attempt exists. Open My Orders to recover it.',409);
+        d.check(sameOwner(existing,accountUserId)&&existing.requestHash===requestHash,'An earlier checkout attempt exists. Open My Orders to recover it.',409);
         return {order:existing,created:false};
       }
       const q=d.quote(body,await productsFor(body,session),cfg);
@@ -48,14 +49,14 @@ async function createOrder(body,token){
           {$inc:{'variants.$.stock':-l.quantity,revision:1}},{session});
         d.check(upd.modifiedCount===1,'Stock or product price changed. Review your cart.',409);
       }
-      const [order]=await Order.create([{id:'PSF-'+crypto.randomBytes(9).toString('hex').toUpperCase(),tokenHash,requestHash,details:q,payment:q.payment,status:q.payment==='cod'?'confirmed_cod':'creating_payment',total:q.total}],{session});
+      const [order]=await Order.create([{id:'PSF-'+crypto.randomBytes(9).toString('hex').toUpperCase(),tokenHash,requestHash,accountUserId,details:q,payment:q.payment,status:q.payment==='cod'?'confirmed_cod':'creating_payment',total:q.total}],{session});
       if(q.payment==='cod')await orderEvent(order,'order.confirmed',session);
       return {order:order.toObject(),created:true};
     });
   }catch(e){
     if(e.code===11000){
       existing=await Order.findOne({tokenHash}).select('+requestHash').lean();
-      if(existing){d.check(existing.requestHash===requestHash,'An earlier checkout attempt exists. Open My Orders to recover it.',409);return publicOrder(existing);}
+      if(existing){d.check(sameOwner(existing,accountUserId)&&existing.requestHash===requestHash,'An earlier checkout attempt exists. Open My Orders to recover it.',409);return publicOrder(existing);}
     }
     throw e;
   }
@@ -77,9 +78,13 @@ async function createOrder(body,token){
   }
   return publicOrder(await Order.findOne({id:o.id}).lean());
 }
-async function current(token){
+async function myOrders(accountUserId){
+  const rows=await Order.find({accountUserId}).sort({createdAt:-1,_id:-1}).limit(100).lean();
+  return {orders:rows.map(publicOrder)};
+}
+async function current(token,accountUserId=null){
   const o=await Order.findOne({tokenHash:d.sha(token)}).lean();
-  d.check(o,'No order exists for this attempt.',404);return publicOrder(o);
+  d.check(o&&(!o.accountUserId||sameOwner(o,accountUserId)),'No order exists for this attempt.',404);return publicOrder(o);
 }
 async function restoreStock(o,session){
   for(const l of o.details.items){
@@ -171,4 +176,4 @@ function startWorker(){
   if(worker||!env.SHOP_V2_CRM_ORDER_WEBHOOK_URL||!env.SHOP_V2_CRM_ORDER_WEBHOOK_SECRET)return;
   worker=setInterval(()=>void flushOutbox(),15000);worker.unref();
 }
-module.exports={orderToken,publicOrder,quote,createOrder,current,webhook,statusChange,startWorker,reserved,flushOutbox};
+module.exports={orderToken,publicOrder,quote,createOrder,current,myOrders,webhook,statusChange,startWorker,reserved,flushOutbox};

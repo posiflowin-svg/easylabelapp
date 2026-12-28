@@ -19,6 +19,9 @@ const userSchema = new Schema({
         recordedAt: Date,
         noticeVersion: String
     },
+    mobileVerifiedAt: { type: Date },
+    businessCategory: { type: String },
+    businessSubcategory: { type: String },
     password: {
         type: String
     },

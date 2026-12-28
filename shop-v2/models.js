@@ -24,9 +24,11 @@ const mediaSchema=new Schema({
 mediaSchema.index({expiresAt:1},{expireAfterSeconds:0});
 const orderSchema=new Schema({
   id:{type:String,required:true,unique:true},tokenHash:{type:String,required:true,unique:true,select:false},requestHash:{type:String,required:true,select:false},
+  accountUserId:{type:Schema.Types.ObjectId,default:null},
   details:{type:Schema.Types.Mixed,required:true},status:{type:String,required:true,index:true},payment:{type:String,required:true},total:{type:Number,required:true},
   linkId:{type:String,unique:true,sparse:true},linkUrl:String,paymentId:{type:String,unique:true,sparse:true},trackingNumber:String,carrier:String
 },{timestamps:true,collection:'easy_label_shop_v2_orders'});
+orderSchema.index({accountUserId:1,createdAt:-1});
 const outboxSchema=new Schema({
   eventId:{type:String,required:true,unique:true},orderId:{type:String,required:true,index:true},payload:{type:Schema.Types.Mixed,required:true},
   attempts:{type:Number,default:0},nextAt:{type:Date,default:Date.now,index:true},sentAt:{type:Date,default:null},leaseUntil:{type:Date,default:null},leaseId:String

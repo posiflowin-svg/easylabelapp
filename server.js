@@ -193,6 +193,7 @@ app.use('/api/template-bulk', require('./routes/templateBulk'));
 app.use('/api/template', TemplateRoute);
 app.use('/api/appversion', AppVersionRoute);
 app.use('/api/showad', ShowADRoute);
+app.use('/api/account/v1', require('./account-v1/router'));
 app.use('/api', AuthRoute);
 app.use('/api/shopping', BannerRoutes);
 app.use('/api/order', OrderRoutes);
