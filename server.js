@@ -6,6 +6,7 @@ const bodyParser = require('body-parser');
 const path = require('path');
 const session = require('express-session');
 const adminSecurity = require('./middleware/adminSecurity');
+const shopV2 = require('./shop-v2/router');
 
 const AuthRoute = require('./routes/auth');
 const TemplateRoute = require('./routes/template');
@@ -67,6 +68,8 @@ app.use(session({
 
 app.use(morgan('dev'));
 app.post('/api/order/payment/webhook', express.raw({type:'application/json',limit:'256kb'}), require('./routes/razorpayWebhook'));
+// New Shop V2 uses its own secret and raw signed Payment Link events.
+app.post('/api/shop/v1/webhooks/razorpay', express.raw({type:'application/json',limit:'256kb'}), shopV2.webhook);
 app.use(bodyParser.urlencoded({ extended: true }));
 app.use(bodyParser.json({ limit: process.env.JSON_BODY_LIMIT || '15mb' }));
 // Border files uploaded from the admin are persisted in MongoDB.
@@ -122,6 +125,8 @@ app.get('/sells_users', adminSecurity.adminPage, (req, res) => {
 
 app.get('/premium-management', adminSecurity.adminPage, PremiumController.page);
 app.get('/shop-management', adminSecurity.adminPage, ProductController.page);
+app.get('/shop-v2-management', adminSecurity.adminPage, shopV2.adminPage);
+app.get('/shop-v2-admin.js', adminSecurity.adminPage, shopV2.adminScript);
 app.get('/border-management', adminSecurity.adminPage, BorderController.page);
 app.get('/icon-library', adminSecurity.adminPage, IconLibraryController.page);
 app.get('/icon-assets/:categoryId/:iconId', IconLibraryController.asset);
@@ -194,6 +199,8 @@ app.use('/api/order', OrderRoutes);
 app.use('/api/admin/payment-exceptions', require('./routes/paymentExceptions'));
 app.use('/api/coupon', couponRoutes);
 app.use('/api/products', productRoutes);
+// Independent MongoDB catalogue: old Android /api/products and /api/order remain unchanged.
+app.use('/api/shop/v1', shopV2.router);
 app.use('/api/pos-enquiries', require('./routes/posEnquiries'));
 app.use('/api/colors', colorRoutes);
 app.use('/api/walletuser', walletUserRoutes);
@@ -229,5 +236,6 @@ app.listen(PORT, () => {
     console.log('Server is running on port ' + PORT);
     console.info('[ADMIN_AUTH_CONFIG] source=' + (process.env.ADMIN_PASSWORD ? 'ADMIN_PASSWORD' : (process.env.POS_ENQUIRY_ADMIN_PASSWORD ? 'POS_ENQUIRY_ADMIN_PASSWORD' : 'NOT_CONFIGURED')));
     notificationScheduler.start();
+    shopV2.startWorker();
     require('./routes/posEnquiries').startCrmRetryWorker();
 });
