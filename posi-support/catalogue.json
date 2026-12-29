@@ -202,20 +202,25 @@
     ],
     "steps": [
       {
-        "text": "Tap Text to insert a sample text element. It will be selected automatically.",
+        "text": "Tap Text to create a sample text element.",
         "targets": [
           "text:Text"
         ]
       },
       {
-        "text": "Tap the font control in the selected text inspector. Scroll if needed.",
+        "text": "Tap the Font style control for the selected element.",
         "targets": [
+          "key:posi-font-style",
+          "text:Font style",
           "text:Font"
         ]
       },
       {
-        "text": "Choose an installed font and apply it. Check its script support and preview.",
-        "targets": []
+        "text": "Choose a font. For a different writing system use Add Regional Language.",
+        "targets": [
+          "text:Add Regional Language",
+          "text:Regional"
+        ]
       }
     ]
   },
@@ -268,21 +273,6 @@
       "multilingual",
       "multiple language",
       "regional font",
-      "hindi language",
-      "gujarati text",
-      "marathi",
-      "tamil",
-      "telugu",
-      "bengali",
-      "arabic",
-      "हिंदी",
-      "ગુજરાતી",
-      "मराठी",
-      "தமிழ்",
-      "తెలుగు",
-      "বাংলা",
-      "اردو",
-      "العربية",
       "idioma",
       "langue",
       "use multiple language",
@@ -290,34 +280,52 @@
       "multi language",
       "multiple languages",
       "different language",
-      "any language text"
+      "any language text",
+      "add regional language",
+      "type hindi or regional language",
+      "regional language typing",
+      "regional language add",
+      "regional font style",
+      "दूसरी भाषा में लेबल",
+      "भाषा बदलें",
+      "બીજી ભાષામાં લખવું",
+      "dusri bhasha mein label"
     ],
     "steps": [
       {
-        "text": "Tap Text to insert a sample text element. It will be selected automatically.",
+        "text": "Tap Text to create a sample text element.",
         "targets": [
           "text:Text"
         ]
       },
       {
-        "text": "Tap Edit to open Edit text.",
+        "text": "With the sample text selected, tap Font style in the label designer properties. Scroll the properties if necessary.",
+        "targets": [
+          "key:posi-font-style",
+          "text:Font style",
+          "text:Font"
+        ]
+      },
+      {
+        "text": "In the font picker, tap Add Regional Language. If the picker separates font categories, open Regional first.",
+        "targets": [
+          "text:Add Regional Language",
+          "text:Regional Language",
+          "text:Regional"
+        ]
+      },
+      {
+        "text": "Choose the language you want and its font. Enter or paste the actual words in that script and apply the regional entry; a font alone does not translate text.",
+        "targets": []
+      },
+      {
+        "text": "Back on the label, tap Edit to verify the actual regional words. If the original sample was retained, type or paste the intended words in the selected script.",
         "targets": [
           "text:Edit"
         ]
       },
       {
-        "text": "Tap Language to open the regional keyboard.",
-        "targets": [
-          "key:paragraph-regional-keyboard",
-          "text:Language"
-        ]
-      },
-      {
-        "text": "Choose the language, type or paste the actual content, then apply the keyboard result.",
-        "targets": []
-      },
-      {
-        "text": "Tap Apply text. Changing a font does not translate existing words.",
+        "text": "Tap Apply text to keep the reviewed content, then check the label preview before printing.",
         "targets": [
           "text:Apply text"
         ]
@@ -333,34 +341,62 @@
       "hindi font",
       "devanagari",
       "हिंदी में प्रिंट",
-      "hindi label"
+      "hindi label",
+      "hindi language",
+      "hindi typing",
+      "hindi me label",
+      "hindi font style",
+      "type hindi",
+      "type in hindi",
+      "write in hindi",
+      "print in hindi",
+      "hindi me label kaise banaye",
+      "मुझे हिंदी में लेबल कैसे बनाना है",
+      "हिंदी में लेबल कैसे बनाएं",
+      "हिंदी में लेबल बनाना",
+      "हिंदी में लिखना",
+      "हिंदी में लेबल"
     ],
     "steps": [
       {
-        "text": "Tap Text to insert a sample text element. It will be selected automatically.",
+        "text": "Tap Text to create a sample text element.",
         "targets": [
           "text:Text"
         ]
       },
       {
-        "text": "Tap Edit.",
+        "text": "With the sample text selected, tap Font style in the label designer properties. Scroll the properties if necessary.",
+        "targets": [
+          "key:posi-font-style",
+          "text:Font style",
+          "text:Font"
+        ]
+      },
+      {
+        "text": "In the font picker, tap Add Regional Language. If the picker separates font categories, open Regional first.",
+        "targets": [
+          "text:Add Regional Language",
+          "text:Regional Language",
+          "text:Regional"
+        ]
+      },
+      {
+        "text": "Choose Hindi and its appropriate font. Enter or paste the actual words in that script and apply the regional entry; a font alone does not translate text.",
+        "targets": [
+          "text:Hindi",
+          "text:हिंदी",
+          "text:हिन्दी",
+          "text:Devanagari"
+        ]
+      },
+      {
+        "text": "Back on the label, tap Edit to verify the actual regional words. If the original sample was retained, type or paste the intended words in the selected script.",
         "targets": [
           "text:Edit"
         ]
       },
       {
-        "text": "Tap Language, choose Hindi (Devanagari) if available.",
-        "targets": [
-          "key:paragraph-regional-keyboard",
-          "text:Language"
-        ]
-      },
-      {
-        "text": "Type or paste the actual text; use an appropriate regional font. Check shaping, direction and line spacing in the preview.",
-        "targets": []
-      },
-      {
-        "text": "Tap Apply text.",
+        "text": "Tap Apply text to keep the reviewed content, then check the label preview before printing.",
         "targets": [
           "text:Apply text"
         ]
@@ -375,34 +411,58 @@
     "aliases": [
       "gujarati font",
       "ગુજરાતી પ્રિન્ટ",
-      "ગુજરાતી લખવું"
+      "ગુજરાતી લખવું",
+      "gujarati language",
+      "gujarati typing",
+      "gujarati me label",
+      "gujarati font style",
+      "type gujarati",
+      "type in gujarati",
+      "write in gujarati",
+      "print in gujarati",
+      "gujarati me label kaise banaye",
+      "ગુજરાતી માં લેબલ કેવી રીતે બનાવવું",
+      "ગુજરાતીમાં લેબલ બનાવવું",
+      "ગુજરાતીમાં લખવું"
     ],
     "steps": [
       {
-        "text": "Tap Text to insert a sample text element. It will be selected automatically.",
+        "text": "Tap Text to create a sample text element.",
         "targets": [
           "text:Text"
         ]
       },
       {
-        "text": "Tap Edit.",
+        "text": "With the sample text selected, tap Font style in the label designer properties. Scroll the properties if necessary.",
+        "targets": [
+          "key:posi-font-style",
+          "text:Font style",
+          "text:Font"
+        ]
+      },
+      {
+        "text": "In the font picker, tap Add Regional Language. If the picker separates font categories, open Regional first.",
+        "targets": [
+          "text:Add Regional Language",
+          "text:Regional Language",
+          "text:Regional"
+        ]
+      },
+      {
+        "text": "Choose Gujarati and its appropriate font. Enter or paste the actual words in that script and apply the regional entry; a font alone does not translate text.",
+        "targets": [
+          "text:Gujarati",
+          "text:ગુજરાતી"
+        ]
+      },
+      {
+        "text": "Back on the label, tap Edit to verify the actual regional words. If the original sample was retained, type or paste the intended words in the selected script.",
         "targets": [
           "text:Edit"
         ]
       },
       {
-        "text": "Tap Language, choose Gujarati if available.",
-        "targets": [
-          "key:paragraph-regional-keyboard",
-          "text:Language"
-        ]
-      },
-      {
-        "text": "Type or paste the actual text; use an appropriate regional font. Check shaping, direction and line spacing in the preview.",
-        "targets": []
-      },
-      {
-        "text": "Tap Apply text.",
+        "text": "Tap Apply text to keep the reviewed content, then check the label preview before printing.",
         "targets": [
           "text:Apply text"
         ]
@@ -417,34 +477,57 @@
     "aliases": [
       "marathi font",
       "मराठीत प्रिंट",
-      "मराठी मजकूर"
+      "मराठी मजकूर",
+      "marathi language",
+      "marathi typing",
+      "marathi me label",
+      "marathi font style",
+      "type marathi",
+      "type in marathi",
+      "write in marathi",
+      "print in marathi",
+      "marathi me label kaise banaye",
+      "मराठीत लेबल कसे बनवायचे",
+      "मराठीमध्ये लिहा"
     ],
     "steps": [
       {
-        "text": "Tap Text to insert a sample text element. It will be selected automatically.",
+        "text": "Tap Text to create a sample text element.",
         "targets": [
           "text:Text"
         ]
       },
       {
-        "text": "Tap Edit.",
+        "text": "With the sample text selected, tap Font style in the label designer properties. Scroll the properties if necessary.",
+        "targets": [
+          "key:posi-font-style",
+          "text:Font style",
+          "text:Font"
+        ]
+      },
+      {
+        "text": "In the font picker, tap Add Regional Language. If the picker separates font categories, open Regional first.",
+        "targets": [
+          "text:Add Regional Language",
+          "text:Regional Language",
+          "text:Regional"
+        ]
+      },
+      {
+        "text": "Choose Marathi and its appropriate font. Enter or paste the actual words in that script and apply the regional entry; a font alone does not translate text.",
+        "targets": [
+          "text:Marathi",
+          "text:मराठी"
+        ]
+      },
+      {
+        "text": "Back on the label, tap Edit to verify the actual regional words. If the original sample was retained, type or paste the intended words in the selected script.",
         "targets": [
           "text:Edit"
         ]
       },
       {
-        "text": "Tap Language, choose Marathi (Devanagari) if available.",
-        "targets": [
-          "key:paragraph-regional-keyboard",
-          "text:Language"
-        ]
-      },
-      {
-        "text": "Type or paste the actual text; use an appropriate regional font. Check shaping, direction and line spacing in the preview.",
-        "targets": []
-      },
-      {
-        "text": "Tap Apply text.",
+        "text": "Tap Apply text to keep the reviewed content, then check the label preview before printing.",
         "targets": [
           "text:Apply text"
         ]
@@ -459,34 +542,55 @@
     "aliases": [
       "tamil font",
       "தமிழ் அச்சிட",
-      "தமிழ் எழுத்து"
+      "தமிழ் எழுத்து",
+      "tamil language",
+      "tamil typing",
+      "tamil me label",
+      "tamil font style",
+      "type tamil",
+      "type in tamil",
+      "write in tamil",
+      "print in tamil",
+      "tamil me label kaise banaye"
     ],
     "steps": [
       {
-        "text": "Tap Text to insert a sample text element. It will be selected automatically.",
+        "text": "Tap Text to create a sample text element.",
         "targets": [
           "text:Text"
         ]
       },
       {
-        "text": "Tap Edit.",
+        "text": "With the sample text selected, tap Font style in the label designer properties. Scroll the properties if necessary.",
+        "targets": [
+          "key:posi-font-style",
+          "text:Font style",
+          "text:Font"
+        ]
+      },
+      {
+        "text": "In the font picker, tap Add Regional Language. If the picker separates font categories, open Regional first.",
+        "targets": [
+          "text:Add Regional Language",
+          "text:Regional Language",
+          "text:Regional"
+        ]
+      },
+      {
+        "text": "Choose Tamil and its appropriate font. Enter or paste the actual words in that script and apply the regional entry; a font alone does not translate text.",
+        "targets": [
+          "text:Tamil",
+          "text:தமிழ்"
+        ]
+      },
+      {
+        "text": "Back on the label, tap Edit to verify the actual regional words. If the original sample was retained, type or paste the intended words in the selected script.",
         "targets": [
           "text:Edit"
         ]
       },
       {
-        "text": "Tap Language, choose Tamil if available.",
-        "targets": [
-          "key:paragraph-regional-keyboard",
-          "text:Language"
-        ]
-      },
-      {
-        "text": "Type or paste the actual text; use an appropriate regional font. Check shaping, direction and line spacing in the preview.",
-        "targets": []
-      },
-      {
-        "text": "Tap Apply text.",
+        "text": "Tap Apply text to keep the reviewed content, then check the label preview before printing.",
         "targets": [
           "text:Apply text"
         ]
@@ -500,34 +604,55 @@
     "title": "Print Telugu text",
     "aliases": [
       "telugu font",
-      "తెలుగు ప్రింట్"
+      "తెలుగు ప్రింట్",
+      "telugu language",
+      "telugu typing",
+      "telugu me label",
+      "telugu font style",
+      "type telugu",
+      "type in telugu",
+      "write in telugu",
+      "print in telugu",
+      "telugu me label kaise banaye"
     ],
     "steps": [
       {
-        "text": "Tap Text to insert a sample text element. It will be selected automatically.",
+        "text": "Tap Text to create a sample text element.",
         "targets": [
           "text:Text"
         ]
       },
       {
-        "text": "Tap Edit.",
+        "text": "With the sample text selected, tap Font style in the label designer properties. Scroll the properties if necessary.",
+        "targets": [
+          "key:posi-font-style",
+          "text:Font style",
+          "text:Font"
+        ]
+      },
+      {
+        "text": "In the font picker, tap Add Regional Language. If the picker separates font categories, open Regional first.",
+        "targets": [
+          "text:Add Regional Language",
+          "text:Regional Language",
+          "text:Regional"
+        ]
+      },
+      {
+        "text": "Choose Telugu and its appropriate font. Enter or paste the actual words in that script and apply the regional entry; a font alone does not translate text.",
+        "targets": [
+          "text:Telugu",
+          "text:తెలుగు"
+        ]
+      },
+      {
+        "text": "Back on the label, tap Edit to verify the actual regional words. If the original sample was retained, type or paste the intended words in the selected script.",
         "targets": [
           "text:Edit"
         ]
       },
       {
-        "text": "Tap Language, choose Telugu if available.",
-        "targets": [
-          "key:paragraph-regional-keyboard",
-          "text:Language"
-        ]
-      },
-      {
-        "text": "Type or paste the actual text; use an appropriate regional font. Check shaping, direction and line spacing in the preview.",
-        "targets": []
-      },
-      {
-        "text": "Tap Apply text.",
+        "text": "Tap Apply text to keep the reviewed content, then check the label preview before printing.",
         "targets": [
           "text:Apply text"
         ]
@@ -541,34 +666,55 @@
     "title": "Print Bengali text",
     "aliases": [
       "bengali font",
-      "বাংলা প্রিন্ট"
+      "বাংলা প্রিন্ট",
+      "bengali language",
+      "bengali typing",
+      "bengali me label",
+      "bengali font style",
+      "type bengali",
+      "type in bengali",
+      "write in bengali",
+      "print in bengali",
+      "bengali me label kaise banaye"
     ],
     "steps": [
       {
-        "text": "Tap Text to insert a sample text element. It will be selected automatically.",
+        "text": "Tap Text to create a sample text element.",
         "targets": [
           "text:Text"
         ]
       },
       {
-        "text": "Tap Edit.",
+        "text": "With the sample text selected, tap Font style in the label designer properties. Scroll the properties if necessary.",
+        "targets": [
+          "key:posi-font-style",
+          "text:Font style",
+          "text:Font"
+        ]
+      },
+      {
+        "text": "In the font picker, tap Add Regional Language. If the picker separates font categories, open Regional first.",
+        "targets": [
+          "text:Add Regional Language",
+          "text:Regional Language",
+          "text:Regional"
+        ]
+      },
+      {
+        "text": "Choose Bengali and its appropriate font. Enter or paste the actual words in that script and apply the regional entry; a font alone does not translate text.",
+        "targets": [
+          "text:Bengali",
+          "text:বাংলা"
+        ]
+      },
+      {
+        "text": "Back on the label, tap Edit to verify the actual regional words. If the original sample was retained, type or paste the intended words in the selected script.",
         "targets": [
           "text:Edit"
         ]
       },
       {
-        "text": "Tap Language, choose Bengali if available.",
-        "targets": [
-          "key:paragraph-regional-keyboard",
-          "text:Language"
-        ]
-      },
-      {
-        "text": "Type or paste the actual text; use an appropriate regional font. Check shaping, direction and line spacing in the preview.",
-        "targets": []
-      },
-      {
-        "text": "Tap Apply text.",
+        "text": "Tap Apply text to keep the reviewed content, then check the label preview before printing.",
         "targets": [
           "text:Apply text"
         ]
@@ -582,34 +728,55 @@
     "title": "Print Urdu text",
     "aliases": [
       "urdu font",
-      "اردو پرنٹ"
+      "اردو پرنٹ",
+      "urdu language",
+      "urdu typing",
+      "urdu me label",
+      "urdu font style",
+      "type urdu",
+      "type in urdu",
+      "write in urdu",
+      "print in urdu",
+      "urdu me label kaise banaye"
     ],
     "steps": [
       {
-        "text": "Tap Text to insert a sample text element. It will be selected automatically.",
+        "text": "Tap Text to create a sample text element.",
         "targets": [
           "text:Text"
         ]
       },
       {
-        "text": "Tap Edit.",
+        "text": "With the sample text selected, tap Font style in the label designer properties. Scroll the properties if necessary.",
+        "targets": [
+          "key:posi-font-style",
+          "text:Font style",
+          "text:Font"
+        ]
+      },
+      {
+        "text": "In the font picker, tap Add Regional Language. If the picker separates font categories, open Regional first.",
+        "targets": [
+          "text:Add Regional Language",
+          "text:Regional Language",
+          "text:Regional"
+        ]
+      },
+      {
+        "text": "Choose Urdu and its appropriate font. Enter or paste the actual words in that script and apply the regional entry; a font alone does not translate text.",
+        "targets": [
+          "text:Urdu",
+          "text:اردو"
+        ]
+      },
+      {
+        "text": "Back on the label, tap Edit to verify the actual regional words. If the original sample was retained, type or paste the intended words in the selected script.",
         "targets": [
           "text:Edit"
         ]
       },
       {
-        "text": "Tap Language, choose Urdu if available.",
-        "targets": [
-          "key:paragraph-regional-keyboard",
-          "text:Language"
-        ]
-      },
-      {
-        "text": "Type or paste the actual text; use an appropriate regional font. Check shaping, direction and line spacing in the preview.",
-        "targets": []
-      },
-      {
-        "text": "Tap Apply text.",
+        "text": "Tap Apply text to keep the reviewed content, then check the label preview before printing.",
         "targets": [
           "text:Apply text"
         ]
@@ -624,34 +791,55 @@
     "aliases": [
       "arabic font",
       "العربية طباعة",
-      "الخط العربي"
+      "الخط العربي",
+      "arabic language",
+      "arabic typing",
+      "arabic me label",
+      "arabic font style",
+      "type arabic",
+      "type in arabic",
+      "write in arabic",
+      "print in arabic",
+      "arabic me label kaise banaye"
     ],
     "steps": [
       {
-        "text": "Tap Text to insert a sample text element. It will be selected automatically.",
+        "text": "Tap Text to create a sample text element.",
         "targets": [
           "text:Text"
         ]
       },
       {
-        "text": "Tap Edit.",
+        "text": "With the sample text selected, tap Font style in the label designer properties. Scroll the properties if necessary.",
+        "targets": [
+          "key:posi-font-style",
+          "text:Font style",
+          "text:Font"
+        ]
+      },
+      {
+        "text": "In the font picker, tap Add Regional Language. If the picker separates font categories, open Regional first.",
+        "targets": [
+          "text:Add Regional Language",
+          "text:Regional Language",
+          "text:Regional"
+        ]
+      },
+      {
+        "text": "Choose Arabic and its appropriate font. Enter or paste the actual words in that script and apply the regional entry; a font alone does not translate text.",
+        "targets": [
+          "text:Arabic",
+          "text:العربية"
+        ]
+      },
+      {
+        "text": "Back on the label, tap Edit to verify the actual regional words. If the original sample was retained, type or paste the intended words in the selected script.",
         "targets": [
           "text:Edit"
         ]
       },
       {
-        "text": "Tap Language, choose Arabic if available.",
-        "targets": [
-          "key:paragraph-regional-keyboard",
-          "text:Language"
-        ]
-      },
-      {
-        "text": "Type or paste the actual text; use an appropriate regional font. Check shaping, direction and line spacing in the preview.",
-        "targets": []
-      },
-      {
-        "text": "Tap Apply text.",
+        "text": "Tap Apply text to keep the reviewed content, then check the label preview before printing.",
         "targets": [
           "text:Apply text"
         ]
@@ -919,23 +1107,25 @@
     ],
     "steps": [
       {
-        "text": "Tap Text to insert a sample text element. It will be selected automatically.",
+        "text": "Tap Text to create a sample text element.",
         "targets": [
           "text:Text"
         ]
       },
       {
-        "text": "Tap Edit.",
+        "text": "With the text selected, tap Edit. Dismiss the keyboard to see Formatting if needed.",
         "targets": [
           "text:Edit"
         ]
       },
       {
-        "text": "Adjust Line spacing in the Formatting card. Regional scripts have a safe minimum.",
-        "targets": []
+        "text": "Adjust Line spacing; regional scripts have a minimum safe spacing.",
+        "targets": [
+          "key:posi-line-spacing"
+        ]
       },
       {
-        "text": "Tap Apply text.",
+        "text": "After entering the actual words and applying the regional entry, tap Apply text. Preview the label before printing.",
         "targets": [
           "text:Apply text"
         ]
@@ -954,23 +1144,25 @@
     ],
     "steps": [
       {
-        "text": "Tap Text to insert a sample text element. It will be selected automatically.",
+        "text": "Tap Text to create a sample text element.",
         "targets": [
           "text:Text"
         ]
       },
       {
-        "text": "Tap Edit.",
+        "text": "With the text selected, tap Edit. Dismiss the keyboard to see Formatting if needed.",
         "targets": [
           "text:Edit"
         ]
       },
       {
-        "text": "Adjust the Letter spacing slider and check the live preview.",
-        "targets": []
+        "text": "Adjust Letter spacing and check the live preview.",
+        "targets": [
+          "key:posi-letter-spacing"
+        ]
       },
       {
-        "text": "Tap Apply text.",
+        "text": "After entering the actual words and applying the regional entry, tap Apply text. Preview the label before printing.",
         "targets": [
           "text:Apply text"
         ]
@@ -1024,34 +1216,45 @@
       "font not translating",
       "language not change",
       "translate text",
-      "font not showing language"
+      "font not showing language",
+      "font changed but still english",
+      "font change hindi not working"
     ],
     "steps": [
       {
-        "text": "Tap Text to insert a sample text element. It will be selected automatically.",
+        "text": "Tap Text to create a sample text element.",
         "targets": [
           "text:Text"
         ]
       },
       {
-        "text": "Tap Edit.",
+        "text": "With the sample text selected, tap Font style in the label designer properties. Scroll the properties if necessary.",
+        "targets": [
+          "key:posi-font-style",
+          "text:Font style",
+          "text:Font"
+        ]
+      },
+      {
+        "text": "In the font picker, tap Add Regional Language. If the picker separates font categories, open Regional first.",
+        "targets": [
+          "text:Add Regional Language",
+          "text:Regional Language",
+          "text:Regional"
+        ]
+      },
+      {
+        "text": "Choose the language you want and its font. Enter or paste the actual words in that script and apply the regional entry; a font alone does not translate text.",
+        "targets": []
+      },
+      {
+        "text": "Back on the label, tap Edit to verify the actual regional words. If the original sample was retained, type or paste the intended words in the selected script.",
         "targets": [
           "text:Edit"
         ]
       },
       {
-        "text": "Use Language to type the desired script.",
-        "targets": [
-          "key:paragraph-regional-keyboard",
-          "text:Language"
-        ]
-      },
-      {
-        "text": "Font selection changes visual typeface only; it does not translate content.",
-        "targets": []
-      },
-      {
-        "text": "Tap Apply text.",
+        "text": "Tap Apply text to keep the reviewed content, then check the label preview before printing.",
         "targets": [
           "text:Apply text"
         ]
@@ -1479,8 +1682,22 @@
     ],
     "steps": [
       {
-        "text": "Pinch on the design workspace to zoom, or tap the zoom controls. The physical label size is unchanged.",
-        "targets": []
+        "text": "Tap Zoom in or pinch to enlarge the design view.",
+        "targets": [
+          "key:label-zoom-in"
+        ]
+      },
+      {
+        "text": "Tap Zoom out to reduce it.",
+        "targets": [
+          "key:label-zoom-out"
+        ]
+      },
+      {
+        "text": "Reset to fit the screen; printing dimensions remain unchanged.",
+        "targets": [
+          "key:label-fit-screen"
+        ]
       }
     ]
   },
@@ -2167,8 +2384,10 @@
         ]
       },
       {
-        "text": "Select the barcode and choose Code 128, Code 39, EAN-13, EAN-8 or UPC-A in its format selector. Use a valid value for that format.",
-        "targets": []
+        "text": "Open the format dropdown and select the correct symbology. Check its required data length.",
+        "targets": [
+          "key:posi-barcode-format"
+        ]
       }
     ]
   },
@@ -2744,16 +2963,52 @@
     ],
     "steps": [
       {
-        "text": "Verify the workbook record preview shows distinct rows.",
+        "text": "Tap Excel.",
+        "targets": [
+          "text:Excel"
+        ]
+      },
+      {
+        "text": "Choose a workbook you control.",
+        "targets": [
+          "text:Choose file",
+          "text:Replace spreadsheet"
+        ]
+      },
+      {
+        "text": "Tap Choose fields.",
+        "targets": [
+          "text:Choose fields"
+        ]
+      },
+      {
+        "text": "Tap Review fields.",
+        "targets": [
+          "text:Review fields"
+        ]
+      },
+      {
+        "text": "Insert selected fields. The label editor displays the mapped record.",
         "targets": []
       },
       {
-        "text": "Check the field is linked to the intended column, not a fixed Text element.",
-        "targets": []
+        "text": "Inspect consecutive values; they must differ when the workbook does.",
+        "targets": [
+          "tooltip:Next Excel record"
+        ]
       },
       {
-        "text": "Use the latest app version, test two or three records at one copy each, then report the phone, printer model and preview results if duplicates continue.",
-        "targets": []
+        "text": "Check the selected field is linked to the desired column, not fixed Text.",
+        "targets": [
+          "text:Excel link",
+          "text:Link data"
+        ]
+      },
+      {
+        "text": "Test two or three records at one copy each. If duplicates persist, stop and report device, model and app version.",
+        "targets": [
+          "text:Print batch"
+        ]
       }
     ]
   },
@@ -2869,19 +3124,20 @@
     ],
     "steps": [
       {
-        "text": "Switch the printer on and load suitable label stock. Enable Bluetooth and grant the requested permission.",
+        "text": "Turn the printer on; load the correct roll and allow Bluetooth permission.",
         "targets": []
       },
       {
-        "text": "Refresh or scan for your printer.",
+        "text": "Tap Refresh printers to find nearby printers.",
         "targets": [
+          "tooltip:Refresh printers",
+          "text:Scan nearby devices",
           "text:Refresh",
-          "text:Scan again",
-          "text:Scan"
+          "text:Scan again"
         ]
       },
       {
-        "text": "Select your own printer by name, choose the label role and follow the actual connection prompt. Confirm Connected before printing.",
+        "text": "Tap your actual printer name. Confirm Connected before printing.",
         "targets": []
       }
     ]
@@ -2900,19 +3156,20 @@
     ],
     "steps": [
       {
-        "text": "Power the printer on. Ensure it is nearby, charged, and not busy on another phone.",
+        "text": "Turn the printer on; load the correct roll and allow Bluetooth permission.",
         "targets": []
       },
       {
-        "text": "Use Refresh to discover your printer again.",
+        "text": "Tap Refresh printers to find nearby printers.",
         "targets": [
+          "tooltip:Refresh printers",
+          "text:Scan nearby devices",
           "text:Refresh",
-          "text:Scan again",
-          "text:Scan"
+          "text:Scan again"
         ]
       },
       {
-        "text": "Select the correct printer, reconnect and test a single label. Do not repeat bulk jobs blindly.",
+        "text": "Tap your actual printer name. Confirm Connected before printing.",
         "targets": []
       }
     ]
@@ -2957,17 +3214,13 @@
     ],
     "steps": [
       {
-        "text": "Connect the correct printer with labels loaded.",
-        "targets": []
-      },
-      {
-        "text": "Tap Test print where available.",
+        "text": "Select and connect your actual printer. If Test print is displayed, tap it once.",
         "targets": [
           "text:Test print"
         ]
       },
       {
-        "text": "Confirm the actual physical test label; if unavailable, use the setup guide.",
+        "text": "Inspect the printed result before sending a job.",
         "targets": []
       }
     ]
@@ -3126,25 +3379,55 @@
   {
     "id": "blank-label",
     "category": "Printing & connection",
-    "destination": "printer",
+    "destination": "editor",
     "title": "Troubleshoot blank labels",
     "aliases": [
       "blank paper",
       "blank label",
       "nothing printed",
-      "garbage print"
+      "blank printing",
+      "blank print",
+      "printer printing blank",
+      "printing blank labels",
+      "empty print",
+      "blank page",
+      "white label",
+      "खाली प्रिंट",
+      "खाली लेबल",
+      "सादा प्रिंट",
+      "ખાલી પ્રિન્ટ",
+      "khali print",
+      "blank nikal raha"
     ],
     "steps": [
       {
-        "text": "Stop the print job. Check that the thermal side faces the print head, the lid is closed and the correct media size/mode is selected.",
+        "text": "Tap Size in the top toolbar. Compare the width and height in millimetres with your actual label sticker (not the backing or roll diameter).",
+        "targets": [
+          "text:Size"
+        ]
+      },
+      {
+        "text": "Choose the measured size; width is across the printer, height is the feed direction. For a fixed or multi-column roll, create a new design with the correct stock layout. Apply the size.",
         "targets": []
       },
       {
-        "text": "Connect to the correct printer role. Test one small text label first.",
+        "text": "Check the thermal-coated side faces the print head, the roll is seated correctly and the cover is closed. Check label mode and gap sensing for your model.",
         "targets": []
       },
       {
-        "text": "If the issue continues, note the printer model and app version; do not keep sending bulk jobs.",
+        "text": "Make sure the content is within the printable area. Add a small sample text if the practice label is empty.",
+        "targets": [
+          "text:Text"
+        ]
+      },
+      {
+        "text": "With one copy selected and the correct printer connected, tap Print yourself. Inspect the physical output before any bulk printing.",
+        "targets": [
+          "text:Print"
+        ]
+      },
+      {
+        "text": "If it is still blank, stop printing and check the actual printer model and paper type. Do not keep sending copies.",
         "targets": []
       }
     ]
@@ -3152,26 +3435,44 @@
   {
     "id": "alignment-print",
     "category": "Printing & connection",
-    "destination": "printer",
+    "destination": "editor",
     "title": "Fix label print alignment",
     "aliases": [
       "label misaligned",
       "print shifted",
       "off center printing",
-      "wrong label size"
+      "wrong label size",
+      "print alignment issue",
+      "size wrong print",
+      "print outside label",
+      "print cut off"
     ],
     "steps": [
       {
-        "text": "Measure the actual media and select the matching label size and stock layout.",
+        "text": "Tap Size in the top toolbar. Compare the width and height in millimetres with your actual label sticker (not the backing or roll diameter).",
+        "targets": [
+          "text:Size"
+        ]
+      },
+      {
+        "text": "Choose the measured size; width is across the printer, height is the feed direction. For a fixed or multi-column roll, create a new design with the correct stock layout. Apply the size.",
         "targets": []
       },
       {
-        "text": "Check gap/black-mark sensing according to the printer model and reload stock correctly.",
+        "text": "Check roll guides, media gap and sensor alignment. Do not change printer settings blindly.",
         "targets": []
       },
       {
-        "text": "Run one test print before a batch.",
-        "targets": []
+        "text": "Make sure the content is within the printable area. Add a small sample text if the practice label is empty.",
+        "targets": [
+          "text:Text"
+        ]
+      },
+      {
+        "text": "With one copy selected and the correct printer connected, tap Print yourself. Inspect the physical output before any bulk printing.",
+        "targets": [
+          "text:Print"
+        ]
       }
     ]
   },
@@ -3432,16 +3733,24 @@
     ],
     "steps": [
       {
-        "text": "Tap Create Label and select the actual multi-position stock layout.",
+        "text": "Choose the correct multi-position stock layout when creating the real label.",
         "targets": []
       },
       {
-        "text": "Set the label dimensions, row count, gap and printable web width to match the physical roll.",
+        "text": "Use the exact measured width, height, gap and printable web width.",
         "targets": []
       },
       {
-        "text": "Preview each position and print a test row.",
-        "targets": []
+        "text": "When the editor opens, tap a label position to edit it.",
+        "targets": [
+          "key:label-slot-0"
+        ]
+      },
+      {
+        "text": "Check the full row preview.",
+        "targets": [
+          "key:label-fit-screen"
+        ]
       }
     ]
   },
@@ -3932,11 +4241,13 @@
     ],
     "steps": [
       {
-        "text": "Open your profile/business settings to choose the main category and subcategory.",
-        "targets": []
+        "text": "Open Business preferences to select your main category and subcategory.",
+        "targets": [
+          "text:Business preferences"
+        ]
       },
       {
-        "text": "Home recommendations use the main category; Other shows a broader assortment.",
+        "text": "Select Other if no category fits. Recommendations update; saved designs remain unchanged.",
         "targets": []
       }
     ]
@@ -4205,6 +4516,5073 @@
       },
       {
         "text": "Reconnect to refresh prices, stock and checkout. Do not assume cached offers are still valid.",
+        "targets": []
+      }
+    ]
+  },
+  {
+    "id": "skip-label",
+    "category": "Printing & connection",
+    "destination": "editor",
+    "title": "Printer skips labels or feeds extra labels",
+    "aliases": [
+      "skip label",
+      "skipping labels",
+      "printer skip label",
+      "label jump",
+      "extra blank label",
+      "prints alternate labels",
+      "one label gap",
+      "पेपर स्किप",
+      "लेबल छोड़ रहा",
+      "label skip kar raha",
+      "એક લેબલ છોડે છે"
+    ],
+    "steps": [
+      {
+        "text": "Tap Size in the top toolbar. Compare the width and height in millimetres with your actual label sticker (not the backing or roll diameter).",
+        "targets": [
+          "text:Size"
+        ]
+      },
+      {
+        "text": "Choose the measured size; width is across the printer, height is the feed direction. For a fixed or multi-column roll, create a new design with the correct stock layout. Apply the size.",
+        "targets": []
+      },
+      {
+        "text": "Check the actual gap between labels, paper type and sensor area. Use the printer model’s normal calibration or alignment routine; never send a large job to test it.",
+        "targets": []
+      },
+      {
+        "text": "Make sure the content is within the printable area. Add a small sample text if the practice label is empty.",
+        "targets": [
+          "text:Text"
+        ]
+      },
+      {
+        "text": "With one copy selected and the correct printer connected, tap Print yourself. Inspect the physical output before any bulk printing.",
+        "targets": [
+          "text:Print"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "wrong-label-orientation",
+    "category": "Printing & connection",
+    "destination": "editor",
+    "title": "Print is sideways or upside down",
+    "aliases": [
+      "print sideways",
+      "reverse printing",
+      "upside down label"
+    ],
+    "steps": [
+      {
+        "text": "Tap Size in the top toolbar. Compare the width and height in millimetres with your actual label sticker (not the backing or roll diameter).",
+        "targets": [
+          "text:Size"
+        ]
+      },
+      {
+        "text": "Tap Rotate in the top toolbar.",
+        "targets": [
+          "key:label-rotate-menu"
+        ]
+      },
+      {
+        "text": "Choose the orientation matching the direction in which stock feeds.",
+        "targets": [
+          "text:0° · Original orientation"
+        ]
+      },
+      {
+        "text": "Make sure the content is within the printable area. Add a small sample text if the practice label is empty.",
+        "targets": [
+          "text:Text"
+        ]
+      },
+      {
+        "text": "With one copy selected and the correct printer connected, tap Print yourself. Inspect the physical output before any bulk printing.",
+        "targets": [
+          "text:Print"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "small-print-on-large-label",
+    "category": "Printing & connection",
+    "destination": "editor",
+    "title": "Print is too small for the sticker",
+    "aliases": [
+      "tiny print",
+      "small print on big label",
+      "small barcode on big paper"
+    ],
+    "steps": [
+      {
+        "text": "Tap Size in the top toolbar. Compare the width and height in millimetres with your actual label sticker (not the backing or roll diameter).",
+        "targets": [
+          "text:Size"
+        ]
+      },
+      {
+        "text": "Choose the measured size; width is across the printer, height is the feed direction. For a fixed or multi-column roll, create a new design with the correct stock layout. Apply the size.",
+        "targets": []
+      },
+      {
+        "text": "Tap Text to create a sample text element.",
+        "targets": [
+          "text:Text"
+        ]
+      },
+      {
+        "text": "Increase the text size while keeping the whole object inside the label.",
+        "targets": [
+          "tooltip:Larger"
+        ]
+      },
+      {
+        "text": "With one copy selected and the correct printer connected, tap Print yourself. Inspect the physical output before any bulk printing.",
+        "targets": [
+          "text:Print"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "wrong-paper-width",
+    "category": "Printing & connection",
+    "destination": "editor",
+    "title": "Print cuts off at the left or right edge",
+    "aliases": [
+      "cut off sides",
+      "half label prints",
+      "paper width wrong"
+    ],
+    "steps": [
+      {
+        "text": "Tap Size in the top toolbar. Compare the width and height in millimetres with your actual label sticker (not the backing or roll diameter).",
+        "targets": [
+          "text:Size"
+        ]
+      },
+      {
+        "text": "Choose the measured size; width is across the printer, height is the feed direction. For a fixed or multi-column roll, create a new design with the correct stock layout. Apply the size.",
+        "targets": []
+      },
+      {
+        "text": "Tap Text to create a sample text element.",
+        "targets": [
+          "text:Text"
+        ]
+      },
+      {
+        "text": "Open Position & size and check the element width and X coordinate.",
+        "targets": [
+          "text:Position"
+        ]
+      },
+      {
+        "text": "With one copy selected and the correct printer connected, tap Print yourself. Inspect the physical output before any bulk printing.",
+        "targets": [
+          "text:Print"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "wrong-paper-height",
+    "category": "Printing & connection",
+    "destination": "editor",
+    "title": "Print cuts off at the bottom",
+    "aliases": [
+      "bottom cut off",
+      "last line not printed",
+      "paper height wrong"
+    ],
+    "steps": [
+      {
+        "text": "Tap Size in the top toolbar. Compare the width and height in millimetres with your actual label sticker (not the backing or roll diameter).",
+        "targets": [
+          "text:Size"
+        ]
+      },
+      {
+        "text": "Choose the measured size; width is across the printer, height is the feed direction. For a fixed or multi-column roll, create a new design with the correct stock layout. Apply the size.",
+        "targets": []
+      },
+      {
+        "text": "Tap Text to create a sample text element.",
+        "targets": [
+          "text:Text"
+        ]
+      },
+      {
+        "text": "Check the element height and Y coordinate so all content fits.",
+        "targets": [
+          "text:Position"
+        ]
+      },
+      {
+        "text": "With one copy selected and the correct printer connected, tap Print yourself. Inspect the physical output before any bulk printing.",
+        "targets": [
+          "text:Print"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "print-too-many",
+    "category": "Printing & connection",
+    "destination": "editor",
+    "title": "Reduce the number of copies before printing",
+    "aliases": [
+      "too many copies",
+      "reduce copies",
+      "extra copies print"
+    ],
+    "steps": [
+      {
+        "text": "Tap Text to create a sample text element.",
+        "targets": [
+          "text:Text"
+        ]
+      },
+      {
+        "text": "Increase the sample count to see the copy counter.",
+        "targets": [
+          "tooltip:More copies"
+        ]
+      },
+      {
+        "text": "Reduce it to one for a test.",
+        "targets": [
+          "tooltip:Fewer copies"
+        ]
+      },
+      {
+        "text": "With one copy selected and the correct printer connected, tap Print yourself. Inspect the physical output before any bulk printing.",
+        "targets": [
+          "text:Print"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "zero-copy-check",
+    "category": "Printing & connection",
+    "destination": "editor",
+    "title": "Check quantity before starting a batch",
+    "aliases": [
+      "one copy only",
+      "single test before batch",
+      "check copy count"
+    ],
+    "steps": [
+      {
+        "text": "Tap Text to create a sample text element.",
+        "targets": [
+          "text:Text"
+        ]
+      },
+      {
+        "text": "The plus button increases the requested copies; for testing leave it at one.",
+        "targets": [
+          "tooltip:More copies"
+        ]
+      },
+      {
+        "text": "Check the Copies field, printer and stock. Tap Print only when ready.",
+        "targets": [
+          "text:Print"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "no-object-print",
+    "category": "Printing & connection",
+    "destination": "editor",
+    "title": "Nothing appears on the label preview",
+    "aliases": [
+      "empty canvas",
+      "no text on preview",
+      "missing print preview content"
+    ],
+    "steps": [
+      {
+        "text": "Tap Text to create a sample text element.",
+        "targets": [
+          "text:Text"
+        ]
+      },
+      {
+        "text": "Tap Edit to enter visible content.",
+        "targets": [
+          "text:Edit"
+        ]
+      },
+      {
+        "text": "Apply the visible text and check the canvas.",
+        "targets": [
+          "text:Apply text"
+        ]
+      },
+      {
+        "text": "With one copy selected and the correct printer connected, tap Print yourself. Inspect the physical output before any bulk printing.",
+        "targets": [
+          "text:Print"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "barcode-too-small",
+    "category": "Printing & connection",
+    "destination": "editor",
+    "title": "Fix an unreadable small barcode",
+    "aliases": [
+      "scanner not reading barcode",
+      "enlarge barcode",
+      "barcode too small"
+    ],
+    "steps": [
+      {
+        "text": "Tap Barcode.",
+        "targets": [
+          "text:Barcode"
+        ]
+      },
+      {
+        "text": "Open Position & size to enlarge the barcode area without clipping it.",
+        "targets": [
+          "text:Position"
+        ]
+      },
+      {
+        "text": "Use a clean, sufficiently large barcode, with white space at both sides. Check a real scan after one print.",
+        "targets": [
+          "text:Print"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "qr-not-scan",
+    "category": "Printing & connection",
+    "destination": "editor",
+    "title": "Fix QR code that will not scan",
+    "aliases": [
+      "qr not scanning",
+      "qr too small",
+      "unreadable qr"
+    ],
+    "steps": [
+      {
+        "text": "Tap QR.",
+        "targets": [
+          "text:QR"
+        ]
+      },
+      {
+        "text": "Enter the intended value.",
+        "targets": [
+          "text:Edit"
+        ]
+      },
+      {
+        "text": "After applying, give the code a square area with adequate white margin.",
+        "targets": [
+          "text:Position"
+        ]
+      },
+      {
+        "text": "With one copy selected and the correct printer connected, tap Print yourself. Inspect the physical output before any bulk printing.",
+        "targets": [
+          "text:Print"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "print-dark-text",
+    "category": "Printing & connection",
+    "destination": "editor",
+    "title": "Make text more readable on thermal labels",
+    "aliases": [
+      "faded small font",
+      "light text",
+      "thin letters printing"
+    ],
+    "steps": [
+      {
+        "text": "Tap Text to create a sample text element.",
+        "targets": [
+          "text:Text"
+        ]
+      },
+      {
+        "text": "Select Bold for a readable weight.",
+        "targets": [
+          "tooltip:Bold"
+        ]
+      },
+      {
+        "text": "Increase size if there is room.",
+        "targets": [
+          "tooltip:Larger"
+        ]
+      },
+      {
+        "text": "With one copy selected and the correct printer connected, tap Print yourself. Inspect the physical output before any bulk printing.",
+        "targets": [
+          "text:Print"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "punjabi",
+    "category": "Text & fonts",
+    "destination": "editor",
+    "title": "Print Punjabi text",
+    "aliases": [
+      "punjabi font",
+      "punjabi label",
+      "punjabi language",
+      "ਪੰਜਾਬੀ"
+    ],
+    "steps": [
+      {
+        "text": "Tap Text to create a sample text element.",
+        "targets": [
+          "text:Text"
+        ]
+      },
+      {
+        "text": "With the sample text selected, tap Font style in the label designer properties. Scroll the properties if necessary.",
+        "targets": [
+          "key:posi-font-style",
+          "text:Font style",
+          "text:Font"
+        ]
+      },
+      {
+        "text": "In the font picker, tap Add Regional Language. If the picker separates font categories, open Regional first.",
+        "targets": [
+          "text:Add Regional Language",
+          "text:Regional Language",
+          "text:Regional"
+        ]
+      },
+      {
+        "text": "Choose Punjabi and its appropriate font. Enter or paste the actual words in that script and apply the regional entry; a font alone does not translate text.",
+        "targets": [
+          "text:Punjabi",
+          "text:ਪੰਜਾਬੀ",
+          "text:Gurmukhi"
+        ]
+      },
+      {
+        "text": "Back on the label, tap Edit to verify the actual regional words. If the original sample was retained, type or paste the intended words in the selected script.",
+        "targets": [
+          "text:Edit"
+        ]
+      },
+      {
+        "text": "Tap Apply text to keep the reviewed content, then check the label preview before printing.",
+        "targets": [
+          "text:Apply text"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "kannada",
+    "category": "Text & fonts",
+    "destination": "editor",
+    "title": "Print Kannada text",
+    "aliases": [
+      "kannada font",
+      "kannada label",
+      "kannada language",
+      "ಕನ್ನಡ"
+    ],
+    "steps": [
+      {
+        "text": "Tap Text to create a sample text element.",
+        "targets": [
+          "text:Text"
+        ]
+      },
+      {
+        "text": "With the sample text selected, tap Font style in the label designer properties. Scroll the properties if necessary.",
+        "targets": [
+          "key:posi-font-style",
+          "text:Font style",
+          "text:Font"
+        ]
+      },
+      {
+        "text": "In the font picker, tap Add Regional Language. If the picker separates font categories, open Regional first.",
+        "targets": [
+          "text:Add Regional Language",
+          "text:Regional Language",
+          "text:Regional"
+        ]
+      },
+      {
+        "text": "Choose Kannada and its appropriate font. Enter or paste the actual words in that script and apply the regional entry; a font alone does not translate text.",
+        "targets": [
+          "text:Kannada",
+          "text:ಕನ್ನಡ"
+        ]
+      },
+      {
+        "text": "Back on the label, tap Edit to verify the actual regional words. If the original sample was retained, type or paste the intended words in the selected script.",
+        "targets": [
+          "text:Edit"
+        ]
+      },
+      {
+        "text": "Tap Apply text to keep the reviewed content, then check the label preview before printing.",
+        "targets": [
+          "text:Apply text"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "malayalam",
+    "category": "Text & fonts",
+    "destination": "editor",
+    "title": "Print Malayalam text",
+    "aliases": [
+      "malayalam font",
+      "malayalam label",
+      "malayalam language",
+      "മലയാളം"
+    ],
+    "steps": [
+      {
+        "text": "Tap Text to create a sample text element.",
+        "targets": [
+          "text:Text"
+        ]
+      },
+      {
+        "text": "With the sample text selected, tap Font style in the label designer properties. Scroll the properties if necessary.",
+        "targets": [
+          "key:posi-font-style",
+          "text:Font style",
+          "text:Font"
+        ]
+      },
+      {
+        "text": "In the font picker, tap Add Regional Language. If the picker separates font categories, open Regional first.",
+        "targets": [
+          "text:Add Regional Language",
+          "text:Regional Language",
+          "text:Regional"
+        ]
+      },
+      {
+        "text": "Choose Malayalam and its appropriate font. Enter or paste the actual words in that script and apply the regional entry; a font alone does not translate text.",
+        "targets": [
+          "text:Malayalam",
+          "text:മലയാളം"
+        ]
+      },
+      {
+        "text": "Back on the label, tap Edit to verify the actual regional words. If the original sample was retained, type or paste the intended words in the selected script.",
+        "targets": [
+          "text:Edit"
+        ]
+      },
+      {
+        "text": "Tap Apply text to keep the reviewed content, then check the label preview before printing.",
+        "targets": [
+          "text:Apply text"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "odia",
+    "category": "Text & fonts",
+    "destination": "editor",
+    "title": "Print Odia text",
+    "aliases": [
+      "odia font",
+      "odia label",
+      "odia language",
+      "ଓଡ଼ିଆ"
+    ],
+    "steps": [
+      {
+        "text": "Tap Text to create a sample text element.",
+        "targets": [
+          "text:Text"
+        ]
+      },
+      {
+        "text": "With the sample text selected, tap Font style in the label designer properties. Scroll the properties if necessary.",
+        "targets": [
+          "key:posi-font-style",
+          "text:Font style",
+          "text:Font"
+        ]
+      },
+      {
+        "text": "In the font picker, tap Add Regional Language. If the picker separates font categories, open Regional first.",
+        "targets": [
+          "text:Add Regional Language",
+          "text:Regional Language",
+          "text:Regional"
+        ]
+      },
+      {
+        "text": "Choose Odia and its appropriate font. Enter or paste the actual words in that script and apply the regional entry; a font alone does not translate text.",
+        "targets": [
+          "text:Odia",
+          "text:ଓଡ଼ିଆ"
+        ]
+      },
+      {
+        "text": "Back on the label, tap Edit to verify the actual regional words. If the original sample was retained, type or paste the intended words in the selected script.",
+        "targets": [
+          "text:Edit"
+        ]
+      },
+      {
+        "text": "Tap Apply text to keep the reviewed content, then check the label preview before printing.",
+        "targets": [
+          "text:Apply text"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "regional-sample",
+    "category": "Text & fonts",
+    "destination": "editor",
+    "title": "Try a sample in a regional font",
+    "aliases": [
+      "regional sample text",
+      "test hindi font sample"
+    ],
+    "steps": [
+      {
+        "text": "Tap Text to create a sample text element.",
+        "targets": [
+          "text:Text"
+        ]
+      },
+      {
+        "text": "With the text selected, tap Edit. Dismiss the keyboard to see Formatting if needed.",
+        "targets": [
+          "text:Edit"
+        ]
+      },
+      {
+        "text": "Tap Font style in Formatting (the font selection control).",
+        "targets": [
+          "key:posi-paragraph-font-style",
+          "text:Font style",
+          "text:Font"
+        ]
+      },
+      {
+        "text": "In the font picker, tap Add Regional Language. If the picker separates font categories, open Regional first.",
+        "targets": [
+          "text:Add Regional Language",
+          "text:Regional Language",
+          "text:Regional"
+        ]
+      },
+      {
+        "text": "Choose your script and enter a sample. If the hint appears in Edit text, Replace draft with sample inserts the font’s sample.",
+        "targets": [
+          "text:Replace draft with sample"
+        ]
+      },
+      {
+        "text": "After entering the actual words and applying the regional entry, tap Apply text. Preview the label before printing.",
+        "targets": [
+          "text:Apply text"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "regional-missing-glyph",
+    "category": "Text & fonts",
+    "destination": "editor",
+    "title": "Fix boxes or missing characters in regional text",
+    "aliases": [
+      "font shows boxes",
+      "hindi squares",
+      "missing glyph"
+    ],
+    "steps": [
+      {
+        "text": "Tap Text to create a sample text element.",
+        "targets": [
+          "text:Text"
+        ]
+      },
+      {
+        "text": "With the text selected, tap Edit. Dismiss the keyboard to see Formatting if needed.",
+        "targets": [
+          "text:Edit"
+        ]
+      },
+      {
+        "text": "Tap Font style in Formatting (the font selection control).",
+        "targets": [
+          "key:posi-paragraph-font-style",
+          "text:Font style",
+          "text:Font"
+        ]
+      },
+      {
+        "text": "In the font picker, tap Add Regional Language. If the picker separates font categories, open Regional first.",
+        "targets": [
+          "text:Add Regional Language",
+          "text:Regional Language",
+          "text:Regional"
+        ]
+      },
+      {
+        "text": "Choose a font supporting the actual script. Paste genuine Unicode text, not an image or encoded legacy font.",
+        "targets": []
+      },
+      {
+        "text": "After entering the actual words and applying the regional entry, tap Apply text. Preview the label before printing.",
+        "targets": [
+          "text:Apply text"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "regional-clipped-marks",
+    "category": "Text & fonts",
+    "destination": "editor",
+    "title": "Fix clipped vowel marks or accents",
+    "aliases": [
+      "matra cut",
+      "hindi matra missing",
+      "regional letters cut"
+    ],
+    "steps": [
+      {
+        "text": "Tap Text to create a sample text element.",
+        "targets": [
+          "text:Text"
+        ]
+      },
+      {
+        "text": "With the text selected, tap Edit. Dismiss the keyboard to see Formatting if needed.",
+        "targets": [
+          "text:Edit"
+        ]
+      },
+      {
+        "text": "Increase line spacing using the Formatting slider; regional scripts retain their minimum safe spacing.",
+        "targets": [
+          "key:posi-line-spacing"
+        ]
+      },
+      {
+        "text": "Enable Auto fit only if needed.",
+        "targets": [
+          "text:Auto fit"
+        ]
+      },
+      {
+        "text": "After entering the actual words and applying the regional entry, tap Apply text. Preview the label before printing.",
+        "targets": [
+          "text:Apply text"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "regional-rtl",
+    "category": "Text & fonts",
+    "destination": "editor",
+    "title": "Make right-to-left text readable",
+    "aliases": [
+      "rtl text",
+      "urdu right to left",
+      "arabic writing direction"
+    ],
+    "steps": [
+      {
+        "text": "Tap Text to create a sample text element.",
+        "targets": [
+          "text:Text"
+        ]
+      },
+      {
+        "text": "With the text selected, tap Edit. Dismiss the keyboard to see Formatting if needed.",
+        "targets": [
+          "text:Edit"
+        ]
+      },
+      {
+        "text": "Tap Font style in Formatting (the font selection control).",
+        "targets": [
+          "key:posi-paragraph-font-style",
+          "text:Font style",
+          "text:Font"
+        ]
+      },
+      {
+        "text": "In the font picker, tap Add Regional Language. If the picker separates font categories, open Regional first.",
+        "targets": [
+          "text:Add Regional Language",
+          "text:Regional Language",
+          "text:Regional"
+        ]
+      },
+      {
+        "text": "Choose the Arabic or Urdu script and enter the text in its normal reading order.",
+        "targets": []
+      },
+      {
+        "text": "Use Right alignment if appropriate.",
+        "targets": [
+          "tooltip:Right"
+        ]
+      },
+      {
+        "text": "After entering the actual words and applying the regional entry, tap Apply text. Preview the label before printing.",
+        "targets": [
+          "text:Apply text"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "regional-paste",
+    "category": "Text & fonts",
+    "destination": "editor",
+    "title": "Paste already translated text",
+    "aliases": [
+      "paste hindi",
+      "paste regional words"
+    ],
+    "steps": [
+      {
+        "text": "Tap Text to create a sample text element.",
+        "targets": [
+          "text:Text"
+        ]
+      },
+      {
+        "text": "With the text selected, tap Edit. Dismiss the keyboard to see Formatting if needed.",
+        "targets": [
+          "text:Edit"
+        ]
+      },
+      {
+        "text": "Paste the actual Unicode text into the input field.",
+        "targets": [
+          "key:label-paragraph-input"
+        ]
+      },
+      {
+        "text": "Tap Font style in Formatting (the font selection control).",
+        "targets": [
+          "key:posi-paragraph-font-style",
+          "text:Font style",
+          "text:Font"
+        ]
+      },
+      {
+        "text": "In the font picker, tap Add Regional Language. If the picker separates font categories, open Regional first.",
+        "targets": [
+          "text:Add Regional Language",
+          "text:Regional Language",
+          "text:Regional"
+        ]
+      },
+      {
+        "text": "Choose the matching regional font without replacing the intended words.",
+        "targets": []
+      },
+      {
+        "text": "After entering the actual words and applying the regional entry, tap Apply text. Preview the label before printing.",
+        "targets": [
+          "text:Apply text"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "text-expand",
+    "category": "Text & fonts",
+    "destination": "editor",
+    "title": "Expand the text editing area",
+    "aliases": [
+      "full screen text editor",
+      "large editing area"
+    ],
+    "steps": [
+      {
+        "text": "Tap Text to create a sample text element.",
+        "targets": [
+          "text:Text"
+        ]
+      },
+      {
+        "text": "With the text selected, tap Edit. Dismiss the keyboard to see Formatting if needed.",
+        "targets": [
+          "text:Edit"
+        ]
+      },
+      {
+        "text": "Tap Expand text area.",
+        "targets": [
+          "tooltip:Expand text area"
+        ]
+      },
+      {
+        "text": "Tap Show formatting when you need the controls.",
+        "targets": [
+          "tooltip:Show formatting"
+        ]
+      },
+      {
+        "text": "After entering the actual words and applying the regional entry, tap Apply text. Preview the label before printing.",
+        "targets": [
+          "text:Apply text"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "text-wrap-toggle",
+    "category": "Text & fonts",
+    "destination": "editor",
+    "title": "Disable text wrapping for one line",
+    "aliases": [
+      "no wrap",
+      "one line text",
+      "disable wrapping"
+    ],
+    "steps": [
+      {
+        "text": "Tap Text to create a sample text element.",
+        "targets": [
+          "text:Text"
+        ]
+      },
+      {
+        "text": "Turn Wrap off. Widen the box rather than clipping long text.",
+        "targets": [
+          "tooltip:Wrap"
+        ]
+      },
+      {
+        "text": "Check the width of the box.",
+        "targets": [
+          "text:Position"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "text-autofit-off",
+    "category": "Text & fonts",
+    "destination": "editor",
+    "title": "Stop automatic text shrinking",
+    "aliases": [
+      "font keeps getting smaller",
+      "disable autofit",
+      "fixed font size"
+    ],
+    "steps": [
+      {
+        "text": "Tap Text to create a sample text element.",
+        "targets": [
+          "text:Text"
+        ]
+      },
+      {
+        "text": "With the text selected, tap Edit. Dismiss the keyboard to see Formatting if needed.",
+        "targets": [
+          "text:Edit"
+        ]
+      },
+      {
+        "text": "Turn Auto fit off. Resize the text box manually.",
+        "targets": [
+          "text:Auto fit"
+        ]
+      },
+      {
+        "text": "After entering the actual words and applying the regional entry, tap Apply text. Preview the label before printing.",
+        "targets": [
+          "text:Apply text"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "text-long-content",
+    "category": "Text & fonts",
+    "destination": "editor",
+    "title": "Fit a long product description",
+    "aliases": [
+      "long description",
+      "long words cut",
+      "fit paragraph"
+    ],
+    "steps": [
+      {
+        "text": "Tap Text to create a sample text element.",
+        "targets": [
+          "text:Text"
+        ]
+      },
+      {
+        "text": "With the text selected, tap Edit. Dismiss the keyboard to see Formatting if needed.",
+        "targets": [
+          "text:Edit"
+        ]
+      },
+      {
+        "text": "Enable Text wrap.",
+        "targets": [
+          "text:Text wrap"
+        ]
+      },
+      {
+        "text": "Use Auto fit only if a smaller font is acceptable.",
+        "targets": [
+          "text:Auto fit"
+        ]
+      },
+      {
+        "text": "After entering the actual words and applying the regional entry, tap Apply text. Preview the label before printing.",
+        "targets": [
+          "text:Apply text"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "text-line-break",
+    "category": "Text & fonts",
+    "destination": "editor",
+    "title": "Put each word or value on a new line",
+    "aliases": [
+      "line break",
+      "new line text",
+      "enter multiline"
+    ],
+    "steps": [
+      {
+        "text": "Tap Text to create a sample text element.",
+        "targets": [
+          "text:Text"
+        ]
+      },
+      {
+        "text": "With the text selected, tap Edit. Dismiss the keyboard to see Formatting if needed.",
+        "targets": [
+          "text:Edit"
+        ]
+      },
+      {
+        "text": "Use a line break between the words or values in the input.",
+        "targets": [
+          "key:label-paragraph-input"
+        ]
+      },
+      {
+        "text": "Keep Text wrap enabled for longer lines.",
+        "targets": [
+          "text:Text wrap"
+        ]
+      },
+      {
+        "text": "After entering the actual words and applying the regional entry, tap Apply text. Preview the label before printing.",
+        "targets": [
+          "text:Apply text"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "text-spacing-tight",
+    "category": "Text & fonts",
+    "destination": "editor",
+    "title": "Reduce extra line spacing",
+    "aliases": [
+      "less line space",
+      "lines too far apart"
+    ],
+    "steps": [
+      {
+        "text": "Tap Text to create a sample text element.",
+        "targets": [
+          "text:Text"
+        ]
+      },
+      {
+        "text": "With the text selected, tap Edit. Dismiss the keyboard to see Formatting if needed.",
+        "targets": [
+          "text:Edit"
+        ]
+      },
+      {
+        "text": "Move the Line spacing slider toward the lower value. Regional marks still need safe space.",
+        "targets": [
+          "key:posi-line-spacing"
+        ]
+      },
+      {
+        "text": "After entering the actual words and applying the regional entry, tap Apply text. Preview the label before printing.",
+        "targets": [
+          "text:Apply text"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "text-spacing-wide",
+    "category": "Text & fonts",
+    "destination": "editor",
+    "title": "Increase space between letters",
+    "aliases": [
+      "space between letters",
+      "wide tracking"
+    ],
+    "steps": [
+      {
+        "text": "Tap Text to create a sample text element.",
+        "targets": [
+          "text:Text"
+        ]
+      },
+      {
+        "text": "With the text selected, tap Edit. Dismiss the keyboard to see Formatting if needed.",
+        "targets": [
+          "text:Edit"
+        ]
+      },
+      {
+        "text": "Move Letter spacing to the right. Check that the text still fits.",
+        "targets": [
+          "key:posi-letter-spacing"
+        ]
+      },
+      {
+        "text": "After entering the actual words and applying the regional entry, tap Apply text. Preview the label before printing.",
+        "targets": [
+          "text:Apply text"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "text-spacing-reset",
+    "category": "Text & fonts",
+    "destination": "editor",
+    "title": "Reset custom letter spacing",
+    "aliases": [
+      "reset tracking",
+      "remove letter spacing"
+    ],
+    "steps": [
+      {
+        "text": "Tap Text to create a sample text element.",
+        "targets": [
+          "text:Text"
+        ]
+      },
+      {
+        "text": "With the text selected, tap Edit. Dismiss the keyboard to see Formatting if needed.",
+        "targets": [
+          "text:Edit"
+        ]
+      },
+      {
+        "text": "Set Letter spacing to zero.",
+        "targets": [
+          "key:posi-letter-spacing"
+        ]
+      },
+      {
+        "text": "After entering the actual words and applying the regional entry, tap Apply text. Preview the label before printing.",
+        "targets": [
+          "text:Apply text"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "text-cancel-draft",
+    "category": "Text & fonts",
+    "destination": "editor",
+    "title": "Discard unsaved text edits",
+    "aliases": [
+      "cancel text changes",
+      "discard text edit"
+    ],
+    "steps": [
+      {
+        "text": "Tap Text to create a sample text element.",
+        "targets": [
+          "text:Text"
+        ]
+      },
+      {
+        "text": "With the text selected, tap Edit. Dismiss the keyboard to see Formatting if needed.",
+        "targets": [
+          "text:Edit"
+        ]
+      },
+      {
+        "text": "Change the sample text if you want to test.",
+        "targets": [
+          "key:label-paragraph-input"
+        ]
+      },
+      {
+        "text": "Tap Cancel to keep the old text.",
+        "targets": [
+          "text:Cancel"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "text-default-font",
+    "category": "Text & fonts",
+    "destination": "editor",
+    "title": "Return to the default font",
+    "aliases": [
+      "restore default font",
+      "reset font"
+    ],
+    "steps": [
+      {
+        "text": "Tap Text to create a sample text element.",
+        "targets": [
+          "text:Text"
+        ]
+      },
+      {
+        "text": "Open Font style.",
+        "targets": [
+          "key:posi-font-style"
+        ]
+      },
+      {
+        "text": "Choose the Default face if available.",
+        "targets": [
+          "text:Default",
+          "text:System default"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "text-center-object",
+    "category": "Design & shapes",
+    "destination": "editor",
+    "title": "Center an entire text box horizontally",
+    "aliases": [
+      "center object",
+      "center text box on label"
+    ],
+    "steps": [
+      {
+        "text": "Tap Text to create a sample text element.",
+        "targets": [
+          "text:Text"
+        ]
+      },
+      {
+        "text": "Tap Centre in the object positioning controls; this moves the box, not its internal alignment.",
+        "targets": [
+          "text:Centre"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "text-left-object",
+    "category": "Design & shapes",
+    "destination": "editor",
+    "title": "Align an entire box to the left edge",
+    "aliases": [
+      "move object left edge",
+      "align object left"
+    ],
+    "steps": [
+      {
+        "text": "Tap Text to create a sample text element.",
+        "targets": [
+          "text:Text"
+        ]
+      },
+      {
+        "text": "Tap Left in the element-position controls; it moves the box.",
+        "targets": [
+          "text:Left"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "text-right-object",
+    "category": "Design & shapes",
+    "destination": "editor",
+    "title": "Align an entire box to the right edge",
+    "aliases": [
+      "move object right edge",
+      "align object right"
+    ],
+    "steps": [
+      {
+        "text": "Tap Text to create a sample text element.",
+        "targets": [
+          "text:Text"
+        ]
+      },
+      {
+        "text": "Tap Right in the element-position controls.",
+        "targets": [
+          "text:Right"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "object-top",
+    "category": "Design & shapes",
+    "destination": "editor",
+    "title": "Place an object at the top of the label",
+    "aliases": [
+      "align object top"
+    ],
+    "steps": [
+      {
+        "text": "Tap Text to create a sample text element.",
+        "targets": [
+          "text:Text"
+        ]
+      },
+      {
+        "text": "Tap Top in the selected element positioning controls.",
+        "targets": [
+          "text:Top"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "object-middle",
+    "category": "Design & shapes",
+    "destination": "editor",
+    "title": "Center an object vertically",
+    "aliases": [
+      "vertical center object"
+    ],
+    "steps": [
+      {
+        "text": "Tap Text to create a sample text element.",
+        "targets": [
+          "text:Text"
+        ]
+      },
+      {
+        "text": "Tap Middle in the selected element positioning controls.",
+        "targets": [
+          "text:Middle"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "object-bottom",
+    "category": "Design & shapes",
+    "destination": "editor",
+    "title": "Place an object at the bottom",
+    "aliases": [
+      "align object bottom"
+    ],
+    "steps": [
+      {
+        "text": "Tap Text to create a sample text element.",
+        "targets": [
+          "text:Text"
+        ]
+      },
+      {
+        "text": "Tap Bottom in the selected element positioning controls.",
+        "targets": [
+          "text:Bottom"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "nudge-left",
+    "category": "Design & shapes",
+    "destination": "editor",
+    "title": "Move an object 0.5 mm left",
+    "aliases": [
+      "nudge left",
+      "move left 0.5 mm"
+    ],
+    "steps": [
+      {
+        "text": "Tap Text to create a sample text element.",
+        "targets": [
+          "text:Text"
+        ]
+      },
+      {
+        "text": "Tap the left arrow. Each tap moves the selected element 0.5 mm.",
+        "targets": [
+          "key:label-move-left"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "nudge-right",
+    "category": "Design & shapes",
+    "destination": "editor",
+    "title": "Move an object 0.5 mm right",
+    "aliases": [
+      "nudge right",
+      "move right 0.5 mm"
+    ],
+    "steps": [
+      {
+        "text": "Tap Text to create a sample text element.",
+        "targets": [
+          "text:Text"
+        ]
+      },
+      {
+        "text": "Tap the right arrow. Each tap moves the selected element 0.5 mm.",
+        "targets": [
+          "key:label-move-right"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "nudge-up",
+    "category": "Design & shapes",
+    "destination": "editor",
+    "title": "Move an object 0.5 mm up",
+    "aliases": [
+      "nudge up",
+      "move up 0.5 mm"
+    ],
+    "steps": [
+      {
+        "text": "Tap Text to create a sample text element.",
+        "targets": [
+          "text:Text"
+        ]
+      },
+      {
+        "text": "Tap the up arrow. Each tap moves the selected element 0.5 mm.",
+        "targets": [
+          "key:label-move-up"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "nudge-down",
+    "category": "Design & shapes",
+    "destination": "editor",
+    "title": "Move an object 0.5 mm down",
+    "aliases": [
+      "nudge down",
+      "move down 0.5 mm"
+    ],
+    "steps": [
+      {
+        "text": "Tap Text to create a sample text element.",
+        "targets": [
+          "text:Text"
+        ]
+      },
+      {
+        "text": "Tap the down arrow. Each tap moves the selected element 0.5 mm.",
+        "targets": [
+          "key:label-move-down"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "position-x",
+    "category": "Design & shapes",
+    "destination": "editor",
+    "title": "Set exact object x in millimetres",
+    "aliases": [
+      "object x numeric",
+      "exact x"
+    ],
+    "steps": [
+      {
+        "text": "Tap Text to create a sample text element.",
+        "targets": [
+          "text:Text"
+        ]
+      },
+      {
+        "text": "Open Position & size.",
+        "targets": [
+          "text:Position"
+        ]
+      },
+      {
+        "text": "Enter the desired value to set the horizontal position. Stay inside the print area.",
+        "targets": [
+          "text:X (mm)"
+        ]
+      },
+      {
+        "text": "Tap Apply.",
+        "targets": [
+          "text:Apply"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "position-y",
+    "category": "Design & shapes",
+    "destination": "editor",
+    "title": "Set exact object y in millimetres",
+    "aliases": [
+      "object y numeric",
+      "exact y"
+    ],
+    "steps": [
+      {
+        "text": "Tap Text to create a sample text element.",
+        "targets": [
+          "text:Text"
+        ]
+      },
+      {
+        "text": "Open Position & size.",
+        "targets": [
+          "text:Position"
+        ]
+      },
+      {
+        "text": "Enter the desired value to set the vertical position. Stay inside the print area.",
+        "targets": [
+          "text:Y (mm)"
+        ]
+      },
+      {
+        "text": "Tap Apply.",
+        "targets": [
+          "text:Apply"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "position-width",
+    "category": "Design & shapes",
+    "destination": "editor",
+    "title": "Set exact object width in millimetres",
+    "aliases": [
+      "object width numeric",
+      "exact width"
+    ],
+    "steps": [
+      {
+        "text": "Tap Text to create a sample text element.",
+        "targets": [
+          "text:Text"
+        ]
+      },
+      {
+        "text": "Open Position & size.",
+        "targets": [
+          "text:Position"
+        ]
+      },
+      {
+        "text": "Enter the desired value to set the width. Stay inside the print area.",
+        "targets": [
+          "text:Width (mm)"
+        ]
+      },
+      {
+        "text": "Tap Apply.",
+        "targets": [
+          "text:Apply"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "position-height",
+    "category": "Design & shapes",
+    "destination": "editor",
+    "title": "Set exact object height in millimetres",
+    "aliases": [
+      "object height numeric",
+      "exact height"
+    ],
+    "steps": [
+      {
+        "text": "Tap Text to create a sample text element.",
+        "targets": [
+          "text:Text"
+        ]
+      },
+      {
+        "text": "Open Position & size.",
+        "targets": [
+          "text:Position"
+        ]
+      },
+      {
+        "text": "Enter the desired value to set the height. Stay inside the print area.",
+        "targets": [
+          "text:Height (mm)"
+        ]
+      },
+      {
+        "text": "Tap Apply.",
+        "targets": [
+          "text:Apply"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "position-rotation",
+    "category": "Design & shapes",
+    "destination": "editor",
+    "title": "Set an exact object rotation angle",
+    "aliases": [
+      "object rotation numeric",
+      "exact rotation"
+    ],
+    "steps": [
+      {
+        "text": "Tap Text to create a sample text element.",
+        "targets": [
+          "text:Text"
+        ]
+      },
+      {
+        "text": "Open Position & size.",
+        "targets": [
+          "text:Position"
+        ]
+      },
+      {
+        "text": "Enter the desired value to set the precise angle. Stay inside the print area.",
+        "targets": [
+          "text:Rotation (degrees)"
+        ]
+      },
+      {
+        "text": "Tap Apply.",
+        "targets": [
+          "text:Apply"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "position-reset-angle",
+    "category": "Design & shapes",
+    "destination": "editor",
+    "title": "Remove rotation from one element",
+    "aliases": [
+      "reset element rotation",
+      "straighten text"
+    ],
+    "steps": [
+      {
+        "text": "Tap Text to create a sample text element.",
+        "targets": [
+          "text:Text"
+        ]
+      },
+      {
+        "text": "Tap Position.",
+        "targets": [
+          "text:Position"
+        ]
+      },
+      {
+        "text": "Set Rotation (degrees) to 0.",
+        "targets": [
+          "text:Rotation (degrees)"
+        ]
+      },
+      {
+        "text": "Tap Apply.",
+        "targets": [
+          "text:Apply"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "select-all-objects",
+    "category": "Design & shapes",
+    "destination": "editor",
+    "title": "Select all movable elements",
+    "aliases": [
+      "select all elements",
+      "select everything"
+    ],
+    "steps": [
+      {
+        "text": "Tap Text to create a sample text element.",
+        "targets": [
+          "text:Text"
+        ]
+      },
+      {
+        "text": "Tap Duplicate.",
+        "targets": [
+          "text:Duplicate"
+        ]
+      },
+      {
+        "text": "Switch to Multi selection.",
+        "targets": [
+          "key:label-select-multiple"
+        ]
+      },
+      {
+        "text": "Tap Select all movable elements.",
+        "targets": [
+          "key:label-select-all"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "deselect-objects",
+    "category": "Design & shapes",
+    "destination": "editor",
+    "title": "Clear the current selection",
+    "aliases": [
+      "unselect all",
+      "deselect objects"
+    ],
+    "steps": [
+      {
+        "text": "Tap Text to create a sample text element.",
+        "targets": [
+          "text:Text"
+        ]
+      },
+      {
+        "text": "Tap Clear selection.",
+        "targets": [
+          "key:label-clear-selection"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "unlock-object",
+    "category": "Design & shapes",
+    "destination": "editor",
+    "title": "Unlock a locked text or shape",
+    "aliases": [
+      "locked object cannot edit",
+      "unlock element"
+    ],
+    "steps": [
+      {
+        "text": "Tap Text to create a sample text element.",
+        "targets": [
+          "text:Text"
+        ]
+      },
+      {
+        "text": "Tap Lock to lock the selected element.",
+        "targets": [
+          "text:Lock"
+        ]
+      },
+      {
+        "text": "Tap Lock again to unlock it.",
+        "targets": [
+          "text:Lock"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "zoom-in-canvas",
+    "category": "Design & shapes",
+    "destination": "editor",
+    "title": "Zoom in without changing printed size",
+    "aliases": [
+      "magnify canvas",
+      "zoom plus"
+    ],
+    "steps": [
+      {
+        "text": "Tap Zoom in. Only the view changes, not the physical label.",
+        "targets": [
+          "key:label-zoom-in"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "zoom-out-canvas",
+    "category": "Design & shapes",
+    "destination": "editor",
+    "title": "Zoom out of the canvas",
+    "aliases": [
+      "zoom minus",
+      "zoom out canvas"
+    ],
+    "steps": [
+      {
+        "text": "Tap Zoom in to magnify.",
+        "targets": [
+          "key:label-zoom-in"
+        ]
+      },
+      {
+        "text": "Tap Zoom out.",
+        "targets": [
+          "key:label-zoom-out"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "fit-canvas",
+    "category": "Design & shapes",
+    "destination": "editor",
+    "title": "Fit the whole label to the screen",
+    "aliases": [
+      "reset zoom",
+      "fit label screen"
+    ],
+    "steps": [
+      {
+        "text": "Tap Fit to screen to reset the view.",
+        "targets": [
+          "key:label-fit-screen"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "rotate-paper-90",
+    "category": "Design & shapes",
+    "destination": "editor",
+    "title": "Rotate the entire label 90 degrees",
+    "aliases": [
+      "rotate 90 label",
+      "paper 90 degrees"
+    ],
+    "steps": [
+      {
+        "text": "Tap Rotate.",
+        "targets": [
+          "key:label-rotate-menu"
+        ]
+      },
+      {
+        "text": "Choose 90° and compare the resulting dimensions to stock.",
+        "targets": [
+          "text:90° · Clockwise"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "rotate-paper-180",
+    "category": "Design & shapes",
+    "destination": "editor",
+    "title": "Rotate the entire label 180 degrees",
+    "aliases": [
+      "rotate 180 label",
+      "paper 180 degrees"
+    ],
+    "steps": [
+      {
+        "text": "Tap Rotate.",
+        "targets": [
+          "key:label-rotate-menu"
+        ]
+      },
+      {
+        "text": "Choose 180° and compare the resulting dimensions to stock.",
+        "targets": [
+          "text:180° · Clockwise"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "rotate-paper-270",
+    "category": "Design & shapes",
+    "destination": "editor",
+    "title": "Rotate the entire label 270 degrees",
+    "aliases": [
+      "rotate 270 label",
+      "paper 270 degrees"
+    ],
+    "steps": [
+      {
+        "text": "Tap Rotate.",
+        "targets": [
+          "key:label-rotate-menu"
+        ]
+      },
+      {
+        "text": "Choose 270° and compare the resulting dimensions to stock.",
+        "targets": [
+          "text:270° · Clockwise"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "rotation-reset-paper",
+    "category": "Design & shapes",
+    "destination": "editor",
+    "title": "Reset the entire label orientation",
+    "aliases": [
+      "reset page rotation",
+      "original orientation"
+    ],
+    "steps": [
+      {
+        "text": "Tap the rotation menu.",
+        "targets": [
+          "key:label-rotate-menu"
+        ]
+      },
+      {
+        "text": "Tap 0° · Original orientation.",
+        "targets": [
+          "text:0° · Original orientation"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "grid-off",
+    "category": "Design & shapes",
+    "destination": "editor",
+    "title": "Hide the design grid",
+    "aliases": [
+      "remove grid",
+      "disable grid"
+    ],
+    "steps": [
+      {
+        "text": "Toggle Grid off. The grid is an editing aid, not a printed element.",
+        "targets": [
+          "text:Grid"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "guides-off",
+    "category": "Design & shapes",
+    "destination": "editor",
+    "title": "Hide the center guide lines",
+    "aliases": [
+      "remove guides",
+      "disable guide lines"
+    ],
+    "steps": [
+      {
+        "text": "Toggle Guides off. Guide lines do not print.",
+        "targets": [
+          "text:Guides"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "shape-thin",
+    "category": "Design & shapes",
+    "destination": "editor",
+    "title": "Make a shape outline thinner",
+    "aliases": [
+      "thin circle outline",
+      "reduce stroke"
+    ],
+    "steps": [
+      {
+        "text": "Tap Shapes.",
+        "targets": [
+          "text:Shapes"
+        ]
+      },
+      {
+        "text": "Tap Circle.",
+        "targets": [
+          "text:Circle"
+        ]
+      },
+      {
+        "text": "Tap Thin to decrease stroke thickness.",
+        "targets": [
+          "text:Thin"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "shape-thick",
+    "category": "Design & shapes",
+    "destination": "editor",
+    "title": "Make a shape outline thicker",
+    "aliases": [
+      "thick border circle",
+      "increase stroke"
+    ],
+    "steps": [
+      {
+        "text": "Tap Shapes.",
+        "targets": [
+          "text:Shapes"
+        ]
+      },
+      {
+        "text": "Tap Circle.",
+        "targets": [
+          "text:Circle"
+        ]
+      },
+      {
+        "text": "Tap Thick to increase stroke thickness.",
+        "targets": [
+          "text:Thick"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "shape-filled",
+    "category": "Design & shapes",
+    "destination": "editor",
+    "title": "Fill a shape with black",
+    "aliases": [
+      "solid circle",
+      "fill black shape"
+    ],
+    "steps": [
+      {
+        "text": "Tap Shapes.",
+        "targets": [
+          "text:Shapes"
+        ]
+      },
+      {
+        "text": "Tap Circle.",
+        "targets": [
+          "text:Circle"
+        ]
+      },
+      {
+        "text": "Tap Outline to toggle the shape to filled.",
+        "targets": [
+          "text:Outline"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "shape-unfilled",
+    "category": "Design & shapes",
+    "destination": "editor",
+    "title": "Remove fill from a shape",
+    "aliases": [
+      "hollow circle",
+      "transparent shape background"
+    ],
+    "steps": [
+      {
+        "text": "Tap Shapes.",
+        "targets": [
+          "text:Shapes"
+        ]
+      },
+      {
+        "text": "Tap Circle.",
+        "targets": [
+          "text:Circle"
+        ]
+      },
+      {
+        "text": "Toggle to Filled if it is not already filled.",
+        "targets": [
+          "text:Outline"
+        ]
+      },
+      {
+        "text": "Tap Filled to return to an outline.",
+        "targets": [
+          "text:Filled"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "shape-exact",
+    "category": "Design & shapes",
+    "destination": "editor",
+    "title": "Set a shape to an exact physical size",
+    "aliases": [
+      "circle exact diameter",
+      "shape width mm"
+    ],
+    "steps": [
+      {
+        "text": "Tap Shapes.",
+        "targets": [
+          "text:Shapes"
+        ]
+      },
+      {
+        "text": "Tap Circle.",
+        "targets": [
+          "text:Circle"
+        ]
+      },
+      {
+        "text": "Tap Position.",
+        "targets": [
+          "text:Position"
+        ]
+      },
+      {
+        "text": "Set Width (mm) and Height (mm) to the intended dimensions.",
+        "targets": [
+          "text:Width (mm)"
+        ]
+      },
+      {
+        "text": "Tap Apply.",
+        "targets": [
+          "text:Apply"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "image-remove-bg",
+    "category": "Design & shapes",
+    "destination": "editor",
+    "title": "Remove the black background of an imported image",
+    "aliases": [
+      "remove black background",
+      "black logo background"
+    ],
+    "steps": [
+      {
+        "text": "Tap Image and select a test image.",
+        "targets": [
+          "text:Image"
+        ]
+      },
+      {
+        "text": "With the imported image selected, tap Remove Black BG.",
+        "targets": [
+          "text:Remove Black BG"
+        ]
+      },
+      {
+        "text": "Confirm only for your practice image, then review the result; Undo is available.",
+        "targets": [
+          "text:Remove"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "image-resize",
+    "category": "Design & shapes",
+    "destination": "editor",
+    "title": "Resize a logo without changing paper size",
+    "aliases": [
+      "logo size",
+      "shrink logo"
+    ],
+    "steps": [
+      {
+        "text": "Choose a logo image.",
+        "targets": [
+          "text:Image"
+        ]
+      },
+      {
+        "text": "Set the image Width and Height, keeping it inside the label.",
+        "targets": [
+          "text:Position"
+        ]
+      },
+      {
+        "text": "Tap Apply.",
+        "targets": [
+          "text:Apply"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "image-move",
+    "category": "Design & shapes",
+    "destination": "editor",
+    "title": "Position an imported logo using millimetres",
+    "aliases": [
+      "logo position",
+      "move image exact"
+    ],
+    "steps": [
+      {
+        "text": "Select a local image.",
+        "targets": [
+          "text:Image"
+        ]
+      },
+      {
+        "text": "Tap Position.",
+        "targets": [
+          "text:Position"
+        ]
+      },
+      {
+        "text": "Enter the desired X and Y positions.",
+        "targets": [
+          "text:X (mm)"
+        ]
+      },
+      {
+        "text": "Tap Apply.",
+        "targets": [
+          "text:Apply"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "image-layer-undo",
+    "category": "Design & shapes",
+    "destination": "editor",
+    "title": "Undo an image import",
+    "aliases": [
+      "undo logo insert",
+      "remove imported photo undo"
+    ],
+    "steps": [
+      {
+        "text": "Choose an image to practice.",
+        "targets": [
+          "text:Image"
+        ]
+      },
+      {
+        "text": "Tap Undo to remove the just-added image.",
+        "targets": [
+          "text:Undo"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "line-edit",
+    "category": "Design & shapes",
+    "destination": "editor",
+    "title": "Change a line design after adding it",
+    "aliases": [
+      "edit line style",
+      "line design picker"
+    ],
+    "steps": [
+      {
+        "text": "Open the line style picker. Choose a suitable line and apply it.",
+        "targets": [
+          "text:Line"
+        ]
+      },
+      {
+        "text": "Use Thin if the stroke is too heavy.",
+        "targets": [
+          "text:Thin"
+        ]
+      },
+      {
+        "text": "Use Thick if the stroke needs more weight.",
+        "targets": [
+          "text:Thick"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "date-edit",
+    "category": "Design & shapes",
+    "destination": "editor",
+    "title": "Change the printed date text",
+    "aliases": [
+      "edit date",
+      "manufacturing date text"
+    ],
+    "steps": [
+      {
+        "text": "Insert a date element.",
+        "targets": [
+          "text:Date"
+        ]
+      },
+      {
+        "text": "Change the date to the required value.",
+        "targets": [
+          "text:Edit"
+        ]
+      },
+      {
+        "text": "Apply the edited date if the content dialog shows Apply.",
+        "targets": [
+          "text:Apply"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "variable-edit",
+    "category": "Design & shapes",
+    "destination": "editor",
+    "title": "Edit a variable field configuration",
+    "aliases": [
+      "change variable field",
+      "variable setup"
+    ],
+    "steps": [
+      {
+        "text": "Open the variable field setup and choose the intended field.",
+        "targets": [
+          "text:Variable"
+        ]
+      },
+      {
+        "text": "After inserting, select the element and use Edit to review its configuration.",
+        "targets": [
+          "text:Edit"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "table-position",
+    "category": "Design & shapes",
+    "destination": "editor",
+    "title": "Move a table on the label",
+    "aliases": [
+      "table position",
+      "table size"
+    ],
+    "steps": [
+      {
+        "text": "Choose a table configuration and insert it.",
+        "targets": [
+          "text:Table"
+        ]
+      },
+      {
+        "text": "Tap Position.",
+        "targets": [
+          "text:Position"
+        ]
+      },
+      {
+        "text": "Adjust the table bounds so all cells fit.",
+        "targets": [
+          "text:Width (mm)"
+        ]
+      },
+      {
+        "text": "Tap Apply.",
+        "targets": [
+          "text:Apply"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "barcode-hide",
+    "category": "Design & shapes",
+    "destination": "editor",
+    "title": "Hide printed digits under a barcode",
+    "aliases": [
+      "barcode without numbers",
+      "hide barcode text"
+    ],
+    "steps": [
+      {
+        "text": "Tap Barcode.",
+        "targets": [
+          "text:Barcode"
+        ]
+      },
+      {
+        "text": "Tap Hide text; the bars will remain.",
+        "targets": [
+          "text:Hide text"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "barcode-show",
+    "category": "Design & shapes",
+    "destination": "editor",
+    "title": "Show readable digits under a barcode",
+    "aliases": [
+      "show barcode numbers",
+      "barcode digits missing"
+    ],
+    "steps": [
+      {
+        "text": "Tap Barcode.",
+        "targets": [
+          "text:Barcode"
+        ]
+      },
+      {
+        "text": "If digits are currently visible, temporarily hide them.",
+        "targets": [
+          "text:Hide text"
+        ]
+      },
+      {
+        "text": "Tap Show text to restore the digits.",
+        "targets": [
+          "text:Show text"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "barcode-bold-digits",
+    "category": "Design & shapes",
+    "destination": "editor",
+    "title": "Make the barcode digits bold",
+    "aliases": [
+      "bold barcode numbers",
+      "bold barcode text"
+    ],
+    "steps": [
+      {
+        "text": "Tap Barcode.",
+        "targets": [
+          "text:Barcode"
+        ]
+      },
+      {
+        "text": "Tap Bold text. This styles the digits, not the bars.",
+        "targets": [
+          "text:Bold text"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "barcode-edit-value",
+    "category": "Design & shapes",
+    "destination": "editor",
+    "title": "Change barcode data without replacing the object",
+    "aliases": [
+      "barcode value change",
+      "edit barcode number"
+    ],
+    "steps": [
+      {
+        "text": "Tap Barcode.",
+        "targets": [
+          "text:Barcode"
+        ]
+      },
+      {
+        "text": "Enter the correct code value.",
+        "targets": [
+          "text:Edit"
+        ]
+      },
+      {
+        "text": "Apply the new value and scan a test.",
+        "targets": [
+          "text:Apply"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "barcode-code-128",
+    "category": "Design & shapes",
+    "destination": "editor",
+    "title": "Choose Code 128 barcode format",
+    "aliases": [
+      "code 128 barcode format",
+      "use code 128"
+    ],
+    "steps": [
+      {
+        "text": "Tap Barcode.",
+        "targets": [
+          "text:Barcode"
+        ]
+      },
+      {
+        "text": "Open the barcode format dropdown.",
+        "targets": [
+          "key:posi-barcode-format"
+        ]
+      },
+      {
+        "text": "Select Code 128. Use only data valid for this format.",
+        "targets": [
+          "text:Code 128"
+        ]
+      },
+      {
+        "text": "Check the value and apply it. Test with a scanner.",
+        "targets": [
+          "text:Edit"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "barcode-code-39",
+    "category": "Design & shapes",
+    "destination": "editor",
+    "title": "Choose Code 39 barcode format",
+    "aliases": [
+      "code 39 barcode format",
+      "use code 39"
+    ],
+    "steps": [
+      {
+        "text": "Tap Barcode.",
+        "targets": [
+          "text:Barcode"
+        ]
+      },
+      {
+        "text": "Open the barcode format dropdown.",
+        "targets": [
+          "key:posi-barcode-format"
+        ]
+      },
+      {
+        "text": "Select Code 39. Use only data valid for this format.",
+        "targets": [
+          "text:Code 39"
+        ]
+      },
+      {
+        "text": "Check the value and apply it. Test with a scanner.",
+        "targets": [
+          "text:Edit"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "barcode-ean-13",
+    "category": "Design & shapes",
+    "destination": "editor",
+    "title": "Choose EAN-13 barcode format",
+    "aliases": [
+      "ean-13 barcode format",
+      "use ean-13"
+    ],
+    "steps": [
+      {
+        "text": "Tap Barcode.",
+        "targets": [
+          "text:Barcode"
+        ]
+      },
+      {
+        "text": "Open the barcode format dropdown.",
+        "targets": [
+          "key:posi-barcode-format"
+        ]
+      },
+      {
+        "text": "Select EAN-13. Use only data valid for this format.",
+        "targets": [
+          "text:EAN-13"
+        ]
+      },
+      {
+        "text": "Check the value and apply it. Test with a scanner.",
+        "targets": [
+          "text:Edit"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "barcode-ean-8",
+    "category": "Design & shapes",
+    "destination": "editor",
+    "title": "Choose EAN-8 barcode format",
+    "aliases": [
+      "ean-8 barcode format",
+      "use ean-8"
+    ],
+    "steps": [
+      {
+        "text": "Tap Barcode.",
+        "targets": [
+          "text:Barcode"
+        ]
+      },
+      {
+        "text": "Open the barcode format dropdown.",
+        "targets": [
+          "key:posi-barcode-format"
+        ]
+      },
+      {
+        "text": "Select EAN-8. Use only data valid for this format.",
+        "targets": [
+          "text:EAN-8"
+        ]
+      },
+      {
+        "text": "Check the value and apply it. Test with a scanner.",
+        "targets": [
+          "text:Edit"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "barcode-upc-a",
+    "category": "Design & shapes",
+    "destination": "editor",
+    "title": "Choose UPC-A barcode format",
+    "aliases": [
+      "upc-a barcode format",
+      "use upc-a"
+    ],
+    "steps": [
+      {
+        "text": "Tap Barcode.",
+        "targets": [
+          "text:Barcode"
+        ]
+      },
+      {
+        "text": "Open the barcode format dropdown.",
+        "targets": [
+          "key:posi-barcode-format"
+        ]
+      },
+      {
+        "text": "Select UPC-A. Use only data valid for this format.",
+        "targets": [
+          "text:UPC-A"
+        ]
+      },
+      {
+        "text": "Check the value and apply it. Test with a scanner.",
+        "targets": [
+          "text:Edit"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "qr-edit",
+    "category": "Design & shapes",
+    "destination": "editor",
+    "title": "Change the website or text in a QR code",
+    "aliases": [
+      "edit qr link",
+      "change qr url"
+    ],
+    "steps": [
+      {
+        "text": "Tap QR.",
+        "targets": [
+          "text:QR"
+        ]
+      },
+      {
+        "text": "Enter the exact URL or text you want encoded.",
+        "targets": [
+          "text:Edit"
+        ]
+      },
+      {
+        "text": "Apply the value. Scan the printed code before using it.",
+        "targets": [
+          "text:Apply"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "excel-replace-file",
+    "category": "Excel & serial",
+    "destination": "editor",
+    "title": "Replace an imported spreadsheet",
+    "aliases": [
+      "change spreadsheet",
+      "upload new excel"
+    ],
+    "steps": [
+      {
+        "text": "Tap Excel.",
+        "targets": [
+          "text:Excel"
+        ]
+      },
+      {
+        "text": "Choose a workbook you control.",
+        "targets": [
+          "text:Choose file",
+          "text:Replace spreadsheet"
+        ]
+      },
+      {
+        "text": "Verify the new column headers before mapping.",
+        "targets": [
+          "text:Choose fields"
+        ]
+      },
+      {
+        "text": "Tap Review fields.",
+        "targets": [
+          "text:Review fields"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "excel-sheet",
+    "category": "Excel & serial",
+    "destination": "editor",
+    "title": "Select a different worksheet",
+    "aliases": [
+      "change excel sheet",
+      "select sheet"
+    ],
+    "steps": [
+      {
+        "text": "Tap Excel.",
+        "targets": [
+          "text:Excel"
+        ]
+      },
+      {
+        "text": "Choose a workbook you control.",
+        "targets": [
+          "text:Choose file",
+          "text:Replace spreadsheet"
+        ]
+      },
+      {
+        "text": "Tap the Select sheet dropdown under Worksheet and choose the correct sheet.",
+        "targets": [
+          "key:posi-excel-worksheet",
+          "text:Select sheet"
+        ]
+      },
+      {
+        "text": "Tap Choose fields.",
+        "targets": [
+          "text:Choose fields"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "excel-no-headers",
+    "category": "Excel & serial",
+    "destination": "editor",
+    "title": "Import a spreadsheet without header row",
+    "aliases": [
+      "excel first row data",
+      "no column names"
+    ],
+    "steps": [
+      {
+        "text": "Tap Excel.",
+        "targets": [
+          "text:Excel"
+        ]
+      },
+      {
+        "text": "Choose a workbook you control.",
+        "targets": [
+          "text:Choose file",
+          "text:Replace spreadsheet"
+        ]
+      },
+      {
+        "text": "Turn this switch off when the first row contains real data.",
+        "targets": [
+          "text:First row contains column names"
+        ]
+      },
+      {
+        "text": "Tap Choose fields.",
+        "targets": [
+          "text:Choose fields"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "excel-select-columns",
+    "category": "Excel & serial",
+    "destination": "editor",
+    "title": "Insert only selected spreadsheet columns",
+    "aliases": [
+      "choose few excel columns",
+      "select columns excel"
+    ],
+    "steps": [
+      {
+        "text": "Tap Excel.",
+        "targets": [
+          "text:Excel"
+        ]
+      },
+      {
+        "text": "Choose a workbook you control.",
+        "targets": [
+          "text:Choose file",
+          "text:Replace spreadsheet"
+        ]
+      },
+      {
+        "text": "Select only the columns needed for the label.",
+        "targets": [
+          "text:Choose fields"
+        ]
+      },
+      {
+        "text": "Tap Review fields.",
+        "targets": [
+          "text:Review fields"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "excel-replace-fields",
+    "category": "Excel & serial",
+    "destination": "editor",
+    "title": "Replace existing Excel fields but keep other objects",
+    "aliases": [
+      "replace excel columns",
+      "remap excel fields"
+    ],
+    "steps": [
+      {
+        "text": "Tap Excel.",
+        "targets": [
+          "text:Excel"
+        ]
+      },
+      {
+        "text": "Choose a workbook you control.",
+        "targets": [
+          "text:Choose file",
+          "text:Replace spreadsheet"
+        ]
+      },
+      {
+        "text": "Tap Choose fields.",
+        "targets": [
+          "text:Choose fields"
+        ]
+      },
+      {
+        "text": "Tap Review fields.",
+        "targets": [
+          "text:Review fields"
+        ]
+      },
+      {
+        "text": "Insert selected fields. The label editor displays the mapped record.",
+        "targets": []
+      },
+      {
+        "text": "Open Excel again.",
+        "targets": [
+          "text:Excel"
+        ]
+      },
+      {
+        "text": "Open the existing mapping.",
+        "targets": [
+          "text:Choose fields"
+        ]
+      },
+      {
+        "text": "Enable only when replacing the current Excel fields.",
+        "targets": [
+          "text:Replace existing Excel fields"
+        ]
+      },
+      {
+        "text": "Tap Review fields.",
+        "targets": [
+          "text:Review fields"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "excel-preview-previous",
+    "category": "Excel & serial",
+    "destination": "editor",
+    "title": "Go to the previous spreadsheet record",
+    "aliases": [
+      "excel previous row",
+      "previous record"
+    ],
+    "steps": [
+      {
+        "text": "Tap Excel.",
+        "targets": [
+          "text:Excel"
+        ]
+      },
+      {
+        "text": "Choose a workbook you control.",
+        "targets": [
+          "text:Choose file",
+          "text:Replace spreadsheet"
+        ]
+      },
+      {
+        "text": "Tap Choose fields.",
+        "targets": [
+          "text:Choose fields"
+        ]
+      },
+      {
+        "text": "Tap Review fields.",
+        "targets": [
+          "text:Review fields"
+        ]
+      },
+      {
+        "text": "Insert selected fields. The label editor displays the mapped record.",
+        "targets": []
+      },
+      {
+        "text": "Advance one record if available.",
+        "targets": [
+          "tooltip:Next Excel record"
+        ]
+      },
+      {
+        "text": "Tap Previous Excel record to inspect the preceding row.",
+        "targets": [
+          "tooltip:Previous Excel record"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "excel-manage",
+    "category": "Excel & serial",
+    "destination": "editor",
+    "title": "Open spreadsheet management options",
+    "aliases": [
+      "manage excel data",
+      "excel settings"
+    ],
+    "steps": [
+      {
+        "text": "Tap Excel.",
+        "targets": [
+          "text:Excel"
+        ]
+      },
+      {
+        "text": "Choose a workbook you control.",
+        "targets": [
+          "text:Choose file",
+          "text:Replace spreadsheet"
+        ]
+      },
+      {
+        "text": "Tap Choose fields.",
+        "targets": [
+          "text:Choose fields"
+        ]
+      },
+      {
+        "text": "Tap Review fields.",
+        "targets": [
+          "text:Review fields"
+        ]
+      },
+      {
+        "text": "Insert selected fields. The label editor displays the mapped record.",
+        "targets": []
+      },
+      {
+        "text": "Tap Manage Excel data on the record bar.",
+        "targets": [
+          "tooltip:Manage Excel data"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "excel-format-menu",
+    "category": "Excel & serial",
+    "destination": "editor",
+    "title": "Open text formatting for Excel fields",
+    "aliases": [
+      "excel formatting menu",
+      "all excel text formatting"
+    ],
+    "steps": [
+      {
+        "text": "Tap Excel.",
+        "targets": [
+          "text:Excel"
+        ]
+      },
+      {
+        "text": "Choose a workbook you control.",
+        "targets": [
+          "text:Choose file",
+          "text:Replace spreadsheet"
+        ]
+      },
+      {
+        "text": "Tap Choose fields.",
+        "targets": [
+          "text:Choose fields"
+        ]
+      },
+      {
+        "text": "Tap Review fields.",
+        "targets": [
+          "text:Review fields"
+        ]
+      },
+      {
+        "text": "Insert selected fields. The label editor displays the mapped record.",
+        "targets": []
+      },
+      {
+        "text": "Open the global formatting control.",
+        "targets": [
+          "tooltip:Excel text formatting"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "excel-align-left-all",
+    "category": "Excel & serial",
+    "destination": "editor",
+    "title": "Left-align all spreadsheet text values",
+    "aliases": [
+      "excel all left",
+      "left align excel labels"
+    ],
+    "steps": [
+      {
+        "text": "Tap Excel.",
+        "targets": [
+          "text:Excel"
+        ]
+      },
+      {
+        "text": "Choose a workbook you control.",
+        "targets": [
+          "text:Choose file",
+          "text:Replace spreadsheet"
+        ]
+      },
+      {
+        "text": "Tap Choose fields.",
+        "targets": [
+          "text:Choose fields"
+        ]
+      },
+      {
+        "text": "Tap Review fields.",
+        "targets": [
+          "text:Review fields"
+        ]
+      },
+      {
+        "text": "Insert selected fields. The label editor displays the mapped record.",
+        "targets": []
+      },
+      {
+        "text": "Tap Excel text formatting.",
+        "targets": [
+          "tooltip:Excel text formatting"
+        ]
+      },
+      {
+        "text": "Tap Left.",
+        "targets": [
+          "text:Left"
+        ]
+      },
+      {
+        "text": "Tap Apply to all records.",
+        "targets": [
+          "text:Apply to all records"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "excel-align-center-all",
+    "category": "Excel & serial",
+    "destination": "editor",
+    "title": "Center all spreadsheet text values",
+    "aliases": [
+      "excel all center",
+      "center excel labels"
+    ],
+    "steps": [
+      {
+        "text": "Tap Excel.",
+        "targets": [
+          "text:Excel"
+        ]
+      },
+      {
+        "text": "Choose a workbook you control.",
+        "targets": [
+          "text:Choose file",
+          "text:Replace spreadsheet"
+        ]
+      },
+      {
+        "text": "Tap Choose fields.",
+        "targets": [
+          "text:Choose fields"
+        ]
+      },
+      {
+        "text": "Tap Review fields.",
+        "targets": [
+          "text:Review fields"
+        ]
+      },
+      {
+        "text": "Insert selected fields. The label editor displays the mapped record.",
+        "targets": []
+      },
+      {
+        "text": "Tap Excel text formatting.",
+        "targets": [
+          "tooltip:Excel text formatting"
+        ]
+      },
+      {
+        "text": "Tap Center.",
+        "targets": [
+          "text:Center"
+        ]
+      },
+      {
+        "text": "Tap Apply to all records.",
+        "targets": [
+          "text:Apply to all records"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "excel-align-right-all",
+    "category": "Excel & serial",
+    "destination": "editor",
+    "title": "Right-align all spreadsheet text values",
+    "aliases": [
+      "excel all right",
+      "right align excel labels"
+    ],
+    "steps": [
+      {
+        "text": "Tap Excel.",
+        "targets": [
+          "text:Excel"
+        ]
+      },
+      {
+        "text": "Choose a workbook you control.",
+        "targets": [
+          "text:Choose file",
+          "text:Replace spreadsheet"
+        ]
+      },
+      {
+        "text": "Tap Choose fields.",
+        "targets": [
+          "text:Choose fields"
+        ]
+      },
+      {
+        "text": "Tap Review fields.",
+        "targets": [
+          "text:Review fields"
+        ]
+      },
+      {
+        "text": "Insert selected fields. The label editor displays the mapped record.",
+        "targets": []
+      },
+      {
+        "text": "Tap Excel text formatting.",
+        "targets": [
+          "tooltip:Excel text formatting"
+        ]
+      },
+      {
+        "text": "Tap Right.",
+        "targets": [
+          "text:Right"
+        ]
+      },
+      {
+        "text": "Tap Apply to all records.",
+        "targets": [
+          "text:Apply to all records"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "excel-prefix",
+    "category": "Excel & serial",
+    "destination": "editor",
+    "title": "Add a prefix to an individual Excel field",
+    "aliases": [
+      "excel mrp prefix",
+      "prefix excel value"
+    ],
+    "steps": [
+      {
+        "text": "Tap Excel.",
+        "targets": [
+          "text:Excel"
+        ]
+      },
+      {
+        "text": "Choose a workbook you control.",
+        "targets": [
+          "text:Choose file",
+          "text:Replace spreadsheet"
+        ]
+      },
+      {
+        "text": "Tap Choose fields.",
+        "targets": [
+          "text:Choose fields"
+        ]
+      },
+      {
+        "text": "Tap Review fields.",
+        "targets": [
+          "text:Review fields"
+        ]
+      },
+      {
+        "text": "Insert selected fields. The label editor displays the mapped record.",
+        "targets": []
+      },
+      {
+        "text": "Select a mapped text field. Tap Edit to open the individual linked field settings.",
+        "targets": [
+          "text:Edit"
+        ]
+      },
+      {
+        "text": "Enter Prefix (optional), for example MRP: .",
+        "targets": [
+          "text:Prefix (optional)"
+        ]
+      },
+      {
+        "text": "Tap Apply.",
+        "targets": [
+          "text:Apply"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "excel-suffix",
+    "category": "Excel & serial",
+    "destination": "editor",
+    "title": "Add a unit or suffix to an Excel field",
+    "aliases": [
+      "excel suffix kg",
+      "suffix excel value"
+    ],
+    "steps": [
+      {
+        "text": "Tap Excel.",
+        "targets": [
+          "text:Excel"
+        ]
+      },
+      {
+        "text": "Choose a workbook you control.",
+        "targets": [
+          "text:Choose file",
+          "text:Replace spreadsheet"
+        ]
+      },
+      {
+        "text": "Tap Choose fields.",
+        "targets": [
+          "text:Choose fields"
+        ]
+      },
+      {
+        "text": "Tap Review fields.",
+        "targets": [
+          "text:Review fields"
+        ]
+      },
+      {
+        "text": "Insert selected fields. The label editor displays the mapped record.",
+        "targets": []
+      },
+      {
+        "text": "Select a mapped text field. Tap Edit to open the individual linked field settings.",
+        "targets": [
+          "text:Edit"
+        ]
+      },
+      {
+        "text": "Enter Suffix (optional), for example kg.",
+        "targets": [
+          "text:Suffix (optional)"
+        ]
+      },
+      {
+        "text": "Tap Apply.",
+        "targets": [
+          "text:Apply"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "excel-make-static",
+    "category": "Excel & serial",
+    "destination": "editor",
+    "title": "Convert one linked Excel field to fixed text",
+    "aliases": [
+      "unlink excel field",
+      "make excel field static"
+    ],
+    "steps": [
+      {
+        "text": "Tap Excel.",
+        "targets": [
+          "text:Excel"
+        ]
+      },
+      {
+        "text": "Choose a workbook you control.",
+        "targets": [
+          "text:Choose file",
+          "text:Replace spreadsheet"
+        ]
+      },
+      {
+        "text": "Tap Choose fields.",
+        "targets": [
+          "text:Choose fields"
+        ]
+      },
+      {
+        "text": "Tap Review fields.",
+        "targets": [
+          "text:Review fields"
+        ]
+      },
+      {
+        "text": "Insert selected fields. The label editor displays the mapped record.",
+        "targets": []
+      },
+      {
+        "text": "Select a mapped text field. Tap Edit to open the individual linked field settings.",
+        "targets": [
+          "text:Edit"
+        ]
+      },
+      {
+        "text": "Tap Make static only if you want this field to stop changing per record.",
+        "targets": [
+          "text:Make static"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "excel-single-heading",
+    "category": "Excel & serial",
+    "destination": "editor",
+    "title": "Show a column heading on one linked field",
+    "aliases": [
+      "one excel heading",
+      "heading for one field"
+    ],
+    "steps": [
+      {
+        "text": "Tap Excel.",
+        "targets": [
+          "text:Excel"
+        ]
+      },
+      {
+        "text": "Choose a workbook you control.",
+        "targets": [
+          "text:Choose file",
+          "text:Replace spreadsheet"
+        ]
+      },
+      {
+        "text": "Tap Choose fields.",
+        "targets": [
+          "text:Choose fields"
+        ]
+      },
+      {
+        "text": "Tap Review fields.",
+        "targets": [
+          "text:Review fields"
+        ]
+      },
+      {
+        "text": "Insert selected fields. The label editor displays the mapped record.",
+        "targets": []
+      },
+      {
+        "text": "Select a mapped text field. Tap Edit to open the individual linked field settings.",
+        "targets": [
+          "text:Edit"
+        ]
+      },
+      {
+        "text": "Enable the heading for this field.",
+        "targets": [
+          "text:Show column heading"
+        ]
+      },
+      {
+        "text": "Tap Apply.",
+        "targets": [
+          "text:Apply"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "excel-range",
+    "category": "Excel & serial",
+    "destination": "editor",
+    "title": "Print only a range of Excel records",
+    "aliases": [
+      "excel print selected range",
+      "excel start end row"
+    ],
+    "steps": [
+      {
+        "text": "Tap Excel.",
+        "targets": [
+          "text:Excel"
+        ]
+      },
+      {
+        "text": "Choose a workbook you control.",
+        "targets": [
+          "text:Choose file",
+          "text:Replace spreadsheet"
+        ]
+      },
+      {
+        "text": "Tap Choose fields.",
+        "targets": [
+          "text:Choose fields"
+        ]
+      },
+      {
+        "text": "Tap Review fields.",
+        "targets": [
+          "text:Review fields"
+        ]
+      },
+      {
+        "text": "Insert selected fields. The label editor displays the mapped record.",
+        "targets": []
+      },
+      {
+        "text": "Open the batch setup.",
+        "targets": [
+          "text:Print batch"
+        ]
+      },
+      {
+        "text": "Enter the first and last record to print, not the worksheet header row.",
+        "targets": []
+      },
+      {
+        "text": "Review the count; confirm only when ready.",
+        "targets": [
+          "text:Review print job"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "excel-all-range",
+    "category": "Excel & serial",
+    "destination": "editor",
+    "title": "Select all Excel records for printing",
+    "aliases": [
+      "all excel records",
+      "print all rows"
+    ],
+    "steps": [
+      {
+        "text": "Tap Excel.",
+        "targets": [
+          "text:Excel"
+        ]
+      },
+      {
+        "text": "Choose a workbook you control.",
+        "targets": [
+          "text:Choose file",
+          "text:Replace spreadsheet"
+        ]
+      },
+      {
+        "text": "Tap Choose fields.",
+        "targets": [
+          "text:Choose fields"
+        ]
+      },
+      {
+        "text": "Tap Review fields.",
+        "targets": [
+          "text:Review fields"
+        ]
+      },
+      {
+        "text": "Insert selected fields. The label editor displays the mapped record.",
+        "targets": []
+      },
+      {
+        "text": "Tap Print batch.",
+        "targets": [
+          "text:Print batch"
+        ]
+      },
+      {
+        "text": "Select the complete record range.",
+        "targets": [
+          "text:All records"
+        ]
+      },
+      {
+        "text": "Tap Review print job.",
+        "targets": [
+          "text:Review print job"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "excel-review-job",
+    "category": "Excel & serial",
+    "destination": "editor",
+    "title": "Review Excel total labels before printing",
+    "aliases": [
+      "excel job review",
+      "excel total quantity"
+    ],
+    "steps": [
+      {
+        "text": "Tap Excel.",
+        "targets": [
+          "text:Excel"
+        ]
+      },
+      {
+        "text": "Choose a workbook you control.",
+        "targets": [
+          "text:Choose file",
+          "text:Replace spreadsheet"
+        ]
+      },
+      {
+        "text": "Tap Choose fields.",
+        "targets": [
+          "text:Choose fields"
+        ]
+      },
+      {
+        "text": "Tap Review fields.",
+        "targets": [
+          "text:Review fields"
+        ]
+      },
+      {
+        "text": "Insert selected fields. The label editor displays the mapped record.",
+        "targets": []
+      },
+      {
+        "text": "Tap Print batch.",
+        "targets": [
+          "text:Print batch"
+        ]
+      },
+      {
+        "text": "Review range, label count and stock before confirming.",
+        "targets": [
+          "text:Review print job"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "excel-skip-zero",
+    "category": "Excel & serial",
+    "destination": "editor",
+    "title": "Skip Excel records with zero quantity",
+    "aliases": [
+      "zero quantity excel",
+      "exclude zero rows"
+    ],
+    "steps": [
+      {
+        "text": "Tap Excel.",
+        "targets": [
+          "text:Excel"
+        ]
+      },
+      {
+        "text": "Choose a workbook you control.",
+        "targets": [
+          "text:Choose file",
+          "text:Replace spreadsheet"
+        ]
+      },
+      {
+        "text": "Tap Choose fields.",
+        "targets": [
+          "text:Choose fields"
+        ]
+      },
+      {
+        "text": "Tap Review fields.",
+        "targets": [
+          "text:Review fields"
+        ]
+      },
+      {
+        "text": "Insert selected fields. The label editor displays the mapped record.",
+        "targets": []
+      },
+      {
+        "text": "Tap Print batch.",
+        "targets": [
+          "text:Print batch"
+        ]
+      },
+      {
+        "text": "Turn on quantity mapping and select a quantity column. Zero quantities are skipped.",
+        "targets": [
+          "text:Use quantity from Excel"
+        ]
+      },
+      {
+        "text": "Tap Review print job.",
+        "targets": [
+          "text:Review print job"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "excel-qty-per-record",
+    "category": "Excel & serial",
+    "destination": "editor",
+    "title": "Set multiple copies for each Excel record",
+    "aliases": [
+      "copies per excel record",
+      "each excel row twice"
+    ],
+    "steps": [
+      {
+        "text": "Tap Excel.",
+        "targets": [
+          "text:Excel"
+        ]
+      },
+      {
+        "text": "Choose a workbook you control.",
+        "targets": [
+          "text:Choose file",
+          "text:Replace spreadsheet"
+        ]
+      },
+      {
+        "text": "Tap Choose fields.",
+        "targets": [
+          "text:Choose fields"
+        ]
+      },
+      {
+        "text": "Tap Review fields.",
+        "targets": [
+          "text:Review fields"
+        ]
+      },
+      {
+        "text": "Insert selected fields. The label editor displays the mapped record.",
+        "targets": []
+      },
+      {
+        "text": "Increase Copies / record. Ensure no quantity column overrides your intended count.",
+        "targets": [
+          "tooltip:More copies"
+        ]
+      },
+      {
+        "text": "Tap Print batch.",
+        "targets": [
+          "text:Print batch"
+        ]
+      },
+      {
+        "text": "Tap Review print job.",
+        "targets": [
+          "text:Review print job"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "excel-heading-not-data",
+    "category": "Excel & serial",
+    "destination": "editor",
+    "title": "Fix header row printing as a data record",
+    "aliases": [
+      "excel header printed as first label",
+      "heading row printed"
+    ],
+    "steps": [
+      {
+        "text": "Tap Excel.",
+        "targets": [
+          "text:Excel"
+        ]
+      },
+      {
+        "text": "Choose a workbook you control.",
+        "targets": [
+          "text:Choose file",
+          "text:Replace spreadsheet"
+        ]
+      },
+      {
+        "text": "Turn on this option if the first row contains headings.",
+        "targets": [
+          "text:First row contains column names"
+        ]
+      },
+      {
+        "text": "Tap Choose fields.",
+        "targets": [
+          "text:Choose fields"
+        ]
+      },
+      {
+        "text": "Tap Review fields.",
+        "targets": [
+          "text:Review fields"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "excel-same-label",
+    "category": "Excel & serial",
+    "destination": "editor",
+    "title": "Check if Excel field is fixed rather than linked",
+    "aliases": [
+      "excel value never changes",
+      "same value every record"
+    ],
+    "steps": [
+      {
+        "text": "Tap Excel.",
+        "targets": [
+          "text:Excel"
+        ]
+      },
+      {
+        "text": "Choose a workbook you control.",
+        "targets": [
+          "text:Choose file",
+          "text:Replace spreadsheet"
+        ]
+      },
+      {
+        "text": "Tap Choose fields.",
+        "targets": [
+          "text:Choose fields"
+        ]
+      },
+      {
+        "text": "Tap Review fields.",
+        "targets": [
+          "text:Review fields"
+        ]
+      },
+      {
+        "text": "Insert selected fields. The label editor displays the mapped record.",
+        "targets": []
+      },
+      {
+        "text": "Check that the mapped values change.",
+        "targets": [
+          "tooltip:Next Excel record"
+        ]
+      },
+      {
+        "text": "Select the mapped field and review its Excel link. If it is fixed text, map it again.",
+        "targets": [
+          "text:Excel link",
+          "text:Link data"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "excel-replace-confirm",
+    "category": "Excel & serial",
+    "destination": "editor",
+    "title": "Review Excel mapping before inserting fields",
+    "aliases": [
+      "excel review mapping",
+      "check excel columns"
+    ],
+    "steps": [
+      {
+        "text": "Tap Excel.",
+        "targets": [
+          "text:Excel"
+        ]
+      },
+      {
+        "text": "Choose a workbook you control.",
+        "targets": [
+          "text:Choose file",
+          "text:Replace spreadsheet"
+        ]
+      },
+      {
+        "text": "Tap Choose fields.",
+        "targets": [
+          "text:Choose fields"
+        ]
+      },
+      {
+        "text": "Check each selected column and element type before inserting. Do not print until preview is correct.",
+        "targets": [
+          "text:Review fields"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "serial-preview",
+    "category": "Excel & serial",
+    "destination": "editor",
+    "title": "Check a serial number field before printing",
+    "aliases": [
+      "preview serial",
+      "test serial values"
+    ],
+    "steps": [
+      {
+        "text": "Open Serial and set a sample configuration.",
+        "targets": [
+          "text:Serial"
+        ]
+      },
+      {
+        "text": "Reopen configuration for the selected serial element.",
+        "targets": [
+          "text:Serial setup"
+        ]
+      },
+      {
+        "text": "Inspect the first and next numbers and leave only one test copy.",
+        "targets": [
+          "text:Print batch"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "serial-position",
+    "category": "Excel & serial",
+    "destination": "editor",
+    "title": "Position a serial number on a small label",
+    "aliases": [
+      "serial size position",
+      "serial number placement"
+    ],
+    "steps": [
+      {
+        "text": "Insert the intended serial type.",
+        "targets": [
+          "text:Serial"
+        ]
+      },
+      {
+        "text": "Set the bounding box to fit the printable face.",
+        "targets": [
+          "text:Position"
+        ]
+      },
+      {
+        "text": "Tap Apply.",
+        "targets": [
+          "text:Apply"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "serial-duplicate-object",
+    "category": "Excel & serial",
+    "destination": "editor",
+    "title": "Duplicate a serial element on a label",
+    "aliases": [
+      "duplicate serial field",
+      "copy serial number element"
+    ],
+    "steps": [
+      {
+        "text": "Insert a test serial number field.",
+        "targets": [
+          "text:Serial"
+        ]
+      },
+      {
+        "text": "Duplicate the element; review its configuration to make sure numbering behaves as intended.",
+        "targets": [
+          "text:Duplicate"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "serial-cancel",
+    "category": "Excel & serial",
+    "destination": "editor",
+    "title": "Cancel serial settings without changing the design",
+    "aliases": [
+      "cancel serial setup"
+    ],
+    "steps": [
+      {
+        "text": "Tap Serial.",
+        "targets": [
+          "text:Serial"
+        ]
+      },
+      {
+        "text": "Close the serial picker without applying.",
+        "targets": [
+          "text:Cancel"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "garbage-print",
+    "category": "Printing & connection",
+    "destination": "editor",
+    "title": "Stop strange characters or garbage printing",
+    "aliases": [
+      "garbage print",
+      "random characters print",
+      "printer printing symbols",
+      "dump print"
+    ],
+    "steps": [
+      {
+        "text": "Tap Size in the top toolbar. Compare the width and height in millimetres with your actual label sticker (not the backing or roll diameter).",
+        "targets": [
+          "text:Size"
+        ]
+      },
+      {
+        "text": "Choose the measured size; width is across the printer, height is the feed direction. For a fixed or multi-column roll, create a new design with the correct stock layout. Apply the size.",
+        "targets": []
+      },
+      {
+        "text": "Stop the active print job. Check the selected printer and correct label mode; do not send receipt commands or unsupported formats to a label printer.",
+        "targets": []
+      },
+      {
+        "text": "Make sure the content is within the printable area. Add a small sample text if the practice label is empty.",
+        "targets": [
+          "text:Text"
+        ]
+      },
+      {
+        "text": "With one copy selected and the correct printer connected, tap Print yourself. Inspect the physical output before any bulk printing.",
+        "targets": [
+          "text:Print"
+        ]
+      },
+      {
+        "text": "If strange characters continue, stop and report the model and connection type.",
+        "targets": []
+      }
+    ]
+  },
+  {
+    "id": "printer-discovery-refresh",
+    "category": "Printing & connection",
+    "destination": "printer",
+    "title": "Refresh the nearby printer list",
+    "aliases": [
+      "refresh printer list",
+      "scan printer again"
+    ],
+    "steps": [
+      {
+        "text": "Tap Refresh printers or Scan nearby devices.",
+        "targets": [
+          "tooltip:Refresh printers",
+          "text:Scan nearby devices"
+        ]
+      },
+      {
+        "text": "Select your own printer name when it appears.",
+        "targets": []
+      }
+    ]
+  },
+  {
+    "id": "printer-show-all",
+    "category": "Printing & connection",
+    "destination": "printer",
+    "title": "Show a printer with an unfamiliar Bluetooth name",
+    "aliases": [
+      "printer name missing",
+      "show all devices"
+    ],
+    "steps": [
+      {
+        "text": "Tap Refresh printers or Scan nearby devices.",
+        "targets": [
+          "tooltip:Refresh printers",
+          "text:Scan nearby devices"
+        ]
+      },
+      {
+        "text": "If available, show all nearby devices and identify your own printer.",
+        "targets": [
+          "text:Show all nearby devices"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "printer-hide-nonprinters",
+    "category": "Printing & connection",
+    "destination": "printer",
+    "title": "Hide non-printer Bluetooth devices",
+    "aliases": [
+      "show printers only",
+      "filter bluetooth devices"
+    ],
+    "steps": [
+      {
+        "text": "Open the complete list first if shown.",
+        "targets": [
+          "text:Show all nearby devices"
+        ]
+      },
+      {
+        "text": "Return to the printer-only list.",
+        "targets": [
+          "text:Show printers only"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "printer-switch-device",
+    "category": "Printing & connection",
+    "destination": "printer",
+    "title": "Switch to a different nearby label printer",
+    "aliases": [
+      "change printer",
+      "use second printer"
+    ],
+    "steps": [
+      {
+        "text": "Finish any current print job. If connected, use Disconnect only when switching is necessary.",
+        "targets": [
+          "text:Disconnect",
+          "text:Disconnect printer"
+        ]
+      },
+      {
+        "text": "Tap Refresh printers or Scan nearby devices.",
+        "targets": [
+          "tooltip:Refresh printers",
+          "text:Scan nearby devices"
+        ]
+      },
+      {
+        "text": "Select the other printer by its exact device name.",
+        "targets": []
+      }
+    ]
+  },
+  {
+    "id": "printer-retry-settings",
+    "category": "Printing & connection",
+    "destination": "printer",
+    "title": "Retry loading printer settings",
+    "aliases": [
+      "printer settings load failed",
+      "printer settings retry"
+    ],
+    "steps": [
+      {
+        "text": "Tap Retry loading printer settings if the error is displayed.",
+        "targets": [
+          "text:Retry loading printer settings"
+        ]
+      },
+      {
+        "text": "Tap Refresh printers or Scan nearby devices.",
+        "targets": [
+          "tooltip:Refresh printers",
+          "text:Scan nearby devices"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "printer-reconnect-saved",
+    "category": "Printing & connection",
+    "destination": "printer",
+    "title": "Reconnect without pairing again",
+    "aliases": [
+      "saved printer reconnect",
+      "already paired reconnect"
+    ],
+    "steps": [
+      {
+        "text": "Tap Reconnect on the saved printer if available.",
+        "targets": [
+          "text:Reconnect"
+        ]
+      },
+      {
+        "text": "Verify Connected; if it fails, switch on the printer and refresh.",
+        "targets": [
+          "tooltip:Refresh printers"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "printer-print-quality",
+    "category": "Printing & connection",
+    "destination": "printer",
+    "title": "Open supported print quality controls",
+    "aliases": [
+      "printer print quality",
+      "printer darkness setting"
+    ],
+    "steps": [
+      {
+        "text": "If available for your connected model, open Print quality.",
+        "targets": [
+          "text:Print quality"
+        ]
+      },
+      {
+        "text": "Use a suitable setting for the roll, then test one label. Do not keep increasing heat if the printer is overheating.",
+        "targets": []
+      }
+    ]
+  },
+  {
+    "id": "printer-check-alignment",
+    "category": "Printing & connection",
+    "destination": "printer",
+    "title": "Recheck printer alignment",
+    "aliases": [
+      "check alignment",
+      "reset alignment",
+      "gap calibration in app"
+    ],
+    "steps": [
+      {
+        "text": "If the selected generic printer exposes Check alignment, tap it. The next print checks alignment again.",
+        "targets": [
+          "text:Check alignment"
+        ]
+      },
+      {
+        "text": "Check physical stock and label Size before attempting one test.",
+        "targets": []
+      }
+    ]
+  },
+  {
+    "id": "printer-receipt-settings",
+    "category": "Printing & connection",
+    "destination": "printer",
+    "title": "Open receipt printer settings",
+    "aliases": [
+      "receipt paper settings",
+      "billing printer size"
+    ],
+    "steps": [
+      {
+        "text": "For a selected billing printer with this option, open Receipt settings.",
+        "targets": [
+          "text:Receipt settings"
+        ]
+      },
+      {
+        "text": "Choose the supported receipt format and correct paper width, then run a test receipt.",
+        "targets": []
+      }
+    ]
+  },
+  {
+    "id": "printer-ip-connect",
+    "category": "Printing & connection",
+    "destination": "printer",
+    "title": "Connect billing device by IP address",
+    "aliases": [
+      "lan billing printer",
+      "wifi printer ip"
+    ],
+    "steps": [
+      {
+        "text": "On the billing connection view, choose Wi-Fi / LAN if available.",
+        "targets": [
+          "text:Wi-Fi / LAN"
+        ]
+      },
+      {
+        "text": "Tap Connect using IP address or Add Wi-Fi / LAN printer.",
+        "targets": [
+          "text:Connect using IP address",
+          "text:Add Wi-Fi / LAN printer"
+        ]
+      },
+      {
+        "text": "Enter your own printer IP and save/connect. Confirm network and printer compatibility.",
+        "targets": []
+      }
+    ]
+  },
+  {
+    "id": "printer-assign-confirm",
+    "category": "Printing & connection",
+    "destination": "printer",
+    "title": "Confirm a supported printer purpose",
+    "aliases": [
+      "assign connect printer",
+      "manage label receipt role"
+    ],
+    "steps": [
+      {
+        "text": "Open Manage printer use on a saved printer.",
+        "targets": [
+          "text:Manage printer use"
+        ]
+      },
+      {
+        "text": "Choose Label, Receipt or Both only if the actual printer supports the selected modes.",
+        "targets": []
+      },
+      {
+        "text": "Confirm the correct assignment.",
+        "targets": [
+          "text:Assign & connect"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "printer-disconnect-label-only",
+    "category": "Printing & connection",
+    "destination": "printer",
+    "title": "Disconnect just the label assignment",
+    "aliases": [
+      "disconnect label printer only",
+      "disconnect label role"
+    ],
+    "steps": [
+      {
+        "text": "Wait until no print job is active.",
+        "targets": []
+      },
+      {
+        "text": "Tap Disconnect label or Disconnect on the label assignment.",
+        "targets": [
+          "text:Disconnect label",
+          "text:Disconnect"
+        ]
+      },
+      {
+        "text": "Check that receipt assignment is still configured if needed.",
+        "targets": []
+      }
+    ]
+  },
+  {
+    "id": "account-edit-name",
+    "category": "Account & workspace",
+    "destination": "account",
+    "title": "Change the saved customer name",
+    "aliases": [
+      "edit name",
+      "change my name",
+      "wrong customer name"
+    ],
+    "steps": [
+      {
+        "text": "Tap the edit icon beside Full name.",
+        "targets": [
+          "tooltip:Edit name"
+        ]
+      },
+      {
+        "text": "Enter the correct name.",
+        "targets": [
+          "text:Full name"
+        ]
+      },
+      {
+        "text": "Tap Save.",
+        "targets": [
+          "text:Save"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "account-verify-button",
+    "category": "Account & workspace",
+    "destination": "account",
+    "title": "Find mobile verification from My account",
+    "aliases": [
+      "verify mobile button",
+      "where to verify mobile"
+    ],
+    "steps": [
+      {
+        "text": "Tap Verify mobile if your mobile is unverified.",
+        "targets": [
+          "text:Verify mobile"
+        ]
+      },
+      {
+        "text": "Follow the secure OTP screen yourself. Never tell Posi your OTP.",
+        "targets": []
+      }
+    ]
+  },
+  {
+    "id": "account-business-change",
+    "category": "Account & workspace",
+    "destination": "account",
+    "title": "Change the business preferences",
+    "aliases": [
+      "change business category",
+      "change business type"
+    ],
+    "steps": [
+      {
+        "text": "Tap Business preferences.",
+        "targets": [
+          "text:Business preferences"
+        ]
+      },
+      {
+        "text": "Choose the correct category and subcategory. This changes recommendations, not your saved files.",
+        "targets": []
+      }
+    ]
+  },
+  {
+    "id": "account-business-other",
+    "category": "Account & workspace",
+    "destination": "account",
+    "title": "Choose Other for a business category",
+    "aliases": [
+      "other business category",
+      "my category not listed"
+    ],
+    "steps": [
+      {
+        "text": "Tap Business preferences.",
+        "targets": [
+          "text:Business preferences"
+        ]
+      },
+      {
+        "text": "Choose Other if your business is not listed. Complete the selection using the real page.",
+        "targets": [
+          "text:Other"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "project-save-before-exit",
+    "category": "Templates & projects",
+    "destination": "editor",
+    "title": "Save changes before leaving the editor",
+    "aliases": [
+      "save before exit",
+      "leave editor save"
+    ],
+    "steps": [
+      {
+        "text": "Tap Text to create a sample text element.",
+        "targets": [
+          "text:Text"
+        ]
+      },
+      {
+        "text": "Tap Save and name the practice project.",
+        "targets": [
+          "text:Save"
+        ]
+      },
+      {
+        "text": "After saving, you can navigate back. Do not overwrite an existing project unless intended.",
+        "targets": []
+      }
+    ]
+  },
+  {
+    "id": "project-open-existing",
+    "category": "Templates & projects",
+    "destination": "editor",
+    "title": "Open a saved label inside the designer",
+    "aliases": [
+      "open project from editor",
+      "load saved label"
+    ],
+    "steps": [
+      {
+        "text": "Tap Open.",
+        "targets": [
+          "text:Open"
+        ]
+      },
+      {
+        "text": "Select the actual saved project from Saved projects. This loads it into the editor; your previous saved file remains unchanged until you explicitly save.",
+        "targets": []
+      }
+    ]
+  },
+  {
+    "id": "project-save-copy",
+    "category": "Templates & projects",
+    "destination": "editor",
+    "title": "Save a separate copy with a new name",
+    "aliases": [
+      "save as",
+      "copy saved project"
+    ],
+    "steps": [
+      {
+        "text": "Open your original project.",
+        "targets": [
+          "text:Open"
+        ]
+      },
+      {
+        "text": "Tap Save and enter a different project name; do not overwrite the original.",
+        "targets": [
+          "text:Save"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "field-mrp",
+    "category": "Design & shapes",
+    "destination": "editor",
+    "title": "Prepare a MRP label field",
+    "aliases": [
+      "add mrp field",
+      "mrp on label"
+    ],
+    "steps": [
+      {
+        "text": "Tap Fields and check the available ready-made options.",
+        "targets": [
+          "text:Fields"
+        ]
+      },
+      {
+        "text": "If MRP is available, choose it. Otherwise cancel and use Text to enter the printed maximum retail price.",
+        "targets": [
+          "text:MRP",
+          "text:Text"
+        ]
+      },
+      {
+        "text": "Review the actual value before printing.",
+        "targets": []
+      }
+    ]
+  },
+  {
+    "id": "field-batch",
+    "category": "Design & shapes",
+    "destination": "editor",
+    "title": "Prepare a Batch label field",
+    "aliases": [
+      "add batch field",
+      "batch on label"
+    ],
+    "steps": [
+      {
+        "text": "Tap Fields and check the available ready-made options.",
+        "targets": [
+          "text:Fields"
+        ]
+      },
+      {
+        "text": "If Batch is available, choose it. Otherwise cancel and use Text to enter the batch identifier.",
+        "targets": [
+          "text:Batch",
+          "text:Text"
+        ]
+      },
+      {
+        "text": "Review the actual value before printing.",
+        "targets": []
+      }
+    ]
+  },
+  {
+    "id": "field-expiry",
+    "category": "Design & shapes",
+    "destination": "editor",
+    "title": "Prepare a Expiry label field",
+    "aliases": [
+      "add expiry field",
+      "expiry on label"
+    ],
+    "steps": [
+      {
+        "text": "Tap Fields and check the available ready-made options.",
+        "targets": [
+          "text:Fields"
+        ]
+      },
+      {
+        "text": "If Expiry is available, choose it. Otherwise cancel and use Text to enter the expiry date.",
+        "targets": [
+          "text:Expiry",
+          "text:Text"
+        ]
+      },
+      {
+        "text": "Review the actual value before printing.",
+        "targets": []
+      }
+    ]
+  },
+  {
+    "id": "field-product-name",
+    "category": "Design & shapes",
+    "destination": "editor",
+    "title": "Prepare a Product name label field",
+    "aliases": [
+      "add product name field",
+      "product name on label"
+    ],
+    "steps": [
+      {
+        "text": "Tap Fields and check the available ready-made options.",
+        "targets": [
+          "text:Fields"
+        ]
+      },
+      {
+        "text": "If Product name is available, choose it. Otherwise cancel and use Text to enter the product name.",
+        "targets": [
+          "text:Product name",
+          "text:Text"
+        ]
+      },
+      {
+        "text": "Review the actual value before printing.",
+        "targets": []
+      }
+    ]
+  },
+  {
+    "id": "field-net-weight",
+    "category": "Design & shapes",
+    "destination": "editor",
+    "title": "Prepare a Net weight label field",
+    "aliases": [
+      "add net weight field",
+      "net weight on label"
+    ],
+    "steps": [
+      {
+        "text": "Tap Fields and check the available ready-made options.",
+        "targets": [
+          "text:Fields"
+        ]
+      },
+      {
+        "text": "If Net weight is available, choose it. Otherwise cancel and use Text to enter the net weight and unit.",
+        "targets": [
+          "text:Net weight",
+          "text:Text"
+        ]
+      },
+      {
+        "text": "Review the actual value before printing.",
+        "targets": []
+      }
+    ]
+  },
+  {
+    "id": "sticker-50x25",
+    "category": "Design & shapes",
+    "destination": "editor",
+    "title": "Set a 50 × 25 mm label",
+    "aliases": [
+      "50x25 label setup"
+    ],
+    "steps": [
+      {
+        "text": "Tap Size in the top toolbar. Compare the width and height in millimetres with your actual label sticker (not the backing or roll diameter).",
+        "targets": [
+          "text:Size"
+        ]
+      },
+      {
+        "text": "Select 50 × 25 mm, or enter Width 50 and Height 25 if that is your measured sticker.",
+        "targets": []
+      }
+    ]
+  },
+  {
+    "id": "sticker-38x25",
+    "category": "Design & shapes",
+    "destination": "editor",
+    "title": "Set a 38 × 25 mm label",
+    "aliases": [
+      "38x25 label setup"
+    ],
+    "steps": [
+      {
+        "text": "Tap Size in the top toolbar. Compare the width and height in millimetres with your actual label sticker (not the backing or roll diameter).",
+        "targets": [
+          "text:Size"
+        ]
+      },
+      {
+        "text": "Choose 38 × 25 mm only if those are the measured dimensions.",
+        "targets": []
+      }
+    ]
+  },
+  {
+    "id": "sticker-50x30",
+    "category": "Design & shapes",
+    "destination": "editor",
+    "title": "Set a 50 × 30 mm label",
+    "aliases": [
+      "50x30 label setup"
+    ],
+    "steps": [
+      {
+        "text": "Tap Size in the top toolbar. Compare the width and height in millimetres with your actual label sticker (not the backing or roll diameter).",
+        "targets": [
+          "text:Size"
+        ]
+      },
+      {
+        "text": "Choose 50 × 30 mm only after measuring the stock.",
+        "targets": []
+      }
+    ]
+  },
+  {
+    "id": "sticker-50x50",
+    "category": "Design & shapes",
+    "destination": "editor",
+    "title": "Set a 50 × 50 mm square label",
+    "aliases": [
+      "50x50 label setup"
+    ],
+    "steps": [
+      {
+        "text": "Tap Size in the top toolbar. Compare the width and height in millimetres with your actual label sticker (not the backing or roll diameter).",
+        "targets": [
+          "text:Size"
+        ]
+      },
+      {
+        "text": "Set width 50 and height 50 mm for the actual square sticker.",
+        "targets": []
+      }
+    ]
+  },
+  {
+    "id": "sticker-100x150",
+    "category": "Design & shapes",
+    "destination": "editor",
+    "title": "Set a 100 × 150 mm shipping label",
+    "aliases": [
+      "100x150 label setup",
+      "4x6 label size"
+    ],
+    "steps": [
+      {
+        "text": "Tap Size in the top toolbar. Compare the width and height in millimetres with your actual label sticker (not the backing or roll diameter).",
+        "targets": [
+          "text:Size"
+        ]
+      },
+      {
+        "text": "Choose the exact measured 100 × 150 mm stock or the matching printer-compatible 4 × 6 option. Check printer width before printing.",
+        "targets": []
+      }
+    ]
+  },
+  {
+    "id": "printing-paused-size",
+    "category": "Printing & connection",
+    "destination": "editor",
+    "title": "Check label size when printing is paused or rejected",
+    "aliases": [
+      "size mismatch printing paused",
+      "wrong size rejected"
+    ],
+    "steps": [
+      {
+        "text": "Tap Size in the top toolbar. Compare the width and height in millimetres with your actual label sticker (not the backing or roll diameter).",
+        "targets": [
+          "text:Size"
+        ]
+      },
+      {
+        "text": "Choose the measured size; width is across the printer, height is the feed direction. For a fixed or multi-column roll, create a new design with the correct stock layout. Apply the size.",
+        "targets": []
+      },
+      {
+        "text": "Check the actual printed count and preview before retrying. If mobile verification is required, complete it yourself.",
+        "targets": []
+      }
+    ]
+  },
+  {
+    "id": "print-backing-width",
+    "category": "Printing & connection",
+    "destination": "editor",
+    "title": "Measure the sticker rather than the backing paper",
+    "aliases": [
+      "backing width size",
+      "liner wider than label"
+    ],
+    "steps": [
+      {
+        "text": "Tap Size in the top toolbar. Compare the width and height in millimetres with your actual label sticker (not the backing or roll diameter).",
+        "targets": [
+          "text:Size"
+        ]
+      },
+      {
+        "text": "Measure the printable sticker across and along its feed direction. For multi-position stock measure the full web and gaps in the stock setup, not just one sticker.",
+        "targets": []
+      }
+    ]
+  },
+  {
+    "id": "print-after-rotate",
+    "category": "Printing & connection",
+    "destination": "editor",
+    "title": "Check print dimensions after rotating a design",
+    "aliases": [
+      "size after rotation",
+      "rotation changed label size"
+    ],
+    "steps": [
+      {
+        "text": "Open Rotate and select the intended orientation.",
+        "targets": [
+          "key:label-rotate-menu"
+        ]
+      },
+      {
+        "text": "Tap Size in the top toolbar. Compare the width and height in millimetres with your actual label sticker (not the backing or roll diameter).",
+        "targets": [
+          "text:Size"
+        ]
+      },
+      {
+        "text": "Choose the measured size; width is across the printer, height is the feed direction. For a fixed or multi-column roll, create a new design with the correct stock layout. Apply the size.",
+        "targets": []
+      }
+    ]
+  },
+  {
+    "id": "text-shrinks-after-size",
+    "category": "Text & fonts",
+    "destination": "editor",
+    "title": "Fix text fit after changing paper size",
+    "aliases": [
+      "text shrinks after resizing label",
+      "text cut after changing label size"
+    ],
+    "steps": [
+      {
+        "text": "Tap Size in the top toolbar. Compare the width and height in millimetres with your actual label sticker (not the backing or roll diameter).",
+        "targets": [
+          "text:Size"
+        ]
+      },
+      {
+        "text": "Choose the measured size; width is across the printer, height is the feed direction. For a fixed or multi-column roll, create a new design with the correct stock layout. Apply the size.",
+        "targets": []
+      },
+      {
+        "text": "Tap Text to create a sample text element.",
+        "targets": [
+          "text:Text"
+        ]
+      },
+      {
+        "text": "Check object width and height.",
+        "targets": [
+          "text:Position"
+        ]
+      },
+      {
+        "text": "Tap Edit.",
+        "targets": [
+          "text:Edit"
+        ]
+      },
+      {
+        "text": "Review whether Auto fit is enabled.",
+        "targets": [
+          "text:Auto fit"
+        ]
+      },
+      {
+        "text": "After entering the actual words and applying the regional entry, tap Apply text. Preview the label before printing.",
+        "targets": [
+          "text:Apply text"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "show-multi-fields",
+    "category": "Excel & serial",
+    "destination": "editor",
+    "title": "Select all movable Excel fields together",
+    "aliases": [
+      "select all excel fields",
+      "move excel fields together"
+    ],
+    "steps": [
+      {
+        "text": "Tap Excel.",
+        "targets": [
+          "text:Excel"
+        ]
+      },
+      {
+        "text": "Choose a workbook you control.",
+        "targets": [
+          "text:Choose file",
+          "text:Replace spreadsheet"
+        ]
+      },
+      {
+        "text": "Tap Choose fields.",
+        "targets": [
+          "text:Choose fields"
+        ]
+      },
+      {
+        "text": "Tap Review fields.",
+        "targets": [
+          "text:Review fields"
+        ]
+      },
+      {
+        "text": "Insert selected fields. The label editor displays the mapped record.",
+        "targets": []
+      },
+      {
+        "text": "Tap Multi.",
+        "targets": [
+          "key:label-select-multiple"
+        ]
+      },
+      {
+        "text": "Tap Select all movable elements.",
+        "targets": [
+          "key:label-select-all"
+        ]
+      },
+      {
+        "text": "Drag or use the movement arrows. Review any non-Excel elements that were also selected.",
+        "targets": []
+      }
+    ]
+  },
+  {
+    "id": "excel-clear-selection",
+    "category": "Excel & serial",
+    "destination": "editor",
+    "title": "Clear selection after editing spreadsheet fields",
+    "aliases": [
+      "deselect excel fields",
+      "remove excel selection outline"
+    ],
+    "steps": [
+      {
+        "text": "Tap Excel.",
+        "targets": [
+          "text:Excel"
+        ]
+      },
+      {
+        "text": "Choose a workbook you control.",
+        "targets": [
+          "text:Choose file",
+          "text:Replace spreadsheet"
+        ]
+      },
+      {
+        "text": "Tap Choose fields.",
+        "targets": [
+          "text:Choose fields"
+        ]
+      },
+      {
+        "text": "Tap Review fields.",
+        "targets": [
+          "text:Review fields"
+        ]
+      },
+      {
+        "text": "Insert selected fields. The label editor displays the mapped record.",
+        "targets": []
+      },
+      {
+        "text": "Tap Clear selection. This does not delete the fields or workbook.",
+        "targets": [
+          "key:label-clear-selection"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "text-both-style",
+    "category": "Text & fonts",
+    "destination": "editor",
+    "title": "Apply bold and underline together",
+    "aliases": [
+      "bold underline together",
+      "bold and underline"
+    ],
+    "steps": [
+      {
+        "text": "Tap Text to create a sample text element.",
+        "targets": [
+          "text:Text"
+        ]
+      },
+      {
+        "text": "Tap Bold.",
+        "targets": [
+          "tooltip:Bold"
+        ]
+      },
+      {
+        "text": "Tap Underline.",
+        "targets": [
+          "tooltip:Underline"
+        ]
+      },
+      {
+        "text": "Review both styles in the canvas.",
         "targets": []
       }
     ]

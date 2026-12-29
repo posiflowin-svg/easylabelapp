@@ -2,7 +2,7 @@
 const express=require('express');
 const mongoose=require('mongoose');
 const crypto=require('crypto');
-const {validateQuestion,approvedHint,validateAnswer,prompt}=require('./domain');
+const {validateQuestion,approvedHint,approvedLanguage,validateAnswer,selectCandidates,prompt,translationPrompt}=require('./domain');
 const router=express.Router();
 const schema=new mongoose.Schema({_id:String,count:{type:Number,required:true},expiresAt:Date},
   {collection:'posi_support_daily_limits_v1',versionKey:false});
@@ -25,28 +25,43 @@ async function allowance(id,cap,expiresAt){
     throw e;
   }
 }
-async function askProvider(question,hint){
-  // Same Gemini configuration as the existing AI Studio, but one bounded
-  // request with no long retry chain. Any failure falls back to local help.
+async function askProvider(question,hint,languageHint,selected=false){
   const key=process.env.GEMINI_API_KEY||process.env.AI_PROVIDER_API_KEY;
   const model=process.env.POSI_GEMINI_MODEL||process.env.GEMINI_MODEL||'gemini-3.5-flash';
   if(!key||typeof fetch!=='function')return null;
   const abort=new AbortController();
-  const timer=setTimeout(()=>abort.abort(),10500);
+  // Both calls share one deadline, concurrency slot and accepted question.
+  const timer=setTimeout(()=>abort.abort(),17500);
+  async function call(text){
+    if(!text||abort.signal.aborted)return null;
+    try{
+      const response=await fetch('https://generativelanguage.googleapis.com/v1beta/models/'+encodeURIComponent(model)+':generateContent',{
+        method:'POST',headers:{'Content-Type':'application/json','x-goog-api-key':key},
+        body:JSON.stringify({contents:[{role:'user',parts:[{text}]}],
+          generationConfig:{temperature:0.1,responseMimeType:'application/json',maxOutputTokens:2400}}),
+        signal:abort.signal
+      });
+      if(!response.ok)return null;
+      const body=await response.json();
+      const raw=(body?.candidates?.[0]?.content?.parts||[]).map(p=>p.text||'').join('').trim();
+      if(!raw||raw.length>20000)return null;
+      return validateAnswer(JSON.parse(raw));
+    }catch(_){return null;}
+  }
   try{
-    const response=await fetch('https://generativelanguage.googleapis.com/v1beta/models/'+encodeURIComponent(model)+':generateContent',{
-      method:'POST',headers:{'Content-Type':'application/json','x-goog-api-key':key},
-      body:JSON.stringify({contents:[{role:'user',parts:[{text:prompt(question,hint)}]}],
-        generationConfig:{temperature:0.1,responseMimeType:'application/json',maxOutputTokens:1500}}),
-      signal:abort.signal
-    });
-    if(!response.ok)return null;
-    const body=await response.json();
-    const raw=(body?.candidates?.[0]?.content?.parts||[]).map(p=>p.text||'').join('').trim();
-    if(!raw||raw.length>20000)return null;
-    return validateAnswer(JSON.parse(raw));
-  }catch(_){return null;}
-  finally{clearTimeout(timer);}
+    if(selected&&hint){
+      const localized=await call(translationPrompt(question,hint,languageHint));
+      return localized?.id===hint?localized:{id:hint};
+    }
+    const completeIds=new Set(selectCandidates(question,hint).map(a=>a.id));
+    const picked=await call(prompt(question,hint,languageHint));
+    if(!picked||!picked.id)return picked;
+    if(completeIds.has(picked.id)&&picked.steps&&picked.language)return picked;
+    // No translated instructions from the model are accepted for a lesson
+    // whose steps were not supplied. Re-send only its actual canonical steps.
+    const localized=await call(translationPrompt(question,picked.id,languageHint));
+    return localized?.id===picked.id&&localized.steps?localized:{id:picked.id};
+  }finally{clearTimeout(timer);}
 }
 
 router.use((_req,res,next)=>{res.set('Cache-Control','no-store');next();});
@@ -76,7 +91,8 @@ router.post('/ask',async(req,res)=>{
     if(!await allowance('ip:'+day+':'+hashedIp,perIp,expiresAt)||
        !await allowance('global:'+day,daily,expiresAt))
       return res.status(429).json({id:null});
-    const result=await askProvider(question,approvedHint(req.body?.hint));
+    const hint=approvedHint(req.body?.hint);
+    const result=await askProvider(question,hint,approvedLanguage(req.body?.languageHint),req.body?.selected===true&&!!hint);
     return result?res.json(result):res.status(503).json({id:null});
   }catch(_){
     // Intentionally avoid logging the question, provider output or key.
