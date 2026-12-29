@@ -8,7 +8,7 @@ test('expanded catalogue has 100+ additional distinct live guides',()=>{
   // New topics were appended, preserving existing IDs for older clients.
   assert.ok(catalogue.slice(144).length>=100);
   assert.ok(catalogue.slice(144).every(a=>a.steps.some(s=>s.targets.length>0)));
-  assert.ok(catalogue.every(a=>knownDestinations.has(a.destination)&&a.steps.every(s=>s.targets.every(t=>/^(text|key|tooltip):.+/.test(t)))));
+  assert.ok(catalogue.every(a=>knownDestinations.has(a.destination)&&a.steps.every(s=>s.targets.every(t=>/^(text|key|tooltip|field|prefix):.+/.test(t)))));
 });
 test('regional language guide uses Font style and Add Regional Language, never the old direct keyboard shortcut',()=>{
   for(const id of ['regional','hindi','gujarati','marathi','tamil','telugu','bengali','urdu','arabic','punjabi','kannada','malayalam','odia']){

@@ -9,7 +9,7 @@ test('144 distinct supported topics, valid destinations and step shapes',()=>{
     assert.ok(a.title&&a.category&&a.steps.length&&a.aliases.length,a.id);
     for(const s of a.steps){
       assert.ok(s.text);
-      assert.ok(s.targets.every(t=>/^(text|tooltip|key):.+/.test(t)));
+      assert.ok(s.targets.every(t=>/^(text|tooltip|key|field|prefix):.+/.test(t)));
     }
   }
   assert.ok(catalogue.filter(a=>a.steps.some(s=>s.targets.length)).length>=90);
