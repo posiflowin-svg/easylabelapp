@@ -9,6 +9,7 @@ const adminSecurity = require('./middleware/adminSecurity');
 const shopV2 = require('./shop-v2/router');
 const homeBanners = require('./home-banners/router');
 const popupAds = require('./popup-ads/router');
+const smartNotifications = require('./smart-notifications/router');
 
 const AuthRoute = require('./routes/auth');
 const TemplateRoute = require('./routes/template');
@@ -133,6 +134,8 @@ app.get('/home-banner-management', adminSecurity.adminPage, homeBanners.adminPag
 app.get('/home-banner-admin.js', adminSecurity.adminPage, homeBanners.adminScript);
 app.get('/popup-ads-management', adminSecurity.adminPage, popupAds.adminPage);
 app.get('/popup-ads-admin.js', adminSecurity.adminPage, popupAds.adminScript);
+app.get('/smart-notifications-management', adminSecurity.adminPage, smartNotifications.adminPage);
+app.get('/smart-notifications-admin.js', adminSecurity.adminPage, smartNotifications.adminScript);
 app.get('/border-management', adminSecurity.adminPage, BorderController.page);
 app.get('/icon-library', adminSecurity.adminPage, IconLibraryController.page);
 app.get('/icon-assets/:categoryId/:iconId', IconLibraryController.asset);
@@ -202,6 +205,7 @@ app.use('/api/showad', ShowADRoute);
 app.use('/api/account/v1', require('./account-v1/router'));
 app.use('/api/home-banners/v1', homeBanners.router);
 app.use('/api/popup-ads/v1', popupAds.router);
+app.use('/api/smart-notifications/v1', smartNotifications.router);
 app.use('/api', AuthRoute);
 app.use('/api/shopping', BannerRoutes);
 app.use('/api/order', OrderRoutes);
@@ -245,6 +249,7 @@ app.listen(PORT, () => {
     console.log('Server is running on port ' + PORT);
     console.info('[ADMIN_AUTH_CONFIG] source=' + (process.env.ADMIN_PASSWORD ? 'ADMIN_PASSWORD' : (process.env.POS_ENQUIRY_ADMIN_PASSWORD ? 'POS_ENQUIRY_ADMIN_PASSWORD' : 'NOT_CONFIGURED')));
     notificationScheduler.start();
+    smartNotifications.startWorker();
     shopV2.startWorker();
     require('./routes/posEnquiries').startCrmRetryWorker();
 });
