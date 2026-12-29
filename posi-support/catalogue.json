@@ -1,0 +1,4212 @@
+[
+  {
+    "id": "bold",
+    "category": "Text & fonts",
+    "destination": "editor",
+    "title": "Make text bold",
+    "aliases": [
+      "bold letters",
+      "dark text",
+      "bada mota akshar",
+      "mota karo",
+      "bold kaise kare",
+      "बोल्ड",
+      "मोटा अक्षर",
+      "જાડું લખાણ",
+      "ठळक अक्षर",
+      "தடித்த எழுத்து",
+      "మందమైన అక్షరాలు",
+      "দৃঢ় অক্ষর",
+      "negrita",
+      "gras",
+      "fett",
+      "عريض",
+      "粗体",
+      "bold letter",
+      "make letters bold",
+      "make text bold",
+      "bold akshar",
+      "bold letter in any language"
+    ],
+    "steps": [
+      {
+        "text": "Tap Text to insert a sample text element. It will be selected automatically.",
+        "targets": [
+          "text:Text"
+        ]
+      },
+      {
+        "text": "Tap Bold (B). Tap again to turn it off.",
+        "targets": [
+          "tooltip:Bold",
+          "text:Bold"
+        ]
+      },
+      {
+        "text": "The same formatting applies to supported regional fonts. Preview the result before printing.",
+        "targets": []
+      }
+    ]
+  },
+  {
+    "id": "font-larger",
+    "category": "Text & fonts",
+    "destination": "editor",
+    "title": "Increase font size",
+    "aliases": [
+      "increase font",
+      "font size increase",
+      "bigger letters",
+      "large text",
+      "font bada",
+      "size badhao",
+      "अक्षर बड़ा",
+      "फॉन्ट साइज बढ़ाएं",
+      "મોટા અક્ષર",
+      "எழுத்து அளவு",
+      "كبر الخط",
+      "größer",
+      "aumentar fuente",
+      "change font size",
+      "increase text size",
+      "font size badhao",
+      "increase letter size",
+      "bada font",
+      "font size"
+    ],
+    "steps": [
+      {
+        "text": "Tap Text to insert a sample text element. It will be selected automatically.",
+        "targets": [
+          "text:Text"
+        ]
+      },
+      {
+        "text": "Tap Larger (+) in the text properties until the point size is correct.",
+        "targets": [
+          "tooltip:Larger",
+          "text:Larger"
+        ]
+      },
+      {
+        "text": "If the text is clipped, resize its box or turn on Auto fit in Edit text.",
+        "targets": []
+      }
+    ]
+  },
+  {
+    "id": "font-smaller",
+    "category": "Text & fonts",
+    "destination": "editor",
+    "title": "Decrease font size",
+    "aliases": [
+      "decrease font",
+      "reduce font",
+      "small letter",
+      "smaller text",
+      "font chota",
+      "छोटा अक्षर",
+      "ફોન્ટ નાનો",
+      "சிறிய எழுத்து",
+      "reducir fuente",
+      "reduce font size",
+      "decrease text size",
+      "decrease letter size",
+      "font smaller",
+      "decrease font size"
+    ],
+    "steps": [
+      {
+        "text": "Tap Text to insert a sample text element. It will be selected automatically.",
+        "targets": [
+          "text:Text"
+        ]
+      },
+      {
+        "text": "Tap Smaller (−) in the text properties.",
+        "targets": [
+          "tooltip:Smaller",
+          "text:Smaller"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "italic",
+    "category": "Text & fonts",
+    "destination": "editor",
+    "title": "Italic text",
+    "aliases": [
+      "italic",
+      "slanted text",
+      "तिरछा",
+      "cursive",
+      "italics"
+    ],
+    "steps": [
+      {
+        "text": "Tap Text to insert a sample text element. It will be selected automatically.",
+        "targets": [
+          "text:Text"
+        ]
+      },
+      {
+        "text": "Tap Italic (I) in the typography row.",
+        "targets": [
+          "tooltip:Italic",
+          "text:Italic"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "underline",
+    "category": "Text & fonts",
+    "destination": "editor",
+    "title": "Underline words",
+    "aliases": [
+      "underline",
+      "under line",
+      "रेखांकित",
+      "नीचे लाइन",
+      "subrayar"
+    ],
+    "steps": [
+      {
+        "text": "Tap Text to insert a sample text element. It will be selected automatically.",
+        "targets": [
+          "text:Text"
+        ]
+      },
+      {
+        "text": "Tap Underline (U) in the text properties.",
+        "targets": [
+          "tooltip:Underline",
+          "text:Underline"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "change-font",
+    "category": "Text & fonts",
+    "destination": "editor",
+    "title": "Change font family",
+    "aliases": [
+      "change font",
+      "font style",
+      "font face",
+      "typeface",
+      "फॉन्ट बदलना",
+      "font change kaise"
+    ],
+    "steps": [
+      {
+        "text": "Tap Text to insert a sample text element. It will be selected automatically.",
+        "targets": [
+          "text:Text"
+        ]
+      },
+      {
+        "text": "Tap the font control in the selected text inspector. Scroll if needed.",
+        "targets": [
+          "text:Font"
+        ]
+      },
+      {
+        "text": "Choose an installed font and apply it. Check its script support and preview.",
+        "targets": []
+      }
+    ]
+  },
+  {
+    "id": "edit-text",
+    "category": "Text & fonts",
+    "destination": "editor",
+    "title": "Edit text content",
+    "aliases": [
+      "edit letter",
+      "change text",
+      "type name",
+      "text edit",
+      "नाम बदलें",
+      "text kaise likhe"
+    ],
+    "steps": [
+      {
+        "text": "Tap Text to insert a sample text element. It will be selected automatically.",
+        "targets": [
+          "text:Text"
+        ]
+      },
+      {
+        "text": "Tap Edit on the selected element.",
+        "targets": [
+          "text:Edit"
+        ]
+      },
+      {
+        "text": "Type or paste your content in the text editor.",
+        "targets": [
+          "key:label-paragraph-input"
+        ]
+      },
+      {
+        "text": "Tap Apply text to insert the edited content.",
+        "targets": [
+          "text:Apply text"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "regional",
+    "category": "Text & fonts",
+    "destination": "editor",
+    "title": "Type another language",
+    "aliases": [
+      "multilingual",
+      "multiple language",
+      "regional font",
+      "hindi language",
+      "gujarati text",
+      "marathi",
+      "tamil",
+      "telugu",
+      "bengali",
+      "arabic",
+      "हिंदी",
+      "ગુજરાતી",
+      "मराठी",
+      "தமிழ்",
+      "తెలుగు",
+      "বাংলা",
+      "اردو",
+      "العربية",
+      "idioma",
+      "langue",
+      "use multiple language",
+      "use multiple languages",
+      "multi language",
+      "multiple languages",
+      "different language",
+      "any language text"
+    ],
+    "steps": [
+      {
+        "text": "Tap Text to insert a sample text element. It will be selected automatically.",
+        "targets": [
+          "text:Text"
+        ]
+      },
+      {
+        "text": "Tap Edit to open Edit text.",
+        "targets": [
+          "text:Edit"
+        ]
+      },
+      {
+        "text": "Tap Language to open the regional keyboard.",
+        "targets": [
+          "key:paragraph-regional-keyboard",
+          "text:Language"
+        ]
+      },
+      {
+        "text": "Choose the language, type or paste the actual content, then apply the keyboard result.",
+        "targets": []
+      },
+      {
+        "text": "Tap Apply text. Changing a font does not translate existing words.",
+        "targets": [
+          "text:Apply text"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "hindi",
+    "category": "Text & fonts",
+    "destination": "editor",
+    "title": "Print Hindi text",
+    "aliases": [
+      "hindi font",
+      "devanagari",
+      "हिंदी में प्रिंट",
+      "hindi label"
+    ],
+    "steps": [
+      {
+        "text": "Tap Text to insert a sample text element. It will be selected automatically.",
+        "targets": [
+          "text:Text"
+        ]
+      },
+      {
+        "text": "Tap Edit.",
+        "targets": [
+          "text:Edit"
+        ]
+      },
+      {
+        "text": "Tap Language, choose Hindi (Devanagari) if available.",
+        "targets": [
+          "key:paragraph-regional-keyboard",
+          "text:Language"
+        ]
+      },
+      {
+        "text": "Type or paste the actual text; use an appropriate regional font. Check shaping, direction and line spacing in the preview.",
+        "targets": []
+      },
+      {
+        "text": "Tap Apply text.",
+        "targets": [
+          "text:Apply text"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "gujarati",
+    "category": "Text & fonts",
+    "destination": "editor",
+    "title": "Print Gujarati text",
+    "aliases": [
+      "gujarati font",
+      "ગુજરાતી પ્રિન્ટ",
+      "ગુજરાતી લખવું"
+    ],
+    "steps": [
+      {
+        "text": "Tap Text to insert a sample text element. It will be selected automatically.",
+        "targets": [
+          "text:Text"
+        ]
+      },
+      {
+        "text": "Tap Edit.",
+        "targets": [
+          "text:Edit"
+        ]
+      },
+      {
+        "text": "Tap Language, choose Gujarati if available.",
+        "targets": [
+          "key:paragraph-regional-keyboard",
+          "text:Language"
+        ]
+      },
+      {
+        "text": "Type or paste the actual text; use an appropriate regional font. Check shaping, direction and line spacing in the preview.",
+        "targets": []
+      },
+      {
+        "text": "Tap Apply text.",
+        "targets": [
+          "text:Apply text"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "marathi",
+    "category": "Text & fonts",
+    "destination": "editor",
+    "title": "Print Marathi text",
+    "aliases": [
+      "marathi font",
+      "मराठीत प्रिंट",
+      "मराठी मजकूर"
+    ],
+    "steps": [
+      {
+        "text": "Tap Text to insert a sample text element. It will be selected automatically.",
+        "targets": [
+          "text:Text"
+        ]
+      },
+      {
+        "text": "Tap Edit.",
+        "targets": [
+          "text:Edit"
+        ]
+      },
+      {
+        "text": "Tap Language, choose Marathi (Devanagari) if available.",
+        "targets": [
+          "key:paragraph-regional-keyboard",
+          "text:Language"
+        ]
+      },
+      {
+        "text": "Type or paste the actual text; use an appropriate regional font. Check shaping, direction and line spacing in the preview.",
+        "targets": []
+      },
+      {
+        "text": "Tap Apply text.",
+        "targets": [
+          "text:Apply text"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "tamil",
+    "category": "Text & fonts",
+    "destination": "editor",
+    "title": "Print Tamil text",
+    "aliases": [
+      "tamil font",
+      "தமிழ் அச்சிட",
+      "தமிழ் எழுத்து"
+    ],
+    "steps": [
+      {
+        "text": "Tap Text to insert a sample text element. It will be selected automatically.",
+        "targets": [
+          "text:Text"
+        ]
+      },
+      {
+        "text": "Tap Edit.",
+        "targets": [
+          "text:Edit"
+        ]
+      },
+      {
+        "text": "Tap Language, choose Tamil if available.",
+        "targets": [
+          "key:paragraph-regional-keyboard",
+          "text:Language"
+        ]
+      },
+      {
+        "text": "Type or paste the actual text; use an appropriate regional font. Check shaping, direction and line spacing in the preview.",
+        "targets": []
+      },
+      {
+        "text": "Tap Apply text.",
+        "targets": [
+          "text:Apply text"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "telugu",
+    "category": "Text & fonts",
+    "destination": "editor",
+    "title": "Print Telugu text",
+    "aliases": [
+      "telugu font",
+      "తెలుగు ప్రింట్"
+    ],
+    "steps": [
+      {
+        "text": "Tap Text to insert a sample text element. It will be selected automatically.",
+        "targets": [
+          "text:Text"
+        ]
+      },
+      {
+        "text": "Tap Edit.",
+        "targets": [
+          "text:Edit"
+        ]
+      },
+      {
+        "text": "Tap Language, choose Telugu if available.",
+        "targets": [
+          "key:paragraph-regional-keyboard",
+          "text:Language"
+        ]
+      },
+      {
+        "text": "Type or paste the actual text; use an appropriate regional font. Check shaping, direction and line spacing in the preview.",
+        "targets": []
+      },
+      {
+        "text": "Tap Apply text.",
+        "targets": [
+          "text:Apply text"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "bengali",
+    "category": "Text & fonts",
+    "destination": "editor",
+    "title": "Print Bengali text",
+    "aliases": [
+      "bengali font",
+      "বাংলা প্রিন্ট"
+    ],
+    "steps": [
+      {
+        "text": "Tap Text to insert a sample text element. It will be selected automatically.",
+        "targets": [
+          "text:Text"
+        ]
+      },
+      {
+        "text": "Tap Edit.",
+        "targets": [
+          "text:Edit"
+        ]
+      },
+      {
+        "text": "Tap Language, choose Bengali if available.",
+        "targets": [
+          "key:paragraph-regional-keyboard",
+          "text:Language"
+        ]
+      },
+      {
+        "text": "Type or paste the actual text; use an appropriate regional font. Check shaping, direction and line spacing in the preview.",
+        "targets": []
+      },
+      {
+        "text": "Tap Apply text.",
+        "targets": [
+          "text:Apply text"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "urdu",
+    "category": "Text & fonts",
+    "destination": "editor",
+    "title": "Print Urdu text",
+    "aliases": [
+      "urdu font",
+      "اردو پرنٹ"
+    ],
+    "steps": [
+      {
+        "text": "Tap Text to insert a sample text element. It will be selected automatically.",
+        "targets": [
+          "text:Text"
+        ]
+      },
+      {
+        "text": "Tap Edit.",
+        "targets": [
+          "text:Edit"
+        ]
+      },
+      {
+        "text": "Tap Language, choose Urdu if available.",
+        "targets": [
+          "key:paragraph-regional-keyboard",
+          "text:Language"
+        ]
+      },
+      {
+        "text": "Type or paste the actual text; use an appropriate regional font. Check shaping, direction and line spacing in the preview.",
+        "targets": []
+      },
+      {
+        "text": "Tap Apply text.",
+        "targets": [
+          "text:Apply text"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "arabic",
+    "category": "Text & fonts",
+    "destination": "editor",
+    "title": "Print Arabic text",
+    "aliases": [
+      "arabic font",
+      "العربية طباعة",
+      "الخط العربي"
+    ],
+    "steps": [
+      {
+        "text": "Tap Text to insert a sample text element. It will be selected automatically.",
+        "targets": [
+          "text:Text"
+        ]
+      },
+      {
+        "text": "Tap Edit.",
+        "targets": [
+          "text:Edit"
+        ]
+      },
+      {
+        "text": "Tap Language, choose Arabic if available.",
+        "targets": [
+          "key:paragraph-regional-keyboard",
+          "text:Language"
+        ]
+      },
+      {
+        "text": "Type or paste the actual text; use an appropriate regional font. Check shaping, direction and line spacing in the preview.",
+        "targets": []
+      },
+      {
+        "text": "Tap Apply text.",
+        "targets": [
+          "text:Apply text"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "wrap",
+    "category": "Text & fonts",
+    "destination": "editor",
+    "title": "Wrap long text",
+    "aliases": [
+      "wrap text",
+      "text next line",
+      "line break",
+      "word wrap",
+      "लंबा टेक्स्ट"
+    ],
+    "steps": [
+      {
+        "text": "Tap Text to insert a sample text element. It will be selected automatically.",
+        "targets": [
+          "text:Text"
+        ]
+      },
+      {
+        "text": "Tap Wrap in the typography row.",
+        "targets": [
+          "tooltip:Wrap",
+          "text:Wrap"
+        ]
+      },
+      {
+        "text": "Resize the text box vertically so all lines fit.",
+        "targets": []
+      }
+    ]
+  },
+  {
+    "id": "autofit",
+    "category": "Text & fonts",
+    "destination": "editor",
+    "title": "Fit text inside its box",
+    "aliases": [
+      "text cut",
+      "auto fit",
+      "shrink text",
+      "font cutoff",
+      "text clipping"
+    ],
+    "steps": [
+      {
+        "text": "Tap Text to insert a sample text element. It will be selected automatically.",
+        "targets": [
+          "text:Text"
+        ]
+      },
+      {
+        "text": "Tap Edit.",
+        "targets": [
+          "text:Edit"
+        ]
+      },
+      {
+        "text": "Enable Auto fit in Formatting.",
+        "targets": [
+          "text:Auto fit"
+        ]
+      },
+      {
+        "text": "Tap Apply text and review the preview.",
+        "targets": [
+          "text:Apply text"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "text-align",
+    "category": "Text & fonts",
+    "destination": "editor",
+    "title": "Align text in its box",
+    "aliases": [
+      "align text",
+      "left right center text",
+      "alignment",
+      "टेक्स्ट सेंटर",
+      "center letter"
+    ],
+    "steps": [
+      {
+        "text": "Tap Text to insert a sample text element. It will be selected automatically.",
+        "targets": [
+          "text:Text"
+        ]
+      },
+      {
+        "text": "Tap Text align to cycle alignment in the inspector.",
+        "targets": [
+          "tooltip:Text align",
+          "text:Text align"
+        ]
+      },
+      {
+        "text": "For a specific alignment, open Edit and choose Left, Center, Right or Justify.",
+        "targets": []
+      }
+    ]
+  },
+  {
+    "id": "align-left",
+    "category": "Text & fonts",
+    "destination": "editor",
+    "title": "Align text left",
+    "aliases": [
+      "left alignment",
+      "left align"
+    ],
+    "steps": [
+      {
+        "text": "Tap Text to insert a sample text element. It will be selected automatically.",
+        "targets": [
+          "text:Text"
+        ]
+      },
+      {
+        "text": "Tap Edit.",
+        "targets": [
+          "text:Edit"
+        ]
+      },
+      {
+        "text": "Tap Left in the formatting toolbar.",
+        "targets": [
+          "tooltip:Left"
+        ]
+      },
+      {
+        "text": "Tap Apply text.",
+        "targets": [
+          "text:Apply text"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "align-center",
+    "category": "Text & fonts",
+    "destination": "editor",
+    "title": "Center text",
+    "aliases": [
+      "centre text",
+      "center align",
+      "middle text",
+      "बीच में"
+    ],
+    "steps": [
+      {
+        "text": "Tap Text to insert a sample text element. It will be selected automatically.",
+        "targets": [
+          "text:Text"
+        ]
+      },
+      {
+        "text": "Tap Edit.",
+        "targets": [
+          "text:Edit"
+        ]
+      },
+      {
+        "text": "Tap Center in the formatting toolbar.",
+        "targets": [
+          "tooltip:Center"
+        ]
+      },
+      {
+        "text": "Tap Apply text.",
+        "targets": [
+          "text:Apply text"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "align-right",
+    "category": "Text & fonts",
+    "destination": "editor",
+    "title": "Align text right",
+    "aliases": [
+      "right alignment",
+      "right align"
+    ],
+    "steps": [
+      {
+        "text": "Tap Text to insert a sample text element. It will be selected automatically.",
+        "targets": [
+          "text:Text"
+        ]
+      },
+      {
+        "text": "Tap Edit.",
+        "targets": [
+          "text:Edit"
+        ]
+      },
+      {
+        "text": "Tap Right in the formatting toolbar.",
+        "targets": [
+          "tooltip:Right"
+        ]
+      },
+      {
+        "text": "Tap Apply text.",
+        "targets": [
+          "text:Apply text"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "justify",
+    "category": "Text & fonts",
+    "destination": "editor",
+    "title": "Justify a paragraph",
+    "aliases": [
+      "justify text",
+      "justify paragraph"
+    ],
+    "steps": [
+      {
+        "text": "Tap Text to insert a sample text element. It will be selected automatically.",
+        "targets": [
+          "text:Text"
+        ]
+      },
+      {
+        "text": "Tap Edit.",
+        "targets": [
+          "text:Edit"
+        ]
+      },
+      {
+        "text": "Tap Justify in the formatting toolbar.",
+        "targets": [
+          "tooltip:Justify"
+        ]
+      },
+      {
+        "text": "Tap Apply text.",
+        "targets": [
+          "text:Apply text"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "line-spacing",
+    "category": "Text & fonts",
+    "destination": "editor",
+    "title": "Change line spacing",
+    "aliases": [
+      "line height",
+      "line spacing",
+      "space between lines"
+    ],
+    "steps": [
+      {
+        "text": "Tap Text to insert a sample text element. It will be selected automatically.",
+        "targets": [
+          "text:Text"
+        ]
+      },
+      {
+        "text": "Tap Edit.",
+        "targets": [
+          "text:Edit"
+        ]
+      },
+      {
+        "text": "Adjust Line spacing in the Formatting card. Regional scripts have a safe minimum.",
+        "targets": []
+      },
+      {
+        "text": "Tap Apply text.",
+        "targets": [
+          "text:Apply text"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "letter-spacing",
+    "category": "Text & fonts",
+    "destination": "editor",
+    "title": "Change letter spacing",
+    "aliases": [
+      "character spacing",
+      "space between letters",
+      "kerning"
+    ],
+    "steps": [
+      {
+        "text": "Tap Text to insert a sample text element. It will be selected automatically.",
+        "targets": [
+          "text:Text"
+        ]
+      },
+      {
+        "text": "Tap Edit.",
+        "targets": [
+          "text:Edit"
+        ]
+      },
+      {
+        "text": "Adjust the Letter spacing slider and check the live preview.",
+        "targets": []
+      },
+      {
+        "text": "Tap Apply text.",
+        "targets": [
+          "text:Apply text"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "paragraph",
+    "category": "Text & fonts",
+    "destination": "editor",
+    "title": "Add a multiline paragraph",
+    "aliases": [
+      "paragraph",
+      "multiple lines",
+      "new line",
+      "multiline text"
+    ],
+    "steps": [
+      {
+        "text": "Tap Text to insert a sample text element. It will be selected automatically.",
+        "targets": [
+          "text:Text"
+        ]
+      },
+      {
+        "text": "Tap Edit.",
+        "targets": [
+          "text:Edit"
+        ]
+      },
+      {
+        "text": "Enter or paste your paragraph with line breaks.",
+        "targets": [
+          "key:label-paragraph-input"
+        ]
+      },
+      {
+        "text": "Tap Apply text.",
+        "targets": [
+          "text:Apply text"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "font-not-translation",
+    "category": "Text & fonts",
+    "destination": "editor",
+    "title": "Font change did not translate",
+    "aliases": [
+      "font not translating",
+      "language not change",
+      "translate text",
+      "font not showing language"
+    ],
+    "steps": [
+      {
+        "text": "Tap Text to insert a sample text element. It will be selected automatically.",
+        "targets": [
+          "text:Text"
+        ]
+      },
+      {
+        "text": "Tap Edit.",
+        "targets": [
+          "text:Edit"
+        ]
+      },
+      {
+        "text": "Use Language to type the desired script.",
+        "targets": [
+          "key:paragraph-regional-keyboard",
+          "text:Language"
+        ]
+      },
+      {
+        "text": "Font selection changes visual typeface only; it does not translate content.",
+        "targets": []
+      },
+      {
+        "text": "Tap Apply text.",
+        "targets": [
+          "text:Apply text"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "new-label",
+    "category": "Design & shapes",
+    "destination": "editor",
+    "title": "Create a label",
+    "aliases": [
+      "new label",
+      "create label",
+      "make sticker",
+      "label kaise banaye",
+      "लेबल बनाना"
+    ],
+    "steps": [
+      {
+        "text": "A blank 50 × 25 mm practice label is open. In normal use, tap Home + and choose the actual roll size.",
+        "targets": []
+      },
+      {
+        "text": "Tap Text to place your first element.",
+        "targets": [
+          "text:Text"
+        ]
+      },
+      {
+        "text": "Drag it into position. Save or print only when the design is ready.",
+        "targets": []
+      }
+    ]
+  },
+  {
+    "id": "size",
+    "category": "Design & shapes",
+    "destination": "editor",
+    "title": "Change label size",
+    "aliases": [
+      "label size",
+      "resize label",
+      "paper size",
+      "50x25",
+      "38x25",
+      "label ka size",
+      "लेबल साइज"
+    ],
+    "steps": [
+      {
+        "text": "Tap Size in the top toolbar.",
+        "targets": [
+          "text:Size"
+        ]
+      },
+      {
+        "text": "Choose a preset or enter the measured width and height in mm. Fixed die-cut and multi-position layouts need a new label.",
+        "targets": []
+      }
+    ]
+  },
+  {
+    "id": "rotate-label",
+    "category": "Design & shapes",
+    "destination": "editor",
+    "title": "Rotate the whole label",
+    "aliases": [
+      "rotate label",
+      "landscape label",
+      "90 degree label",
+      "orientation"
+    ],
+    "steps": [
+      {
+        "text": "Tap Rotate in the top toolbar.",
+        "targets": [
+          "key:label-rotate-menu",
+          "tooltip:Rotate full label"
+        ]
+      },
+      {
+        "text": "Choose 90° clockwise or the required orientation.",
+        "targets": [
+          "text:90° · Clockwise"
+        ]
+      },
+      {
+        "text": "Match the physical stock and preview.",
+        "targets": []
+      }
+    ]
+  },
+  {
+    "id": "grid",
+    "category": "Design & shapes",
+    "destination": "editor",
+    "title": "Show layout grid",
+    "aliases": [
+      "grid lines",
+      "grid overlay",
+      "show grid"
+    ],
+    "steps": [
+      {
+        "text": "Tap Grid to toggle the on-screen grid.",
+        "targets": [
+          "text:Grid"
+        ]
+      },
+      {
+        "text": "Grid is a design aid; it does not print.",
+        "targets": []
+      }
+    ]
+  },
+  {
+    "id": "guides",
+    "category": "Design & shapes",
+    "destination": "editor",
+    "title": "Show center guides",
+    "aliases": [
+      "guide lines",
+      "center line",
+      "dotted line",
+      "alignment guide"
+    ],
+    "steps": [
+      {
+        "text": "Tap Guides in the toolbar to toggle the design guides.",
+        "targets": [
+          "text:Guides"
+        ]
+      },
+      {
+        "text": "Guides help position objects and are not printed.",
+        "targets": []
+      }
+    ]
+  },
+  {
+    "id": "move",
+    "category": "Design & shapes",
+    "destination": "editor",
+    "title": "Move an element",
+    "aliases": [
+      "move text",
+      "drag object",
+      "position text",
+      "shift object"
+    ],
+    "steps": [
+      {
+        "text": "Tap Text to insert a sample text element. It will be selected automatically.",
+        "targets": [
+          "text:Text"
+        ]
+      },
+      {
+        "text": "Drag the selected element inside the label. Use the move arrows for precise positioning.",
+        "targets": []
+      }
+    ]
+  },
+  {
+    "id": "resize-element",
+    "category": "Design & shapes",
+    "destination": "editor",
+    "title": "Resize an element",
+    "aliases": [
+      "resize object",
+      "text box width",
+      "make box bigger",
+      "resize element"
+    ],
+    "steps": [
+      {
+        "text": "Tap Text to insert a sample text element. It will be selected automatically.",
+        "targets": [
+          "text:Text"
+        ]
+      },
+      {
+        "text": "Drag the selected box’s resize handles. Keep it inside the label.",
+        "targets": []
+      }
+    ]
+  },
+  {
+    "id": "rotate-element",
+    "category": "Design & shapes",
+    "destination": "editor",
+    "title": "Rotate one element",
+    "aliases": [
+      "rotate text",
+      "rotate item",
+      "vertical text"
+    ],
+    "steps": [
+      {
+        "text": "Tap Text to insert a sample text element. It will be selected automatically.",
+        "targets": [
+          "text:Text"
+        ]
+      },
+      {
+        "text": "Tap Rotate item in the selected element actions.",
+        "targets": [
+          "text:Rotate item"
+        ]
+      },
+      {
+        "text": "Repeat as needed and check the label edge.",
+        "targets": []
+      }
+    ]
+  },
+  {
+    "id": "duplicate",
+    "category": "Design & shapes",
+    "destination": "editor",
+    "title": "Duplicate an element",
+    "aliases": [
+      "copy text",
+      "duplicate element",
+      "copy object"
+    ],
+    "steps": [
+      {
+        "text": "Tap Text to insert a sample text element. It will be selected automatically.",
+        "targets": [
+          "text:Text"
+        ]
+      },
+      {
+        "text": "Tap Duplicate in the element toolbar.",
+        "targets": [
+          "text:Duplicate"
+        ]
+      },
+      {
+        "text": "Move the new copy to the desired position.",
+        "targets": []
+      }
+    ]
+  },
+  {
+    "id": "lock",
+    "category": "Design & shapes",
+    "destination": "editor",
+    "title": "Lock an element",
+    "aliases": [
+      "lock object",
+      "prevent moving",
+      "unlock text"
+    ],
+    "steps": [
+      {
+        "text": "Tap Text to insert a sample text element. It will be selected automatically.",
+        "targets": [
+          "text:Text"
+        ]
+      },
+      {
+        "text": "Tap Lock. Tap Lock again to unlock before editing.",
+        "targets": [
+          "text:Lock"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "delete-object",
+    "category": "Design & shapes",
+    "destination": "editor",
+    "title": "Remove an element",
+    "aliases": [
+      "remove text",
+      "delete object",
+      "delete shape"
+    ],
+    "steps": [
+      {
+        "text": "Tap Text to insert a sample text element. It will be selected automatically.",
+        "targets": [
+          "text:Text"
+        ]
+      },
+      {
+        "text": "Tap Delete on the selected practice element.",
+        "targets": [
+          "text:Delete"
+        ]
+      },
+      {
+        "text": "Undo if you removed the wrong item.",
+        "targets": []
+      }
+    ]
+  },
+  {
+    "id": "undo",
+    "category": "Design & shapes",
+    "destination": "editor",
+    "title": "Undo last change",
+    "aliases": [
+      "undo",
+      "revert change",
+      "undo last"
+    ],
+    "steps": [
+      {
+        "text": "Tap Text to insert a sample text element. It will be selected automatically.",
+        "targets": [
+          "text:Text"
+        ]
+      },
+      {
+        "text": "Tap Undo in the top toolbar.",
+        "targets": [
+          "text:Undo"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "redo",
+    "category": "Design & shapes",
+    "destination": "editor",
+    "title": "Redo a change",
+    "aliases": [
+      "redo",
+      "restore undone",
+      "redo edit"
+    ],
+    "steps": [
+      {
+        "text": "Tap Text to insert a sample text element. It will be selected automatically.",
+        "targets": [
+          "text:Text"
+        ]
+      },
+      {
+        "text": "Tap Undo.",
+        "targets": [
+          "text:Undo"
+        ]
+      },
+      {
+        "text": "Tap Redo.",
+        "targets": [
+          "text:Redo"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "multi-select",
+    "category": "Design & shapes",
+    "destination": "editor",
+    "title": "Select multiple items",
+    "aliases": [
+      "multi select",
+      "multiple selection",
+      "group move",
+      "select multiple"
+    ],
+    "steps": [
+      {
+        "text": "Tap Text to insert a sample text element. It will be selected automatically.",
+        "targets": [
+          "text:Text"
+        ]
+      },
+      {
+        "text": "Tap Multi in the selection controls.",
+        "targets": [
+          "key:label-select-multiple",
+          "text:Multi"
+        ]
+      },
+      {
+        "text": "Tap the elements you wish to select. Drag the group or use move controls.",
+        "targets": []
+      }
+    ]
+  },
+  {
+    "id": "single-select",
+    "category": "Design & shapes",
+    "destination": "editor",
+    "title": "Switch to single selection",
+    "aliases": [
+      "single select",
+      "select one",
+      "single selection"
+    ],
+    "steps": [
+      {
+        "text": "Tap Multi.",
+        "targets": [
+          "key:label-select-multiple",
+          "text:Multi"
+        ]
+      },
+      {
+        "text": "Tap Single to return to individual element editing.",
+        "targets": [
+          "key:label-select-single",
+          "text:Single"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "zoom",
+    "category": "Design & shapes",
+    "destination": "editor",
+    "title": "Zoom the design canvas",
+    "aliases": [
+      "zoom in",
+      "zoom out",
+      "pinch zoom",
+      "zoom label"
+    ],
+    "steps": [
+      {
+        "text": "Pinch on the design workspace to zoom, or tap the zoom controls. The physical label size is unchanged.",
+        "targets": []
+      }
+    ]
+  },
+  {
+    "id": "circle",
+    "category": "Design & shapes",
+    "destination": "editor",
+    "title": "Add a circle",
+    "aliases": [
+      "circle shape",
+      "round circle",
+      "गोल",
+      "વર્તુળ",
+      "வட்டம்",
+      "círculo",
+      "add circle",
+      "circle"
+    ],
+    "steps": [
+      {
+        "text": "Swipe the elements toolbar if needed, then tap Shapes.",
+        "targets": [
+          "text:Shapes"
+        ]
+      },
+      {
+        "text": "Choose Circle from the shape gallery.",
+        "targets": [
+          "text:Circle"
+        ]
+      },
+      {
+        "text": "Drag and resize the inserted shape. Adjust outline or fill in its properties.",
+        "targets": []
+      }
+    ]
+  },
+  {
+    "id": "square",
+    "category": "Design & shapes",
+    "destination": "editor",
+    "title": "Add a square",
+    "aliases": [
+      "square shape",
+      "चौकोर",
+      "ચોરસ",
+      "சதுரம்",
+      "add square",
+      "square"
+    ],
+    "steps": [
+      {
+        "text": "Swipe the elements toolbar if needed, then tap Shapes.",
+        "targets": [
+          "text:Shapes"
+        ]
+      },
+      {
+        "text": "Choose Square from the shape gallery.",
+        "targets": [
+          "text:Square"
+        ]
+      },
+      {
+        "text": "Drag and resize the inserted shape. Adjust outline or fill in its properties.",
+        "targets": []
+      }
+    ]
+  },
+  {
+    "id": "triangle",
+    "category": "Design & shapes",
+    "destination": "editor",
+    "title": "Add a triangle",
+    "aliases": [
+      "triangle shape",
+      "त्रिकोण",
+      "ત્રિકોણ",
+      "முக்கோணம்",
+      "add triangle",
+      "triangle"
+    ],
+    "steps": [
+      {
+        "text": "Swipe the elements toolbar if needed, then tap Shapes.",
+        "targets": [
+          "text:Shapes"
+        ]
+      },
+      {
+        "text": "Choose Triangle from the shape gallery.",
+        "targets": [
+          "text:Triangle"
+        ]
+      },
+      {
+        "text": "Drag and resize the inserted shape. Adjust outline or fill in its properties.",
+        "targets": []
+      }
+    ]
+  },
+  {
+    "id": "rectangle",
+    "category": "Design & shapes",
+    "destination": "editor",
+    "title": "Add a rectangle",
+    "aliases": [
+      "rectangle shape",
+      "box shape",
+      "आयत"
+    ],
+    "steps": [
+      {
+        "text": "Swipe the elements toolbar if needed, then tap Shapes.",
+        "targets": [
+          "text:Shapes"
+        ]
+      },
+      {
+        "text": "Choose Rectangle from the shape gallery.",
+        "targets": [
+          "text:Rectangle"
+        ]
+      },
+      {
+        "text": "Drag and resize the inserted shape. Adjust outline or fill in its properties.",
+        "targets": []
+      }
+    ]
+  },
+  {
+    "id": "rounded-rectangle",
+    "category": "Design & shapes",
+    "destination": "editor",
+    "title": "Add a rounded rectangle",
+    "aliases": [
+      "rounded rectangle",
+      "round corners"
+    ],
+    "steps": [
+      {
+        "text": "Swipe the elements toolbar if needed, then tap Shapes.",
+        "targets": [
+          "text:Shapes"
+        ]
+      },
+      {
+        "text": "Choose Rounded rectangle from the shape gallery.",
+        "targets": [
+          "text:Rounded rectangle"
+        ]
+      },
+      {
+        "text": "Drag and resize the inserted shape. Adjust outline or fill in its properties.",
+        "targets": []
+      }
+    ]
+  },
+  {
+    "id": "oval",
+    "category": "Design & shapes",
+    "destination": "editor",
+    "title": "Add a oval",
+    "aliases": [
+      "ellipse",
+      "oval shape"
+    ],
+    "steps": [
+      {
+        "text": "Swipe the elements toolbar if needed, then tap Shapes.",
+        "targets": [
+          "text:Shapes"
+        ]
+      },
+      {
+        "text": "Choose Oval from the shape gallery.",
+        "targets": [
+          "text:Oval"
+        ]
+      },
+      {
+        "text": "Drag and resize the inserted shape. Adjust outline or fill in its properties.",
+        "targets": []
+      }
+    ]
+  },
+  {
+    "id": "diamond",
+    "category": "Design & shapes",
+    "destination": "editor",
+    "title": "Add a diamond",
+    "aliases": [
+      "diamond shape",
+      "rhombus"
+    ],
+    "steps": [
+      {
+        "text": "Swipe the elements toolbar if needed, then tap Shapes.",
+        "targets": [
+          "text:Shapes"
+        ]
+      },
+      {
+        "text": "Choose Diamond from the shape gallery.",
+        "targets": [
+          "text:Diamond"
+        ]
+      },
+      {
+        "text": "Drag and resize the inserted shape. Adjust outline or fill in its properties.",
+        "targets": []
+      }
+    ]
+  },
+  {
+    "id": "pentagon",
+    "category": "Design & shapes",
+    "destination": "editor",
+    "title": "Add a pentagon",
+    "aliases": [
+      "pentagon shape"
+    ],
+    "steps": [
+      {
+        "text": "Swipe the elements toolbar if needed, then tap Shapes.",
+        "targets": [
+          "text:Shapes"
+        ]
+      },
+      {
+        "text": "Choose Pentagon from the shape gallery.",
+        "targets": [
+          "text:Pentagon"
+        ]
+      },
+      {
+        "text": "Drag and resize the inserted shape. Adjust outline or fill in its properties.",
+        "targets": []
+      }
+    ]
+  },
+  {
+    "id": "hexagon",
+    "category": "Design & shapes",
+    "destination": "editor",
+    "title": "Add a hexagon",
+    "aliases": [
+      "hexagon shape"
+    ],
+    "steps": [
+      {
+        "text": "Swipe the elements toolbar if needed, then tap Shapes.",
+        "targets": [
+          "text:Shapes"
+        ]
+      },
+      {
+        "text": "Choose Hexagon from the shape gallery.",
+        "targets": [
+          "text:Hexagon"
+        ]
+      },
+      {
+        "text": "Drag and resize the inserted shape. Adjust outline or fill in its properties.",
+        "targets": []
+      }
+    ]
+  },
+  {
+    "id": "star",
+    "category": "Design & shapes",
+    "destination": "editor",
+    "title": "Add a star",
+    "aliases": [
+      "star shape",
+      "तारा"
+    ],
+    "steps": [
+      {
+        "text": "Swipe the elements toolbar if needed, then tap Shapes.",
+        "targets": [
+          "text:Shapes"
+        ]
+      },
+      {
+        "text": "Choose Star from the shape gallery.",
+        "targets": [
+          "text:Star"
+        ]
+      },
+      {
+        "text": "Drag and resize the inserted shape. Adjust outline or fill in its properties.",
+        "targets": []
+      }
+    ]
+  },
+  {
+    "id": "heart",
+    "category": "Design & shapes",
+    "destination": "editor",
+    "title": "Add a heart",
+    "aliases": [
+      "heart shape",
+      "दिल"
+    ],
+    "steps": [
+      {
+        "text": "Swipe the elements toolbar if needed, then tap Shapes.",
+        "targets": [
+          "text:Shapes"
+        ]
+      },
+      {
+        "text": "Choose Heart from the shape gallery.",
+        "targets": [
+          "text:Heart"
+        ]
+      },
+      {
+        "text": "Drag and resize the inserted shape. Adjust outline or fill in its properties.",
+        "targets": []
+      }
+    ]
+  },
+  {
+    "id": "line",
+    "category": "Design & shapes",
+    "destination": "editor",
+    "title": "Add a line",
+    "aliases": [
+      "horizontal line",
+      "vertical line",
+      "separator line",
+      "रेखा"
+    ],
+    "steps": [
+      {
+        "text": "Tap Line in the elements toolbar.",
+        "targets": [
+          "text:Line"
+        ]
+      },
+      {
+        "text": "Choose direction, style and thickness in the line picker. Apply and position the line.",
+        "targets": []
+      }
+    ]
+  },
+  {
+    "id": "shape-fill",
+    "category": "Design & shapes",
+    "destination": "editor",
+    "title": "Change shape fill or outline",
+    "aliases": [
+      "fill shape",
+      "outline shape",
+      "stroke thickness",
+      "solid circle"
+    ],
+    "steps": [
+      {
+        "text": "Tap Shapes.",
+        "targets": [
+          "text:Shapes"
+        ]
+      },
+      {
+        "text": "Choose Circle.",
+        "targets": [
+          "text:Circle"
+        ]
+      },
+      {
+        "text": "Select the shape and use its fill and outline/thickness controls. Preview before printing.",
+        "targets": []
+      }
+    ]
+  },
+  {
+    "id": "image",
+    "category": "Design & shapes",
+    "destination": "editor",
+    "title": "Insert a logo or image",
+    "aliases": [
+      "logo",
+      "add photo",
+      "insert image",
+      "company logo",
+      "लोगो"
+    ],
+    "steps": [
+      {
+        "text": "Tap Image in the elements toolbar.",
+        "targets": [
+          "text:Image"
+        ]
+      },
+      {
+        "text": "Choose an image file, then position and resize it. Check the monochrome thermal preview.",
+        "targets": []
+      }
+    ]
+  },
+  {
+    "id": "emoji",
+    "category": "Design & shapes",
+    "destination": "editor",
+    "title": "Add an emoji",
+    "aliases": [
+      "emoji",
+      "smiley",
+      "emoticon"
+    ],
+    "steps": [
+      {
+        "text": "Tap Emoji in the elements toolbar.",
+        "targets": [
+          "text:Emoji"
+        ]
+      },
+      {
+        "text": "Choose the desired emoji and position it on the label.",
+        "targets": []
+      }
+    ]
+  },
+  {
+    "id": "icon",
+    "category": "Design & shapes",
+    "destination": "editor",
+    "title": "Add an icon",
+    "aliases": [
+      "icon library",
+      "symbol",
+      "add icon"
+    ],
+    "steps": [
+      {
+        "text": "Tap Icons in the elements toolbar.",
+        "targets": [
+          "text:Icons"
+        ]
+      },
+      {
+        "text": "Choose an icon from the library and position it.",
+        "targets": []
+      }
+    ]
+  },
+  {
+    "id": "artwork",
+    "category": "Design & shapes",
+    "destination": "editor",
+    "title": "Insert artwork",
+    "aliases": [
+      "artwork",
+      "illustration",
+      "clip art"
+    ],
+    "steps": [
+      {
+        "text": "Tap Artwork in the elements toolbar.",
+        "targets": [
+          "text:Artwork"
+        ]
+      },
+      {
+        "text": "Choose an illustration and wait for it to load. Resize it.",
+        "targets": []
+      }
+    ]
+  },
+  {
+    "id": "border",
+    "category": "Design & shapes",
+    "destination": "editor",
+    "title": "Add a label border",
+    "aliases": [
+      "border",
+      "frame design",
+      "decorative border"
+    ],
+    "steps": [
+      {
+        "text": "Tap Borders in the elements toolbar.",
+        "targets": [
+          "text:Borders"
+        ]
+      },
+      {
+        "text": "Choose a border. One existing border may be replaced; unlock it first if necessary.",
+        "targets": []
+      }
+    ]
+  },
+  {
+    "id": "table",
+    "category": "Design & shapes",
+    "destination": "editor",
+    "title": "Add a table",
+    "aliases": [
+      "table",
+      "rows columns table",
+      "grid table"
+    ],
+    "steps": [
+      {
+        "text": "Tap Table in the elements toolbar.",
+        "targets": [
+          "text:Table"
+        ]
+      },
+      {
+        "text": "Configure table rows and columns, apply, then edit and size its cells.",
+        "targets": []
+      }
+    ]
+  },
+  {
+    "id": "date",
+    "category": "Design & shapes",
+    "destination": "editor",
+    "title": "Print a date",
+    "aliases": [
+      "date label",
+      "expiry date",
+      "manufacturing date",
+      "today date"
+    ],
+    "steps": [
+      {
+        "text": "Tap Date in the elements toolbar.",
+        "targets": [
+          "text:Date"
+        ]
+      },
+      {
+        "text": "Edit the date element to the required value and verify the printed date.",
+        "targets": []
+      }
+    ]
+  },
+  {
+    "id": "variable",
+    "category": "Design & shapes",
+    "destination": "editor",
+    "title": "Add a variable field",
+    "aliases": [
+      "variable text",
+      "dynamic field",
+      "counter variable"
+    ],
+    "steps": [
+      {
+        "text": "Tap Variable in the elements toolbar.",
+        "targets": [
+          "text:Variable"
+        ]
+      },
+      {
+        "text": "Configure the variable field and check its preview.",
+        "targets": []
+      }
+    ]
+  },
+  {
+    "id": "ocr",
+    "category": "Design & shapes",
+    "destination": "editor",
+    "title": "Scan a label using OCR",
+    "aliases": [
+      "ocr",
+      "scan text",
+      "scan label from photo"
+    ],
+    "steps": [
+      {
+        "text": "Tap OCR in the elements toolbar.",
+        "targets": [
+          "text:OCR"
+        ]
+      },
+      {
+        "text": "Select a supported image or camera source, review recognized text, and correct errors before using it.",
+        "targets": []
+      }
+    ]
+  },
+  {
+    "id": "quick-fields",
+    "category": "Design & shapes",
+    "destination": "editor",
+    "title": "Add ready-made label fields",
+    "aliases": [
+      "fields",
+      "mrp field",
+      "product field",
+      "price label"
+    ],
+    "steps": [
+      {
+        "text": "Tap Fields in the elements toolbar.",
+        "targets": [
+          "text:Fields"
+        ]
+      },
+      {
+        "text": "Choose the relevant ready-made field and enter its value.",
+        "targets": []
+      }
+    ]
+  },
+  {
+    "id": "products-label",
+    "category": "Design & shapes",
+    "destination": "editor",
+    "title": "Use billing products on labels",
+    "aliases": [
+      "products label",
+      "product label from billing",
+      "inventory label"
+    ],
+    "steps": [
+      {
+        "text": "Tap Products in the elements toolbar.",
+        "targets": [
+          "text:Products"
+        ]
+      },
+      {
+        "text": "Choose a product from the available catalogue and review the inserted values.",
+        "targets": []
+      }
+    ]
+  },
+  {
+    "id": "barcode",
+    "category": "Design & shapes",
+    "destination": "editor",
+    "title": "Insert a barcode",
+    "aliases": [
+      "barcode",
+      "bar code",
+      "बारकोड",
+      "barcode banana"
+    ],
+    "steps": [
+      {
+        "text": "Tap Barcode.",
+        "targets": [
+          "text:Barcode"
+        ]
+      },
+      {
+        "text": "Tap Edit to change its value.",
+        "targets": [
+          "text:Edit"
+        ]
+      },
+      {
+        "text": "Select a compatible barcode format and enter valid data. Check the preview with a scanner before bulk printing.",
+        "targets": []
+      }
+    ]
+  },
+  {
+    "id": "barcode-type",
+    "category": "Design & shapes",
+    "destination": "editor",
+    "title": "Choose barcode format",
+    "aliases": [
+      "code 128",
+      "code 39",
+      "ean 13",
+      "ean 8",
+      "upc",
+      "barcode format"
+    ],
+    "steps": [
+      {
+        "text": "Tap Barcode.",
+        "targets": [
+          "text:Barcode"
+        ]
+      },
+      {
+        "text": "Select the barcode and choose Code 128, Code 39, EAN-13, EAN-8 or UPC-A in its format selector. Use a valid value for that format.",
+        "targets": []
+      }
+    ]
+  },
+  {
+    "id": "barcode-text",
+    "category": "Design & shapes",
+    "destination": "editor",
+    "title": "Show or hide barcode digits",
+    "aliases": [
+      "barcode digits",
+      "barcode number below",
+      "hide barcode text"
+    ],
+    "steps": [
+      {
+        "text": "Tap Barcode.",
+        "targets": [
+          "text:Barcode"
+        ]
+      },
+      {
+        "text": "Select the barcode and use its human-readable text setting. Check that the bars stay scannable.",
+        "targets": []
+      }
+    ]
+  },
+  {
+    "id": "qr",
+    "category": "Design & shapes",
+    "destination": "editor",
+    "title": "Insert a QR code",
+    "aliases": [
+      "qr code",
+      "qrcode",
+      "qr बनाना",
+      "website qr"
+    ],
+    "steps": [
+      {
+        "text": "Tap QR.",
+        "targets": [
+          "text:QR"
+        ]
+      },
+      {
+        "text": "Tap Edit to enter your URL or content.",
+        "targets": [
+          "text:Edit"
+        ]
+      },
+      {
+        "text": "Keep enough white space around the QR and test it before printing.",
+        "targets": []
+      }
+    ]
+  },
+  {
+    "id": "excel-print",
+    "category": "Excel & serial",
+    "destination": "editor",
+    "title": "Print labels from Excel",
+    "aliases": [
+      "excel print",
+      "bulk excel",
+      "xlsx print",
+      "spreadsheet print",
+      "excel se print",
+      "excel से प्रिंट",
+      "एक्सेल",
+      "એક્સેલ પ્રિન્ટ",
+      "excel அச்சிட",
+      "excel imprimir",
+      "imprimir excel",
+      "print from excel",
+      "how to print from excel",
+      "print excel",
+      "print labels from excel"
+    ],
+    "steps": [
+      {
+        "text": "Tap Excel in the elements toolbar.",
+        "targets": [
+          "text:Excel"
+        ]
+      },
+      {
+        "text": "Tap Choose file and select your Excel (.xlsx) or CSV.",
+        "targets": [
+          "text:Choose file",
+          "text:Replace spreadsheet"
+        ]
+      },
+      {
+        "text": "Tap Choose fields after checking worksheet and headers.",
+        "targets": [
+          "text:Choose fields"
+        ]
+      },
+      {
+        "text": "Select the needed columns and their Text, Barcode or QR types; then tap Review fields.",
+        "targets": [
+          "text:Review fields"
+        ]
+      },
+      {
+        "text": "Review the mapping and sample values. Tap Insert fields (or Attach data when linking existing fields).",
+        "targets": []
+      },
+      {
+        "text": "Review the record preview and adjust alignment/headings if prompted.",
+        "targets": []
+      },
+      {
+        "text": "Tap Print batch only when your design and printer are ready.",
+        "targets": [
+          "text:Print batch"
+        ]
+      },
+      {
+        "text": "Check the range, copies and job total. Confirm printing yourself; no guide automatically prints.",
+        "targets": []
+      }
+    ]
+  },
+  {
+    "id": "excel-import",
+    "category": "Excel & serial",
+    "destination": "editor",
+    "title": "Import Excel data",
+    "aliases": [
+      "excel import",
+      "upload excel",
+      "attach spreadsheet",
+      "csv import",
+      "excel upload"
+    ],
+    "steps": [
+      {
+        "text": "Tap Excel in the elements toolbar.",
+        "targets": [
+          "text:Excel"
+        ]
+      },
+      {
+        "text": "Tap Choose file and select your Excel (.xlsx) or CSV.",
+        "targets": [
+          "text:Choose file",
+          "text:Replace spreadsheet"
+        ]
+      },
+      {
+        "text": "Tap Choose fields after checking worksheet and headers.",
+        "targets": [
+          "text:Choose fields"
+        ]
+      },
+      {
+        "text": "Select the needed columns and their Text, Barcode or QR types; then tap Review fields.",
+        "targets": [
+          "text:Review fields"
+        ]
+      },
+      {
+        "text": "Review the mapping and sample values. Tap Insert fields (or Attach data when linking existing fields).",
+        "targets": []
+      }
+    ]
+  },
+  {
+    "id": "excel-sample",
+    "category": "Excel & serial",
+    "destination": "editor",
+    "title": "Download sample Excel",
+    "aliases": [
+      "sample excel",
+      "excel format",
+      "sample spreadsheet",
+      "excel template file"
+    ],
+    "steps": [
+      {
+        "text": "Tap Excel in the elements toolbar.",
+        "targets": [
+          "text:Excel"
+        ]
+      },
+      {
+        "text": "Tap Download sample Excel.",
+        "targets": [
+          "text:Download sample Excel"
+        ]
+      },
+      {
+        "text": "Save the file where supported, then fill your own columns.",
+        "targets": []
+      }
+    ]
+  },
+  {
+    "id": "excel-header-row",
+    "category": "Excel & serial",
+    "destination": "editor",
+    "title": "Use first row as headers",
+    "aliases": [
+      "first row header",
+      "excel header",
+      "column names",
+      "heading row"
+    ],
+    "steps": [
+      {
+        "text": "Tap Excel in the elements toolbar.",
+        "targets": [
+          "text:Excel"
+        ]
+      },
+      {
+        "text": "Tap Choose file and select your Excel (.xlsx) or CSV.",
+        "targets": [
+          "text:Choose file",
+          "text:Replace spreadsheet"
+        ]
+      },
+      {
+        "text": "Enable First row contains column names.",
+        "targets": [
+          "text:First row contains column names"
+        ]
+      },
+      {
+        "text": "Tap Choose fields after checking worksheet and headers.",
+        "targets": [
+          "text:Choose fields"
+        ]
+      },
+      {
+        "text": "Check that the data preview starts with actual values.",
+        "targets": []
+      }
+    ]
+  },
+  {
+    "id": "excel-align",
+    "category": "Excel & serial",
+    "destination": "editor",
+    "title": "Align Excel values",
+    "aliases": [
+      "excel alignment",
+      "excel center",
+      "excel left right",
+      "excel text align",
+      "excel value center"
+    ],
+    "steps": [
+      {
+        "text": "Tap Excel in the elements toolbar.",
+        "targets": [
+          "text:Excel"
+        ]
+      },
+      {
+        "text": "Tap Choose file and select your Excel (.xlsx) or CSV.",
+        "targets": [
+          "text:Choose file",
+          "text:Replace spreadsheet"
+        ]
+      },
+      {
+        "text": "Tap Choose fields after checking worksheet and headers.",
+        "targets": [
+          "text:Choose fields"
+        ]
+      },
+      {
+        "text": "Select the needed columns and their Text, Barcode or QR types; then tap Review fields.",
+        "targets": [
+          "text:Review fields"
+        ]
+      },
+      {
+        "text": "Review the mapping and sample values. Tap Insert fields (or Attach data when linking existing fields).",
+        "targets": []
+      },
+      {
+        "text": "Choose Left, Center or Right in Excel text formatting.",
+        "targets": [
+          "text:Center",
+          "text:Left",
+          "text:Right"
+        ]
+      },
+      {
+        "text": "Tap Apply to all records.",
+        "targets": [
+          "text:Apply to all records"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "excel-heading",
+    "category": "Excel & serial",
+    "destination": "editor",
+    "title": "Show Excel column heading on every label",
+    "aliases": [
+      "excel heading before value",
+      "excel heading",
+      "column title label",
+      "column name on label",
+      "heading prefix"
+    ],
+    "steps": [
+      {
+        "text": "Tap Excel in the elements toolbar.",
+        "targets": [
+          "text:Excel"
+        ]
+      },
+      {
+        "text": "Tap Choose file and select your Excel (.xlsx) or CSV.",
+        "targets": [
+          "text:Choose file",
+          "text:Replace spreadsheet"
+        ]
+      },
+      {
+        "text": "Tap Choose fields after checking worksheet and headers.",
+        "targets": [
+          "text:Choose fields"
+        ]
+      },
+      {
+        "text": "Select the needed columns and their Text, Barcode or QR types; then tap Review fields.",
+        "targets": [
+          "text:Review fields"
+        ]
+      },
+      {
+        "text": "Review the mapping and sample values. Tap Insert fields (or Attach data when linking existing fields).",
+        "targets": []
+      },
+      {
+        "text": "Enable Show column headings on the Excel formatting sheet.",
+        "targets": [
+          "text:Show column headings"
+        ]
+      },
+      {
+        "text": "Tap Apply to all records.",
+        "targets": [
+          "text:Apply to all records"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "excel-no-heading",
+    "category": "Excel & serial",
+    "destination": "editor",
+    "title": "Hide Excel headings",
+    "aliases": [
+      "remove heading",
+      "hide excel heading",
+      "value only",
+      "no heading"
+    ],
+    "steps": [
+      {
+        "text": "Tap Excel in the elements toolbar.",
+        "targets": [
+          "text:Excel"
+        ]
+      },
+      {
+        "text": "Tap Choose file and select your Excel (.xlsx) or CSV.",
+        "targets": [
+          "text:Choose file",
+          "text:Replace spreadsheet"
+        ]
+      },
+      {
+        "text": "Tap Choose fields after checking worksheet and headers.",
+        "targets": [
+          "text:Choose fields"
+        ]
+      },
+      {
+        "text": "Select the needed columns and their Text, Barcode or QR types; then tap Review fields.",
+        "targets": [
+          "text:Review fields"
+        ]
+      },
+      {
+        "text": "Review the mapping and sample values. Tap Insert fields (or Attach data when linking existing fields).",
+        "targets": []
+      },
+      {
+        "text": "Turn off Show column headings in the formatting sheet.",
+        "targets": [
+          "text:Show column headings"
+        ]
+      },
+      {
+        "text": "Tap Apply to all records.",
+        "targets": [
+          "text:Apply to all records"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "excel-link",
+    "category": "Excel & serial",
+    "destination": "editor",
+    "title": "Link existing text to Excel",
+    "aliases": [
+      "link data",
+      "map excel field",
+      "excel linked field",
+      "bind column"
+    ],
+    "steps": [
+      {
+        "text": "Tap Text to insert a sample text element. It will be selected automatically.",
+        "targets": [
+          "text:Text"
+        ]
+      },
+      {
+        "text": "Tap Link data on the existing selected element.",
+        "targets": [
+          "text:Link data"
+        ]
+      },
+      {
+        "text": "Tap Choose file and select your Excel (.xlsx) or CSV.",
+        "targets": [
+          "text:Choose file",
+          "text:Replace spreadsheet"
+        ]
+      },
+      {
+        "text": "Map the existing element to the correct column and review. Do not replace unrelated fields.",
+        "targets": []
+      }
+    ]
+  },
+  {
+    "id": "excel-records",
+    "category": "Excel & serial",
+    "destination": "editor",
+    "title": "Preview different Excel records",
+    "aliases": [
+      "next excel record",
+      "excel preview",
+      "previous record",
+      "first record"
+    ],
+    "steps": [
+      {
+        "text": "Tap Excel in the elements toolbar.",
+        "targets": [
+          "text:Excel"
+        ]
+      },
+      {
+        "text": "Tap Choose file and select your Excel (.xlsx) or CSV.",
+        "targets": [
+          "text:Choose file",
+          "text:Replace spreadsheet"
+        ]
+      },
+      {
+        "text": "Tap Choose fields after checking worksheet and headers.",
+        "targets": [
+          "text:Choose fields"
+        ]
+      },
+      {
+        "text": "Select the needed columns and their Text, Barcode or QR types; then tap Review fields.",
+        "targets": [
+          "text:Review fields"
+        ]
+      },
+      {
+        "text": "Review the mapping and sample values. Tap Insert fields (or Attach data when linking existing fields).",
+        "targets": []
+      },
+      {
+        "text": "Dismiss or apply formatting, then use the record navigation arrows.",
+        "targets": []
+      },
+      {
+        "text": "Tap Next Excel record to check another value.",
+        "targets": [
+          "tooltip:Next Excel record"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "excel-quantity",
+    "category": "Excel & serial",
+    "destination": "editor",
+    "title": "Print a quantity column from Excel",
+    "aliases": [
+      "quantity column",
+      "excel copies per record",
+      "different quantities"
+    ],
+    "steps": [
+      {
+        "text": "Import and map the workbook using Excel.",
+        "targets": []
+      },
+      {
+        "text": "Tap Excel.",
+        "targets": [
+          "text:Excel"
+        ]
+      },
+      {
+        "text": "Tap Choose file and select your Excel (.xlsx) or CSV.",
+        "targets": [
+          "text:Choose file",
+          "text:Replace spreadsheet"
+        ]
+      },
+      {
+        "text": "Tap Choose fields after checking worksheet and headers.",
+        "targets": [
+          "text:Choose fields"
+        ]
+      },
+      {
+        "text": "Select the needed columns and their Text, Barcode or QR types; then tap Review fields.",
+        "targets": [
+          "text:Review fields"
+        ]
+      },
+      {
+        "text": "Review the mapping and sample values. Tap Insert fields (or Attach data when linking existing fields).",
+        "targets": []
+      },
+      {
+        "text": "Tap Print batch when ready.",
+        "targets": [
+          "text:Print batch"
+        ]
+      },
+      {
+        "text": "Enable Use quantity from Excel if your batch screen offers it.",
+        "targets": [
+          "text:Use quantity from Excel"
+        ]
+      },
+      {
+        "text": "Choose the quantity column; review the job total before confirming.",
+        "targets": []
+      }
+    ]
+  },
+  {
+    "id": "excel-duplicate",
+    "category": "Excel & serial",
+    "destination": "editor",
+    "title": "Troubleshoot duplicate Excel labels",
+    "aliases": [
+      "excel same value",
+      "duplicate first labels",
+      "excel duplicate",
+      "same record printed"
+    ],
+    "steps": [
+      {
+        "text": "Verify the workbook record preview shows distinct rows.",
+        "targets": []
+      },
+      {
+        "text": "Check the field is linked to the intended column, not a fixed Text element.",
+        "targets": []
+      },
+      {
+        "text": "Use the latest app version, test two or three records at one copy each, then report the phone, printer model and preview results if duplicates continue.",
+        "targets": []
+      }
+    ]
+  },
+  {
+    "id": "excel-attach",
+    "category": "Excel & serial",
+    "destination": "editor",
+    "title": "Reattach a workbook to a saved design",
+    "aliases": [
+      "reattach spreadsheet",
+      "excel attached missing",
+      "attach workbook",
+      "excel saved template"
+    ],
+    "steps": [
+      {
+        "text": "Open the saved project with Excel links.",
+        "targets": []
+      },
+      {
+        "text": "Tap Excel to attach the matching workbook.",
+        "targets": [
+          "text:Excel"
+        ]
+      },
+      {
+        "text": "Tap Choose file and select your Excel (.xlsx) or CSV.",
+        "targets": [
+          "text:Choose file",
+          "text:Replace spreadsheet"
+        ]
+      },
+      {
+        "text": "Check that all linked columns resolve and preview multiple records.",
+        "targets": []
+      }
+    ]
+  },
+  {
+    "id": "serial",
+    "category": "Excel & serial",
+    "destination": "editor",
+    "title": "Print sequential serial numbers",
+    "aliases": [
+      "serial number",
+      "number sequence",
+      "auto numbering",
+      "serial barcode",
+      "क्रमांक"
+    ],
+    "steps": [
+      {
+        "text": "Tap Serial.",
+        "targets": [
+          "text:Serial"
+        ]
+      },
+      {
+        "text": "Set the start value, increment and number format. Choose text or barcode output, then apply.",
+        "targets": []
+      },
+      {
+        "text": "Use the serial batch preview and confirm the desired range yourself.",
+        "targets": []
+      }
+    ]
+  },
+  {
+    "id": "serial-edit",
+    "category": "Excel & serial",
+    "destination": "editor",
+    "title": "Edit serial number settings",
+    "aliases": [
+      "change serial",
+      "serial setup",
+      "serial prefix"
+    ],
+    "steps": [
+      {
+        "text": "Tap Serial.",
+        "targets": [
+          "text:Serial"
+        ]
+      },
+      {
+        "text": "Configure and insert a serial element.",
+        "targets": []
+      },
+      {
+        "text": "Tap Serial setup on the selected element.",
+        "targets": [
+          "text:Serial setup"
+        ]
+      },
+      {
+        "text": "Change the prefix/start/increment and review the print preview.",
+        "targets": []
+      }
+    ]
+  },
+  {
+    "id": "printer-connect",
+    "category": "Printing & connection",
+    "destination": "printer",
+    "title": "Connect a Bluetooth label printer",
+    "aliases": [
+      "connect printer",
+      "bluetooth connect",
+      "pair printer",
+      "printer connect kaise",
+      "प्रिंटर कनेक्ट",
+      "પ્રિન્ટર કનેક્ટ"
+    ],
+    "steps": [
+      {
+        "text": "Switch the printer on and load suitable label stock. Enable Bluetooth and grant the requested permission.",
+        "targets": []
+      },
+      {
+        "text": "Refresh or scan for your printer.",
+        "targets": [
+          "text:Refresh",
+          "text:Scan again",
+          "text:Scan"
+        ]
+      },
+      {
+        "text": "Select your own printer by name, choose the label role and follow the actual connection prompt. Confirm Connected before printing.",
+        "targets": []
+      }
+    ]
+  },
+  {
+    "id": "printer-offline",
+    "category": "Printing & connection",
+    "destination": "printer",
+    "title": "Printer is not connected",
+    "aliases": [
+      "printer not connected",
+      "offline printer",
+      "not connecting",
+      "bluetooth problem",
+      "printer connect nahi"
+    ],
+    "steps": [
+      {
+        "text": "Power the printer on. Ensure it is nearby, charged, and not busy on another phone.",
+        "targets": []
+      },
+      {
+        "text": "Use Refresh to discover your printer again.",
+        "targets": [
+          "text:Refresh",
+          "text:Scan again",
+          "text:Scan"
+        ]
+      },
+      {
+        "text": "Select the correct printer, reconnect and test a single label. Do not repeat bulk jobs blindly.",
+        "targets": []
+      }
+    ]
+  },
+  {
+    "id": "printer-reconnect",
+    "category": "Printing & connection",
+    "destination": "printer",
+    "title": "Reconnect a saved printer",
+    "aliases": [
+      "reconnect printer",
+      "printer disconnected",
+      "reconnecting"
+    ],
+    "steps": [
+      {
+        "text": "Check the printer’s power and Bluetooth.",
+        "targets": []
+      },
+      {
+        "text": "Tap Reconnect if shown.",
+        "targets": [
+          "text:Reconnect",
+          "text:Connect"
+        ]
+      },
+      {
+        "text": "Choose the saved label printer and wait for a confirmed connection.",
+        "targets": []
+      }
+    ]
+  },
+  {
+    "id": "printer-test",
+    "category": "Printing & connection",
+    "destination": "printer",
+    "title": "Run a test print",
+    "aliases": [
+      "test print",
+      "printer test",
+      "test label"
+    ],
+    "steps": [
+      {
+        "text": "Connect the correct printer with labels loaded.",
+        "targets": []
+      },
+      {
+        "text": "Tap Test print where available.",
+        "targets": [
+          "text:Test print"
+        ]
+      },
+      {
+        "text": "Confirm the actual physical test label; if unavailable, use the setup guide.",
+        "targets": []
+      }
+    ]
+  },
+  {
+    "id": "printer-setup",
+    "category": "Printing & connection",
+    "destination": "setup",
+    "title": "First-time printer setup guide",
+    "aliases": [
+      "user guide",
+      "setup guide",
+      "first print",
+      "guide printer",
+      "start printer"
+    ],
+    "steps": [
+      {
+        "text": "Open the existing guided setup to see power on, load the roll, connect, make a sample label and test print.",
+        "targets": []
+      }
+    ]
+  },
+  {
+    "id": "printer-label-role",
+    "category": "Printing & connection",
+    "destination": "printer",
+    "title": "Assign the label printer",
+    "aliases": [
+      "label printer role",
+      "printer assignment",
+      "label mode"
+    ],
+    "steps": [
+      {
+        "text": "Choose your connected hardware in Printer Connection.",
+        "targets": []
+      },
+      {
+        "text": "Tap Manage printer use if available.",
+        "targets": [
+          "text:Manage printer use"
+        ]
+      },
+      {
+        "text": "Select the label role and confirm the correct printer. Keep receipt assignment separate unless the device supports both.",
+        "targets": []
+      }
+    ]
+  },
+  {
+    "id": "printer-receipt-role",
+    "category": "Printing & connection",
+    "destination": "printer",
+    "title": "Assign a receipt printer",
+    "aliases": [
+      "receipt printer",
+      "billing printer connection",
+      "receipt mode"
+    ],
+    "steps": [
+      {
+        "text": "Open Printer Connection and select a compatible receipt printer.",
+        "targets": []
+      },
+      {
+        "text": "Tap Manage printer use if available.",
+        "targets": [
+          "text:Manage printer use"
+        ]
+      },
+      {
+        "text": "Assign the receipt role and appropriate paper width, then test through billing.",
+        "targets": []
+      }
+    ]
+  },
+  {
+    "id": "printer-both",
+    "category": "Printing & connection",
+    "destination": "printer",
+    "title": "Use one device for label and receipt",
+    "aliases": [
+      "both modes",
+      "label and receipt printer",
+      "dual mode",
+      "58d both"
+    ],
+    "steps": [
+      {
+        "text": "Only use a device that actually supports both label and ESC/POS receipt printing.",
+        "targets": []
+      },
+      {
+        "text": "Tap Manage printer use.",
+        "targets": [
+          "text:Manage printer use"
+        ]
+      },
+      {
+        "text": "Choose Both where offered, then confirm. Test each role separately.",
+        "targets": []
+      }
+    ]
+  },
+  {
+    "id": "printer-disconnect",
+    "category": "Printing & connection",
+    "destination": "printer",
+    "title": "Disconnect printer",
+    "aliases": [
+      "disconnect printer",
+      "stop bluetooth connection"
+    ],
+    "steps": [
+      {
+        "text": "Tap Disconnect printer (or Disconnect) for your connected printer.",
+        "targets": [
+          "text:Disconnect printer",
+          "text:Disconnect"
+        ]
+      },
+      {
+        "text": "This does not require deleting saved templates.",
+        "targets": []
+      }
+    ]
+  },
+  {
+    "id": "printer-remove",
+    "category": "Printing & connection",
+    "destination": "printer",
+    "title": "Remove a saved printer",
+    "aliases": [
+      "forget printer",
+      "remove printer",
+      "delete saved printer"
+    ],
+    "steps": [
+      {
+        "text": "Open the desired saved printer’s options.",
+        "targets": []
+      },
+      {
+        "text": "Tap Remove printer only for the intended device.",
+        "targets": [
+          "text:Remove printer"
+        ]
+      },
+      {
+        "text": "Review the confirmation, then confirm only if you want to remove it.",
+        "targets": []
+      }
+    ]
+  },
+  {
+    "id": "blank-label",
+    "category": "Printing & connection",
+    "destination": "printer",
+    "title": "Troubleshoot blank labels",
+    "aliases": [
+      "blank paper",
+      "blank label",
+      "nothing printed",
+      "garbage print"
+    ],
+    "steps": [
+      {
+        "text": "Stop the print job. Check that the thermal side faces the print head, the lid is closed and the correct media size/mode is selected.",
+        "targets": []
+      },
+      {
+        "text": "Connect to the correct printer role. Test one small text label first.",
+        "targets": []
+      },
+      {
+        "text": "If the issue continues, note the printer model and app version; do not keep sending bulk jobs.",
+        "targets": []
+      }
+    ]
+  },
+  {
+    "id": "alignment-print",
+    "category": "Printing & connection",
+    "destination": "printer",
+    "title": "Fix label print alignment",
+    "aliases": [
+      "label misaligned",
+      "print shifted",
+      "off center printing",
+      "wrong label size"
+    ],
+    "steps": [
+      {
+        "text": "Measure the actual media and select the matching label size and stock layout.",
+        "targets": []
+      },
+      {
+        "text": "Check gap/black-mark sensing according to the printer model and reload stock correctly.",
+        "targets": []
+      },
+      {
+        "text": "Run one test print before a batch.",
+        "targets": []
+      }
+    ]
+  },
+  {
+    "id": "faint-print",
+    "category": "Printing & connection",
+    "destination": "printer",
+    "title": "Fix faint thermal printing",
+    "aliases": [
+      "light print",
+      "faint print",
+      "poor contrast",
+      "dark print"
+    ],
+    "steps": [
+      {
+        "text": "Check that the thermal stock is suitable, the printer is charged and the head/roller are clean.",
+        "targets": []
+      },
+      {
+        "text": "Follow the model’s cleaning and density instructions; do not scrape the print head.",
+        "targets": []
+      },
+      {
+        "text": "Test one label before bulk printing.",
+        "targets": []
+      }
+    ]
+  },
+  {
+    "id": "print-one",
+    "category": "Printing & connection",
+    "destination": "editor",
+    "title": "Print one label",
+    "aliases": [
+      "single print",
+      "one copy",
+      "print sample"
+    ],
+    "steps": [
+      {
+        "text": "Tap Text to insert a sample text element. It will be selected automatically.",
+        "targets": [
+          "text:Text"
+        ]
+      },
+      {
+        "text": "Keep Copies at 1. Tap Print when printer and stock are ready.",
+        "targets": [
+          "text:Print"
+        ]
+      },
+      {
+        "text": "Review any confirmation and verify the physical output.",
+        "targets": []
+      }
+    ]
+  },
+  {
+    "id": "print-copies",
+    "category": "Printing & connection",
+    "destination": "editor",
+    "title": "Print multiple copies",
+    "aliases": [
+      "multiple copies",
+      "bulk copies",
+      "quantity print",
+      "100 labels"
+    ],
+    "steps": [
+      {
+        "text": "Tap Text to insert a sample text element. It will be selected automatically.",
+        "targets": [
+          "text:Text"
+        ]
+      },
+      {
+        "text": "Tap More copies or enter the number of copies.",
+        "targets": [
+          "tooltip:More copies"
+        ]
+      },
+      {
+        "text": "Tap Print only after checking the quantity.",
+        "targets": [
+          "text:Print"
+        ]
+      },
+      {
+        "text": "Unverified profiles are limited after their initial 50 prints; verify to unlock bulk.",
+        "targets": []
+      }
+    ]
+  },
+  {
+    "id": "print-limit",
+    "category": "Printing & connection",
+    "destination": "account",
+    "title": "Why bulk printing is paused",
+    "aliases": [
+      "50 prints",
+      "print limit",
+      "otp print",
+      "bulk paused",
+      "verify printing"
+    ],
+    "steps": [
+      {
+        "text": "Unverified users receive the initial allowance of 50 prints. Once exhausted, bulk jobs pause at the limit.",
+        "targets": []
+      },
+      {
+        "text": "Verify the mobile number by OTP to unlock bulk printing. Choosing Later allows one copy at a time and prompts again.",
+        "targets": []
+      },
+      {
+        "text": "Changing the phone number does not reset the allowance.",
+        "targets": []
+      }
+    ]
+  },
+  {
+    "id": "roll-load",
+    "category": "Printing & connection",
+    "destination": "setup",
+    "title": "Load a thermal label roll",
+    "aliases": [
+      "load roll",
+      "paper direction",
+      "label roll install",
+      "paper feed"
+    ],
+    "steps": [
+      {
+        "text": "Open the existing printer setup guide to see how to insert the roll.",
+        "targets": []
+      },
+      {
+        "text": "Match the roll’s width to the printer and place the thermal surface correctly.",
+        "targets": []
+      }
+    ]
+  },
+  {
+    "id": "shipping-stock",
+    "category": "Printing & connection",
+    "destination": "create",
+    "title": "Print a 4 × 6 shipping label",
+    "aliases": [
+      "4x6",
+      "shipping label",
+      "100x150",
+      "courier label"
+    ],
+    "steps": [
+      {
+        "text": "Use a compatible 4-inch label printer and measure the actual stock.",
+        "targets": []
+      },
+      {
+        "text": "Create a matching label or open an appropriate shipping design. Test scan readability and print one copy.",
+        "targets": []
+      }
+    ]
+  },
+  {
+    "id": "templates",
+    "category": "Templates & projects",
+    "destination": "templates",
+    "title": "Find ready-made templates",
+    "aliases": [
+      "template",
+      "ready made label",
+      "industry template",
+      "टेम्पलेट"
+    ],
+    "steps": [
+      {
+        "text": "Browse Templates and choose the business category.",
+        "targets": []
+      },
+      {
+        "text": "Open a matching design, edit your actual business data and print only after checking size.",
+        "targets": []
+      }
+    ]
+  },
+  {
+    "id": "recommended",
+    "category": "Templates & projects",
+    "destination": "templates",
+    "title": "Recommended business templates",
+    "aliases": [
+      "recommended templates",
+      "my category",
+      "business templates"
+    ],
+    "steps": [
+      {
+        "text": "Home shows main-category recommendations based on your selected business category.",
+        "targets": []
+      },
+      {
+        "text": "Use Templates to browse the full library.",
+        "targets": []
+      }
+    ]
+  },
+  {
+    "id": "featured",
+    "category": "Templates & projects",
+    "destination": "templates",
+    "title": "Browse featured templates",
+    "aliases": [
+      "featured templates",
+      "related template",
+      "other category template"
+    ],
+    "steps": [
+      {
+        "text": "Featured Templates provides related or other-category designs. Browse the gallery for more.",
+        "targets": []
+      }
+    ]
+  },
+  {
+    "id": "jewellery",
+    "category": "Templates & projects",
+    "destination": "create",
+    "title": "Create jewellery labels",
+    "aliases": [
+      "jewellery label",
+      "jewelry tag",
+      "ring tag"
+    ],
+    "steps": [
+      {
+        "text": "Choose a jewellery design or create a label matching the die-cut roll.",
+        "targets": []
+      },
+      {
+        "text": "Confirm the printable area and tag orientation before printing.",
+        "targets": []
+      }
+    ]
+  },
+  {
+    "id": "multi-row",
+    "category": "Templates & projects",
+    "destination": "create",
+    "title": "Create a multi-position label roll",
+    "aliases": [
+      "2 column",
+      "3 column",
+      "two up",
+      "three up",
+      "multi column label"
+    ],
+    "steps": [
+      {
+        "text": "Tap Create Label and select the actual multi-position stock layout.",
+        "targets": []
+      },
+      {
+        "text": "Set the label dimensions, row count, gap and printable web width to match the physical roll.",
+        "targets": []
+      },
+      {
+        "text": "Preview each position and print a test row.",
+        "targets": []
+      }
+    ]
+  },
+  {
+    "id": "save",
+    "category": "Templates & projects",
+    "destination": "editor",
+    "title": "Save a label project",
+    "aliases": [
+      "save label",
+      "save template",
+      "save design"
+    ],
+    "steps": [
+      {
+        "text": "Tap Text to insert a sample text element. It will be selected automatically.",
+        "targets": [
+          "text:Text"
+        ]
+      },
+      {
+        "text": "Tap Save in the editor.",
+        "targets": [
+          "text:Save"
+        ]
+      },
+      {
+        "text": "Enter a distinct project name. Save only if you want to retain the practice design.",
+        "targets": []
+      }
+    ]
+  },
+  {
+    "id": "open",
+    "category": "Templates & projects",
+    "destination": "editor",
+    "title": "Open a saved label project",
+    "aliases": [
+      "open saved label",
+      "saved project",
+      "my labels"
+    ],
+    "steps": [
+      {
+        "text": "Tap Open in the editor.",
+        "targets": [
+          "text:Open"
+        ]
+      },
+      {
+        "text": "Select the correct saved project. Attach the matching spreadsheet if it contains Excel links.",
+        "targets": []
+      }
+    ]
+  },
+  {
+    "id": "projects",
+    "category": "Templates & projects",
+    "destination": "projects",
+    "title": "Find my saved projects",
+    "aliases": [
+      "where saved templates",
+      "my project",
+      "saved designs"
+    ],
+    "steps": [
+      {
+        "text": "Open Projects from Home. Choose the saved design you want to edit.",
+        "targets": []
+      }
+    ]
+  },
+  {
+    "id": "billing",
+    "category": "Quick Billing",
+    "destination": "billing",
+    "title": "Create a quick bill",
+    "aliases": [
+      "quick billing",
+      "new bill",
+      "billing kaise",
+      "bill banana",
+      "बिल बनाएं"
+    ],
+    "steps": [
+      {
+        "text": "Open Quick Billing. Choose the products or add a line item and set quantity.",
+        "targets": []
+      },
+      {
+        "text": "Review totals and payment method; complete the sale only when correct. Print the receipt if needed.",
+        "targets": []
+      }
+    ]
+  },
+  {
+    "id": "billing-product",
+    "category": "Quick Billing",
+    "destination": "billing",
+    "title": "Add a product for billing",
+    "aliases": [
+      "add product",
+      "new item",
+      "create product"
+    ],
+    "steps": [
+      {
+        "text": "Open the product management area in Quick Billing.",
+        "targets": []
+      },
+      {
+        "text": "Enter product name, selling price, category and optional barcode/image. Save only after checking details.",
+        "targets": []
+      }
+    ]
+  },
+  {
+    "id": "billing-category",
+    "category": "Quick Billing",
+    "destination": "billing",
+    "title": "Organize billing products by category",
+    "aliases": [
+      "billing category",
+      "subcategory product",
+      "product group"
+    ],
+    "steps": [
+      {
+        "text": "Open the product manager and choose/create a category and subcategory. Assign each product to the correct group.",
+        "targets": []
+      }
+    ]
+  },
+  {
+    "id": "billing-variants",
+    "category": "Quick Billing",
+    "destination": "billing",
+    "title": "Create product variants",
+    "aliases": [
+      "product variant",
+      "half full",
+      "500g 1kg",
+      "variant price"
+    ],
+    "steps": [
+      {
+        "text": "Open the product editor and add variants such as size or weight, with the correct price for each.",
+        "targets": []
+      },
+      {
+        "text": "Save and test selecting each variant in the billing cart.",
+        "targets": []
+      }
+    ]
+  },
+  {
+    "id": "billing-excel",
+    "category": "Quick Billing",
+    "destination": "billing",
+    "title": "Import billing products from Excel",
+    "aliases": [
+      "bulk product import",
+      "billing excel",
+      "import items"
+    ],
+    "steps": [
+      {
+        "text": "Use the import option in product management. Choose the appropriate retail or restaurant format.",
+        "targets": []
+      },
+      {
+        "text": "Review category, name, price and SKU mappings. Correct duplicates and errors before confirming the import.",
+        "targets": []
+      }
+    ]
+  },
+  {
+    "id": "billing-image",
+    "category": "Quick Billing",
+    "destination": "billing",
+    "title": "Import items from a menu image or PDF",
+    "aliases": [
+      "ai menu import",
+      "menu pdf",
+      "scan menu",
+      "image product import"
+    ],
+    "steps": [
+      {
+        "text": "Open the supported smart import option in product management, pick an image/PDF, then review all extracted product names and prices.",
+        "targets": []
+      },
+      {
+        "text": "Confirm only after correcting recognition mistakes.",
+        "targets": []
+      }
+    ]
+  },
+  {
+    "id": "billing-cart",
+    "category": "Quick Billing",
+    "destination": "billing",
+    "title": "Change cart quantity or price",
+    "aliases": [
+      "cart quantity",
+      "edit item price",
+      "change billing quantity"
+    ],
+    "steps": [
+      {
+        "text": "Add/select the item in the billing cart and use the quantity or price-edit control.",
+        "targets": []
+      },
+      {
+        "text": "Check the total before confirming checkout.",
+        "targets": []
+      }
+    ]
+  },
+  {
+    "id": "billing-discount",
+    "category": "Quick Billing",
+    "destination": "billing",
+    "title": "Apply a bill discount",
+    "aliases": [
+      "discount bill",
+      "billing discount",
+      "reduce total"
+    ],
+    "steps": [
+      {
+        "text": "Use Discount in the cart. Enter the permitted amount or percentage and review the revised total.",
+        "targets": []
+      }
+    ]
+  },
+  {
+    "id": "billing-hold",
+    "category": "Quick Billing",
+    "destination": "billing",
+    "title": "Hold and recall a bill",
+    "aliases": [
+      "hold bill",
+      "recall bill",
+      "pending cart"
+    ],
+    "steps": [
+      {
+        "text": "Hold the unfinished cart. Use Recall to reopen the correct held bill.",
+        "targets": []
+      },
+      {
+        "text": "Check quantities and any changes before payment.",
+        "targets": []
+      }
+    ]
+  },
+  {
+    "id": "billing-cash",
+    "category": "Quick Billing",
+    "destination": "billing",
+    "title": "Record a cash payment",
+    "aliases": [
+      "cash payment",
+      "cash bill"
+    ],
+    "steps": [
+      {
+        "text": "Review the cart, choose Cash, then complete the payment using the actual amount received.",
+        "targets": []
+      }
+    ]
+  },
+  {
+    "id": "billing-upi",
+    "category": "Quick Billing",
+    "destination": "billing",
+    "title": "Record a UPI payment",
+    "aliases": [
+      "upi payment",
+      "online billing payment"
+    ],
+    "steps": [
+      {
+        "text": "Review the cart and select UPI. Confirm payment only once it is actually received.",
+        "targets": []
+      }
+    ]
+  },
+  {
+    "id": "billing-receipt",
+    "category": "Quick Billing",
+    "destination": "billing",
+    "title": "Print a billing receipt",
+    "aliases": [
+      "print bill",
+      "receipt print",
+      "invoice print"
+    ],
+    "steps": [
+      {
+        "text": "Assign a compatible receipt printer using Printer Connection.",
+        "targets": []
+      },
+      {
+        "text": "Review the billing cart, complete the sale if intended, and use the receipt print option. Check paper width.",
+        "targets": []
+      }
+    ]
+  },
+  {
+    "id": "billing-restaurant",
+    "category": "Quick Billing",
+    "destination": "billing",
+    "title": "Enable restaurant mode",
+    "aliases": [
+      "restaurant mode",
+      "f&b",
+      "restaurant billing"
+    ],
+    "steps": [
+      {
+        "text": "Open the Quick Billing settings and select the restaurant/F&B mode if available.",
+        "targets": []
+      },
+      {
+        "text": "Review tables, menu items and KOT printer assignments before taking orders.",
+        "targets": []
+      }
+    ]
+  },
+  {
+    "id": "billing-table",
+    "category": "Quick Billing",
+    "destination": "billing",
+    "title": "Manage restaurant tables",
+    "aliases": [
+      "table management",
+      "table booking",
+      "restaurant table"
+    ],
+    "steps": [
+      {
+        "text": "Open restaurant mode and the table management area. Select the table and create or reopen its running order.",
+        "targets": []
+      },
+      {
+        "text": "Verify the table before adding products or closing the bill.",
+        "targets": []
+      }
+    ]
+  },
+  {
+    "id": "billing-kot",
+    "category": "Quick Billing",
+    "destination": "billing",
+    "title": "Print a kitchen order ticket",
+    "aliases": [
+      "kot",
+      "kitchen order",
+      "kitchen printer"
+    ],
+    "steps": [
+      {
+        "text": "Configure the correct KOT printer and category routing in Printer Connection.",
+        "targets": []
+      },
+      {
+        "text": "In restaurant mode, review the table/order and use the KOT action when ready. Do not confirm an actual order just for practice.",
+        "targets": []
+      }
+    ]
+  },
+  {
+    "id": "billing-report",
+    "category": "Quick Billing",
+    "destination": "billing",
+    "title": "View sales reports",
+    "aliases": [
+      "sales report",
+      "today sales",
+      "billing report",
+      "daily report"
+    ],
+    "steps": [
+      {
+        "text": "Open the reporting area in Quick Billing and choose the date range.",
+        "targets": []
+      },
+      {
+        "text": "Review totals and payment breakdown; use export if available.",
+        "targets": []
+      }
+    ]
+  },
+  {
+    "id": "billing-export",
+    "category": "Quick Billing",
+    "destination": "billing",
+    "title": "Export sales data",
+    "aliases": [
+      "sales excel export",
+      "export billing",
+      "sales csv"
+    ],
+    "steps": [
+      {
+        "text": "Open Sales Report and set the intended date range. Use the export control and choose a safe location for the file.",
+        "targets": []
+      }
+    ]
+  },
+  {
+    "id": "otp",
+    "category": "Account & workspace",
+    "destination": "account",
+    "title": "Verify my mobile number",
+    "aliases": [
+      "otp",
+      "verify number",
+      "mobile verification",
+      "otp kaise",
+      "ओटीपी"
+    ],
+    "steps": [
+      {
+        "text": "Open your account/profile and choose Verify OTP. Confirm your country code and mobile number.",
+        "targets": []
+      },
+      {
+        "text": "Enter the OTP you receive. Do not share your OTP with Posi or anyone else.",
+        "targets": []
+      }
+    ]
+  },
+  {
+    "id": "later",
+    "category": "Account & workspace",
+    "destination": "account",
+    "title": "Continue without verification",
+    "aliases": [
+      "skip otp",
+      "verify later",
+      "later otp"
+    ],
+    "steps": [
+      {
+        "text": "Enter your required name and mobile number, then choose Later if offered.",
+        "targets": []
+      },
+      {
+        "text": "The account remains unverified; bulk limits apply until verified.",
+        "targets": []
+      }
+    ]
+  },
+  {
+    "id": "change-mobile",
+    "category": "Account & workspace",
+    "destination": "account",
+    "title": "Correct my mobile number",
+    "aliases": [
+      "change mobile",
+      "wrong number",
+      "update phone",
+      "correct phone"
+    ],
+    "steps": [
+      {
+        "text": "Open the account or verification prompt and choose the mobile-number correction option.",
+        "targets": []
+      },
+      {
+        "text": "Enter the new number and verify it if possible. Previously used print allowance is retained.",
+        "targets": []
+      }
+    ]
+  },
+  {
+    "id": "business",
+    "category": "Account & workspace",
+    "destination": "account",
+    "title": "Choose business category",
+    "aliases": [
+      "business category",
+      "change category",
+      "business subcategory"
+    ],
+    "steps": [
+      {
+        "text": "Open your profile/business settings to choose the main category and subcategory.",
+        "targets": []
+      },
+      {
+        "text": "Home recommendations use the main category; Other shows a broader assortment.",
+        "targets": []
+      }
+    ]
+  },
+  {
+    "id": "account-data",
+    "category": "Account & workspace",
+    "destination": "settings",
+    "title": "Keep saved data during app update",
+    "aliases": [
+      "app update",
+      "old app data",
+      "keep data",
+      "lost templates"
+    ],
+    "steps": [
+      {
+        "text": "Update the existing app without uninstalling or clearing storage.",
+        "targets": []
+      },
+      {
+        "text": "Review saved projects and Quick Billing after updating. Use Backup settings before major changes.",
+        "targets": []
+      }
+    ]
+  },
+  {
+    "id": "backup",
+    "category": "Account & workspace",
+    "destination": "settings",
+    "title": "Back up the workspace",
+    "aliases": [
+      "backup data",
+      "backup templates",
+      "backup billing"
+    ],
+    "steps": [
+      {
+        "text": "Open Settings / Backup Center. Follow the available backup flow and keep a secure copy.",
+        "targets": []
+      },
+      {
+        "text": "Never delete the current data until you have confirmed the backup.",
+        "targets": []
+      }
+    ]
+  },
+  {
+    "id": "restore",
+    "category": "Account & workspace",
+    "destination": "settings",
+    "title": "Restore a backup safely",
+    "aliases": [
+      "restore data",
+      "restore backup",
+      "recover templates"
+    ],
+    "steps": [
+      {
+        "text": "Open Backup Center and inspect the available restore options.",
+        "targets": []
+      },
+      {
+        "text": "Confirm the backup belongs to your workspace and understands the overwrite implications. Keep a copy of current data first.",
+        "targets": []
+      }
+    ]
+  },
+  {
+    "id": "notifications",
+    "category": "Account & workspace",
+    "destination": "home",
+    "title": "View notifications",
+    "aliases": [
+      "notification",
+      "notification bell",
+      "push message"
+    ],
+    "steps": [
+      {
+        "text": "Tap the notification bell on Home to view received messages.",
+        "targets": []
+      },
+      {
+        "text": "Enable system notification permission in device settings if you want alerts.",
+        "targets": []
+      }
+    ]
+  },
+  {
+    "id": "shop",
+    "category": "Shop & support",
+    "destination": "shop",
+    "title": "Browse POSIFLOW products",
+    "aliases": [
+      "shop",
+      "purchase printer",
+      "buy printer",
+      "shop products"
+    ],
+    "steps": [
+      {
+        "text": "Open Easy Label Shop. Choose a category or search for the desired product.",
+        "targets": []
+      },
+      {
+        "text": "Check product specifications, availability and compatibility.",
+        "targets": []
+      }
+    ]
+  },
+  {
+    "id": "rolls",
+    "category": "Shop & support",
+    "destination": "shop",
+    "title": "Buy thermal label rolls",
+    "aliases": [
+      "buy rolls",
+      "thermal roll",
+      "label roll",
+      "paper buy",
+      "लेबल रोल"
+    ],
+    "steps": [
+      {
+        "text": "Open the Shop and select Thermal & label rolls.",
+        "targets": []
+      },
+      {
+        "text": "Choose the exact roll width, length, type and quantity compatible with your printer. Review the total before checkout.",
+        "targets": []
+      }
+    ]
+  },
+  {
+    "id": "shop-variant",
+    "category": "Shop & support",
+    "destination": "shop",
+    "title": "Select a product variant",
+    "aliases": [
+      "shop size",
+      "roll variation",
+      "shop variant"
+    ],
+    "steps": [
+      {
+        "text": "Open a product detail page.",
+        "targets": []
+      },
+      {
+        "text": "Review Choose variant and select the required size or model.",
+        "targets": [
+          "text:Choose variant"
+        ]
+      },
+      {
+        "text": "Check the variant price and stock.",
+        "targets": []
+      }
+    ]
+  },
+  {
+    "id": "wishlist",
+    "category": "Shop & support",
+    "destination": "shop",
+    "title": "Save a product to wishlist",
+    "aliases": [
+      "wishlist",
+      "favorite product",
+      "save product"
+    ],
+    "steps": [
+      {
+        "text": "Browse the product you like.",
+        "targets": []
+      },
+      {
+        "text": "Tap the Save product heart icon.",
+        "targets": [
+          "tooltip:Save product"
+        ]
+      },
+      {
+        "text": "Use the wishlist to revisit it later.",
+        "targets": []
+      }
+    ]
+  },
+  {
+    "id": "cart",
+    "category": "Shop & support",
+    "destination": "shop",
+    "title": "Add products to the cart",
+    "aliases": [
+      "add to cart",
+      "shopping cart"
+    ],
+    "steps": [
+      {
+        "text": "Choose the correct product variant and quantity, then use Add to cart.",
+        "targets": []
+      },
+      {
+        "text": "Check the cart and remove unwanted items before checkout.",
+        "targets": []
+      }
+    ]
+  },
+  {
+    "id": "shop-checkout",
+    "category": "Shop & support",
+    "destination": "shop",
+    "title": "Place an order in the shop",
+    "aliases": [
+      "checkout",
+      "place order",
+      "buy now"
+    ],
+    "steps": [
+      {
+        "text": "Review cart items, variants, delivery address, shipping and amount.",
+        "targets": []
+      },
+      {
+        "text": "Choose an offered payment method and submit only if you intend to purchase. Posi never purchases automatically.",
+        "targets": []
+      }
+    ]
+  },
+  {
+    "id": "shop-payment",
+    "category": "Shop & support",
+    "destination": "shop",
+    "title": "Pay for an order",
+    "aliases": [
+      "razorpay",
+      "shop upi",
+      "cod shop",
+      "cash on delivery"
+    ],
+    "steps": [
+      {
+        "text": "At checkout, review the exact total and select an available payment option.",
+        "targets": []
+      },
+      {
+        "text": "Confirm only through the genuine payment screen. Never share OTP, card PIN or UPI PIN with support.",
+        "targets": []
+      }
+    ]
+  },
+  {
+    "id": "offline-shop",
+    "category": "Shop & support",
+    "destination": "shop",
+    "title": "Use the shop when offline",
+    "aliases": [
+      "offline shop",
+      "shop no internet",
+      "catalogue offline"
+    ],
+    "steps": [
+      {
+        "text": "Cached catalogue images may remain available offline.",
+        "targets": []
+      },
+      {
+        "text": "Reconnect to refresh prices, stock and checkout. Do not assume cached offers are still valid.",
+        "targets": []
+      }
+    ]
+  }
+]

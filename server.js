@@ -206,6 +206,7 @@ app.use('/api/account/v1', require('./account-v1/router'));
 app.use('/api/home-banners/v1', homeBanners.router);
 app.use('/api/popup-ads/v1', popupAds.router);
 app.use('/api/smart-notifications/v1', smartNotifications.router);
+app.use('/api/posi-support/v1', require('./posi-support/router'));
 app.use('/api', AuthRoute);
 app.use('/api/shopping', BannerRoutes);
 app.use('/api/order', OrderRoutes);
