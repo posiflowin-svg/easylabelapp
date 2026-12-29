@@ -2,6 +2,7 @@
 const express=require('express'),mongoose=require('mongoose'),multer=require('multer'),path=require('node:path'),crypto=require('node:crypto');
 const {requireAdmin}=require('../middleware/adminSecurity');
 const d=require('./domain');
+const analytics=require('./analytics');
 const imageSchema=new mongoose.Schema({hash:String,bytes:Number,width:Number,height:Number,mime:String,data:Buffer},{_id:false});
 const schema=new mongoose.Schema({_id:{type:Number,min:1,max:10},campaignId:{type:String,required:true},
   name:String,active:{type:Boolean,default:false},target:String,category:String,audience:String,start:String,end:String,weekdays:[Number],
@@ -20,7 +21,7 @@ function sameOrigin(req,res,next){
 }
 router.get('/catalogue',run(async(req,res)=>{
   const docs=await Campaign.find({active:true}).select(metadata).lean();
-  res.set('Cache-Control','no-store').json(d.manifest(docs));
+  res.set('Cache-Control','no-store').json(analytics.catalogTokens(d.manifest(docs)));
 }));
 function image(admin){return run(async(req,res)=>{
   let slot;try{slot=d.slotNumber(req.params.slot);}catch{return res.sendStatus(404);}
@@ -33,7 +34,9 @@ function image(admin){return run(async(req,res)=>{
   res.send(Buffer.from(a.data));
 });}
 router.get('/image/:slot/:id/:variant/:hash',image(false));
+router.post('/events',analytics.rateLimit,run(analytics.record));
 router.use('/admin',requireAdmin);
+router.get('/admin/analytics/:id',run(analytics.stats));
 router.get('/admin/slots',run(async(req,res)=>{
   const docs=await Campaign.find().select(metadata).sort({_id:1}).lean();
   res.json({slots:docs.map(x=>({...d.publicCampaign(x),name:x.name,active:x.active})),targets:d.TARGETS,categories:d.CATEGORIES,audiences:d.AUDIENCES});
