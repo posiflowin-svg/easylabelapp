@@ -206,6 +206,7 @@ app.use('/api/account/v1', require('./account-v1/router'));
 // Phase 168: read-only status and synthetic pilot only. No checkout route.
 app.use('/api/cloud-premium/v1', require('./cloud-premium/router'));
 app.use('/api/cloud-premium/v2', require('./cloud-backup-v2/router'));
+app.use('/api/cloud-premium/v3', require('./cloud-sync-v3/router'));
 app.get('/cloud-premium-management', adminSecurity.adminPage, require('./cloud-premium/admin').page);
 app.use('/api/home-banners/v1', homeBanners.router);
 app.use('/api/popup-ads/v1', popupAds.router);

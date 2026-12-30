@@ -20,6 +20,7 @@ router.post('/otp/request',wrap(async(req,res)=>res.json(await service.requestOt
 router.post('/otp/verify',wrap(async(req,res)=>res.json(await service.verifyOtp(req.body?.challengeId,req.body?.code,req.ip||'unknown',req.body?.registration))));
 router.post('/register',wrap(async(req,res)=>res.json(await service.register(req.body?.registrationToken,req.body?.name,req.body?.registration))));
 router.post('/session/refresh',wrap(async(req,res)=>res.json(await service.refresh(req.body?.refreshToken))));
+router.post('/session/revoke',wrap(async(req,res)=>res.json(await service.revokeSession(req.body?.refreshToken,req.ip||'unknown'))));
 router.get('/profile',wrap(async(req,res)=>res.json({profile:await service.authenticate(bearer(req))})));
 router.patch('/profile',wrap(async(req,res)=>res.json({profile:await service.updateProfile(bearer(req),req.body?.name)})));
 router.post('/deletion-request',wrap(async(req,res)=>res.json(await service.requestDeletion(bearer(req)))));

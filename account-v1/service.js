@@ -111,6 +111,14 @@ async function refresh(token){
   d.check(renewed.matchedCount===1,401,invalid);
   return {status:'authenticated',profile:d.profile(u,row.phone),accessToken:accessToken(row),expiresIn:accessSeconds};
 }
+// Refresh credential is high-entropy and stored hashed. Uniform response
+// makes repeat/logout-after-lost-response safe and does not enumerate accounts.
+async function revokeSession(token,ip){
+  d.secret();d.check(d.validToken(token),400,'Invalid session credential.');await ready();
+  await rate('revoke:'+ip,60);
+  await Session.updateOne({refreshHash:d.hash(token),revokedAt:null},{$set:{revokedAt:new Date()}});
+  return {success:true};
+}
 async function authenticate(token){
   const secret=d.secret();
   let payload;
@@ -193,4 +201,4 @@ async function updateBusiness(token,body){
   d.check(u,401,invalid);
   return {profile:d.profile(u,p.phone)};
 }
-module.exports={provisional,linkRegistration,updateBusiness,requestOtp,verifyOtp,register,refresh,authenticate,updateProfile,requestDeletion,findLegacy,bind};
+module.exports={provisional,linkRegistration,updateBusiness,requestOtp,verifyOtp,register,refresh,revokeSession,authenticate,updateProfile,requestDeletion,findLegacy,bind};
