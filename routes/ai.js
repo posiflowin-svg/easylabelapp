@@ -27,4 +27,7 @@ router.post('/product', controller.productLabel);
 // Backward compatibility with Phase 1 Android builds.
 router.post('/generate-label', controller.generateLabel);
 
+// Phase 164: isolated AI Label Creator.
+router.use('/label-creator', require('../ai-label-creator/router'));
+
 module.exports = router;
