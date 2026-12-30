@@ -1,0 +1,2784 @@
+[
+  {
+    "id": "pc-usb-connect",
+    "title": "Connect a label printer via USB",
+    "category": "Printing & connection",
+    "section": "USB & OTG",
+    "destination": "printer",
+    "aliases": [
+      "connect printer via usb",
+      "usb printer connection",
+      "how to connect usb printer",
+      "usb se printer kaise connect kare",
+      "usb printer kaise connect kare",
+      "यूएसबी से प्रिंटर कनेक्ट कैसे करें",
+      "USB થી પ્રિન્ટર કેવી રીતે જોડવું",
+      "USB प्रिंटर कसा जोडायचा",
+      "connect PSF-20 via USB",
+      "PSF-20 USB connection",
+      "connect SRS20 via USB",
+      "SRS20 USB connection",
+      "connect PSF-58D via USB",
+      "PSF-58D USB connection",
+      "connect CD410 via USB",
+      "CD410 USB connection",
+      "connect CH421 via USB",
+      "CH421 USB connection",
+      "connect PSF421 via USB",
+      "PSF421 USB connection"
+    ],
+    "steps": [
+      {
+        "text": "USB setup is available on Windows, Mac and compatible Android tablets in landscape. PosiBook does not expose direct USB setup on Android phones or iPhone/iPad. Check your model supports the desired transport.",
+        "targets": []
+      },
+      {
+        "text": "Switch on the printer, plug a data-capable USB cable into the computer or a supported tablet using OTG, and load label stock.",
+        "targets": []
+      },
+      {
+        "text": "On Windows for labels, click Select printer to open the printer picker. On the other connection pages, continue to the transport tabs if shown.",
+        "targets": [
+          "text:Select printer"
+        ]
+      },
+      {
+        "text": "Choose USB if the tab is visible. If this transport is already selected, continue.",
+        "targets": [
+          "text:USB"
+        ]
+      },
+      {
+        "text": "Tap Refresh printers if detection has not finished. Wait for the list to update.",
+        "targets": [
+          "tooltip:Refresh printers"
+        ]
+      },
+      {
+        "text": "Select the actual printer by its matching name or model in the detected list. If several devices look alike, check the model label; do not choose a random device.",
+        "targets": []
+      },
+      {
+        "text": "In the Windows direct label picker, check Printer is set to label mode. Only confirm this if your printer really is in label mode.",
+        "targets": [
+          "text:Printer is set to label mode."
+        ]
+      },
+      {
+        "text": "In the Windows direct label picker, use Connect & save when enabled. On other pages, wait for the chosen printer to be saved and review its status.",
+        "targets": [
+          "text:Connect & save"
+        ]
+      },
+      {
+        "text": "After saving the correct printer, open your label or receipt as appropriate, preview and manually print one test copy. Stop if output is incorrect; do not start a batch.",
+        "targets": []
+      }
+    ]
+  },
+  {
+    "id": "pc-usb-not-detected",
+    "title": "USB printer not detected",
+    "category": "Printing & connection",
+    "section": "USB & OTG",
+    "destination": "printer",
+    "aliases": [
+      "usb printer not showing",
+      "usb printer not detected",
+      "usb device not found",
+      "usb printer not visible",
+      "usb printer nahi dikh raha",
+      "यूएसबी प्रिंटर नहीं दिख रहा",
+      "USB પ્રિન્ટર દેખાતું નથી"
+    ],
+    "steps": [
+      {
+        "text": "USB setup is available on Windows, Mac and compatible Android tablets in landscape. PosiBook does not expose direct USB setup on Android phones or iPhone/iPad. Check your model supports the desired transport.",
+        "targets": []
+      },
+      {
+        "text": "Check power and firmly reconnect a data-capable cable at both ends. Try a working USB port directly, without a hub.",
+        "targets": []
+      },
+      {
+        "text": "If the device still is not listed, check the operating system detects it and verify the model/interface is compatible.",
+        "targets": []
+      },
+      {
+        "text": "On Windows for labels, click Select printer to open the printer picker. On the other connection pages, continue to the transport tabs if shown.",
+        "targets": [
+          "text:Select printer"
+        ]
+      },
+      {
+        "text": "Choose USB if the tab is visible. If this transport is already selected, continue.",
+        "targets": [
+          "text:USB"
+        ]
+      },
+      {
+        "text": "Tap Refresh printers if detection has not finished. Wait for the list to update.",
+        "targets": [
+          "tooltip:Refresh printers"
+        ]
+      },
+      {
+        "text": "Select the actual printer by its matching name or model in the detected list. If several devices look alike, check the model label; do not choose a random device.",
+        "targets": []
+      },
+      {
+        "text": "In the Windows direct label picker, check Printer is set to label mode. Only confirm this if your printer really is in label mode.",
+        "targets": [
+          "text:Printer is set to label mode."
+        ]
+      },
+      {
+        "text": "In the Windows direct label picker, use Connect & save when enabled. On other pages, wait for the chosen printer to be saved and review its status.",
+        "targets": [
+          "text:Connect & save"
+        ]
+      },
+      {
+        "text": "After saving the correct printer, open your label or receipt as appropriate, preview and manually print one test copy. Stop if output is incorrect; do not start a batch.",
+        "targets": []
+      }
+    ]
+  },
+  {
+    "id": "pc-usb-windows",
+    "title": "Connect a USB printer on Windows",
+    "category": "Printing & connection",
+    "section": "USB & OTG",
+    "destination": "printer",
+    "aliases": [
+      "connect usb printer windows",
+      "usb printer windows 11",
+      "windows usb label printer",
+      "usb printer laptop windows"
+    ],
+    "steps": [
+      {
+        "text": "USB setup is available on Windows, Mac and compatible Android tablets in landscape. PosiBook does not expose direct USB setup on Android phones or iPhone/iPad. Check your model supports the desired transport.",
+        "targets": []
+      },
+      {
+        "text": "Connect the powered printer to your Windows PC. Direct USB discovery and an installed Windows printer queue are different routes; try direct USB first only for a compatible label model.",
+        "targets": []
+      },
+      {
+        "text": "On Windows for labels, click Select printer to open the printer picker. On the other connection pages, continue to the transport tabs if shown.",
+        "targets": [
+          "text:Select printer"
+        ]
+      },
+      {
+        "text": "Choose USB if the tab is visible. If this transport is already selected, continue.",
+        "targets": [
+          "text:USB"
+        ]
+      },
+      {
+        "text": "Tap Refresh printers if detection has not finished. Wait for the list to update.",
+        "targets": [
+          "tooltip:Refresh printers"
+        ]
+      },
+      {
+        "text": "Select the actual printer by its matching name or model in the detected list. If several devices look alike, check the model label; do not choose a random device.",
+        "targets": []
+      },
+      {
+        "text": "In the Windows direct label picker, check Printer is set to label mode. Only confirm this if your printer really is in label mode.",
+        "targets": [
+          "text:Printer is set to label mode."
+        ]
+      },
+      {
+        "text": "In the Windows direct label picker, use Connect & save when enabled. On other pages, wait for the chosen printer to be saved and review its status.",
+        "targets": [
+          "text:Connect & save"
+        ]
+      },
+      {
+        "text": "After saving the correct printer, open your label or receipt as appropriate, preview and manually print one test copy. Stop if output is incorrect; do not start a batch.",
+        "targets": []
+      }
+    ]
+  },
+  {
+    "id": "pc-usb-mac",
+    "title": "Connect a USB printer on Mac",
+    "category": "Printing & connection",
+    "section": "USB & OTG",
+    "destination": "printer",
+    "aliases": [
+      "mac usb printer",
+      "connect usb printer macbook",
+      "usb printer mac os",
+      "macbook usb label printer"
+    ],
+    "steps": [
+      {
+        "text": "USB setup is available on Windows, Mac and compatible Android tablets in landscape. PosiBook does not expose direct USB setup on Android phones or iPhone/iPad. Check your model supports the desired transport.",
+        "targets": []
+      },
+      {
+        "text": "Connect the printer using a data-capable cable or adapter. If macOS does not detect the device, check the cable and model compatibility before selecting it.",
+        "targets": []
+      },
+      {
+        "text": "On Windows for labels, click Select printer to open the printer picker. On the other connection pages, continue to the transport tabs if shown.",
+        "targets": [
+          "text:Select printer"
+        ]
+      },
+      {
+        "text": "Choose USB if the tab is visible. If this transport is already selected, continue.",
+        "targets": [
+          "text:USB"
+        ]
+      },
+      {
+        "text": "Tap Refresh printers if detection has not finished. Wait for the list to update.",
+        "targets": [
+          "tooltip:Refresh printers"
+        ]
+      },
+      {
+        "text": "Select the actual printer by its matching name or model in the detected list. If several devices look alike, check the model label; do not choose a random device.",
+        "targets": []
+      },
+      {
+        "text": "In the Windows direct label picker, check Printer is set to label mode. Only confirm this if your printer really is in label mode.",
+        "targets": [
+          "text:Printer is set to label mode."
+        ]
+      },
+      {
+        "text": "In the Windows direct label picker, use Connect & save when enabled. On other pages, wait for the chosen printer to be saved and review its status.",
+        "targets": [
+          "text:Connect & save"
+        ]
+      },
+      {
+        "text": "After saving the correct printer, open your label or receipt as appropriate, preview and manually print one test copy. Stop if output is incorrect; do not start a batch.",
+        "targets": []
+      }
+    ]
+  },
+  {
+    "id": "pc-usb-tablet",
+    "title": "Connect USB printer using Android tablet OTG",
+    "category": "Printing & connection",
+    "section": "USB & OTG",
+    "destination": "printer",
+    "aliases": [
+      "android tablet usb printer",
+      "usb otg printer android tablet",
+      "connect otg printer",
+      "usb printer tablet",
+      "otg se printer connect"
+    ],
+    "steps": [
+      {
+        "text": "USB setup is available on Windows, Mac and compatible Android tablets in landscape. PosiBook does not expose direct USB setup on Android phones or iPhone/iPad. Check your model supports the desired transport.",
+        "targets": []
+      },
+      {
+        "text": "Use an Android tablet that supports USB host/OTG; rotate it to landscape. Connect a compatible USB/OTG adapter and powered printer.",
+        "targets": []
+      },
+      {
+        "text": "Accept the system USB permission prompt only for the intended printer.",
+        "targets": []
+      },
+      {
+        "text": "On Windows for labels, click Select printer to open the printer picker. On the other connection pages, continue to the transport tabs if shown.",
+        "targets": [
+          "text:Select printer"
+        ]
+      },
+      {
+        "text": "Choose USB if the tab is visible. If this transport is already selected, continue.",
+        "targets": [
+          "text:USB"
+        ]
+      },
+      {
+        "text": "Tap Refresh printers if detection has not finished. Wait for the list to update.",
+        "targets": [
+          "tooltip:Refresh printers"
+        ]
+      },
+      {
+        "text": "Select the actual printer by its matching name or model in the detected list. If several devices look alike, check the model label; do not choose a random device.",
+        "targets": []
+      },
+      {
+        "text": "In the Windows direct label picker, check Printer is set to label mode. Only confirm this if your printer really is in label mode.",
+        "targets": [
+          "text:Printer is set to label mode."
+        ]
+      },
+      {
+        "text": "In the Windows direct label picker, use Connect & save when enabled. On other pages, wait for the chosen printer to be saved and review its status.",
+        "targets": [
+          "text:Connect & save"
+        ]
+      },
+      {
+        "text": "After saving the correct printer, open your label or receipt as appropriate, preview and manually print one test copy. Stop if output is incorrect; do not start a batch.",
+        "targets": []
+      }
+    ]
+  },
+  {
+    "id": "pc-usb-phone",
+    "title": "Why USB is not visible on Android phone",
+    "category": "Printing & connection",
+    "section": "USB & OTG",
+    "destination": "printer",
+    "aliases": [
+      "android phone usb printer",
+      "usb tab missing android phone",
+      "usb not available mobile",
+      "usb phone support",
+      "phone usb printer kaise connect kare"
+    ],
+    "steps": [
+      {
+        "text": "USB setup is available on Windows, Mac and compatible Android tablets in landscape. PosiBook does not expose direct USB setup on Android phones or iPhone/iPad. Check your model supports the desired transport.",
+        "targets": []
+      },
+      {
+        "text": "The current app’s USB selection is limited to compatible Android tablets in landscape and desktop. A phone may have OTG hardware but this app does not expose USB setup there.",
+        "targets": []
+      },
+      {
+        "text": "Use a supported Bluetooth label printer, or use a compatible Windows/Mac computer or landscape Android tablet for USB.",
+        "targets": []
+      }
+    ]
+  },
+  {
+    "id": "pc-usb-ios",
+    "title": "Can I connect a printer by USB to iPhone or iPad?",
+    "category": "Printing & connection",
+    "section": "USB & OTG",
+    "destination": "printer",
+    "aliases": [
+      "iphone usb printer",
+      "ipad usb printer",
+      "ios usb printer",
+      "usb c printer iphone",
+      "iphone printer via cable"
+    ],
+    "steps": [
+      {
+        "text": "USB setup is available on Windows, Mac and compatible Android tablets in landscape. PosiBook does not expose direct USB setup on Android phones or iPhone/iPad. Check your model supports the desired transport.",
+        "targets": []
+      },
+      {
+        "text": "Direct USB printer transport is not integrated in the current iOS/iPadOS app. A USB-C or Lightning adapter alone does not make it compatible.",
+        "targets": []
+      },
+      {
+        "text": "Use a supported Bluetooth printer; for supported receipt printers Wi-Fi / LAN may also be available.",
+        "targets": []
+      }
+    ]
+  },
+  {
+    "id": "pc-usb-portrait",
+    "title": "USB tab disappears when rotating tablet",
+    "category": "Printing & connection",
+    "section": "USB & OTG",
+    "destination": "printer",
+    "aliases": [
+      "usb tab missing tablet",
+      "usb tablet portrait",
+      "usb tab not showing landscape",
+      "usb tab disappeared rotation"
+    ],
+    "steps": [
+      {
+        "text": "USB setup is available on Windows, Mac and compatible Android tablets in landscape. PosiBook does not expose direct USB setup on Android phones or iPhone/iPad. Check your model supports the desired transport.",
+        "targets": []
+      },
+      {
+        "text": "On Android tablets the new USB selector requires landscape. Rotate to landscape, unlock screen rotation if needed, then reopen Printer Connection.",
+        "targets": []
+      },
+      {
+        "text": "On Windows for labels, click Select printer to open the printer picker. On the other connection pages, continue to the transport tabs if shown.",
+        "targets": [
+          "text:Select printer"
+        ]
+      },
+      {
+        "text": "Choose USB if the tab is visible. If this transport is already selected, continue.",
+        "targets": [
+          "text:USB"
+        ]
+      },
+      {
+        "text": "Tap Refresh printers if detection has not finished. Wait for the list to update.",
+        "targets": [
+          "tooltip:Refresh printers"
+        ]
+      },
+      {
+        "text": "Record the visible connection error or state; share only the printer model and error with support. Do not share private account data.",
+        "targets": []
+      }
+    ]
+  },
+  {
+    "id": "pc-usb-permission",
+    "title": "Allow USB device permission",
+    "category": "Printing & connection",
+    "section": "USB & OTG",
+    "destination": "printer",
+    "aliases": [
+      "usb permission denied",
+      "allow usb printer permission",
+      "usb permission popup",
+      "usb printer access denied",
+      "usb permission kaise de"
+    ],
+    "steps": [
+      {
+        "text": "USB setup is available on Windows, Mac and compatible Android tablets in landscape. PosiBook does not expose direct USB setup on Android phones or iPhone/iPad. Check your model supports the desired transport.",
+        "targets": []
+      },
+      {
+        "text": "On supported Android tablets, disconnect and reconnect the printer. When Android asks to allow access to the USB device, confirm only the intended printer. On desktop check system/device access rather than looking for an Android prompt.",
+        "targets": []
+      },
+      {
+        "text": "On Windows for labels, click Select printer to open the printer picker. On the other connection pages, continue to the transport tabs if shown.",
+        "targets": [
+          "text:Select printer"
+        ]
+      },
+      {
+        "text": "Choose USB if the tab is visible. If this transport is already selected, continue.",
+        "targets": [
+          "text:USB"
+        ]
+      },
+      {
+        "text": "Tap Refresh printers if detection has not finished. Wait for the list to update.",
+        "targets": [
+          "tooltip:Refresh printers"
+        ]
+      },
+      {
+        "text": "Select the actual printer by its matching name or model in the detected list. If several devices look alike, check the model label; do not choose a random device.",
+        "targets": []
+      },
+      {
+        "text": "In the Windows direct label picker, check Printer is set to label mode. Only confirm this if your printer really is in label mode.",
+        "targets": [
+          "text:Printer is set to label mode."
+        ]
+      },
+      {
+        "text": "In the Windows direct label picker, use Connect & save when enabled. On other pages, wait for the chosen printer to be saved and review its status.",
+        "targets": [
+          "text:Connect & save"
+        ]
+      },
+      {
+        "text": "After saving the correct printer, open your label or receipt as appropriate, preview and manually print one test copy. Stop if output is incorrect; do not start a batch.",
+        "targets": []
+      }
+    ]
+  },
+  {
+    "id": "pc-usb-otg",
+    "title": "Check USB OTG adapter and host mode",
+    "category": "Printing & connection",
+    "section": "USB & OTG",
+    "destination": "printer",
+    "aliases": [
+      "otg adapter printer not working",
+      "usb otg not detecting printer",
+      "usb host mode printer",
+      "otg printer cable"
+    ],
+    "steps": [
+      {
+        "text": "USB setup is available on Windows, Mac and compatible Android tablets in landscape. PosiBook does not expose direct USB setup on Android phones or iPhone/iPad. Check your model supports the desired transport.",
+        "targets": []
+      },
+      {
+        "text": "Use a data-capable OTG/host adapter designed for your tablet. If the tablet has an OTG option, enable it. A charging-only adapter cannot enumerate a printer.",
+        "targets": []
+      },
+      {
+        "text": "On Windows for labels, click Select printer to open the printer picker. On the other connection pages, continue to the transport tabs if shown.",
+        "targets": [
+          "text:Select printer"
+        ]
+      },
+      {
+        "text": "Choose USB if the tab is visible. If this transport is already selected, continue.",
+        "targets": [
+          "text:USB"
+        ]
+      },
+      {
+        "text": "Tap Refresh printers if detection has not finished. Wait for the list to update.",
+        "targets": [
+          "tooltip:Refresh printers"
+        ]
+      },
+      {
+        "text": "Select the actual printer by its matching name or model in the detected list. If several devices look alike, check the model label; do not choose a random device.",
+        "targets": []
+      },
+      {
+        "text": "In the Windows direct label picker, check Printer is set to label mode. Only confirm this if your printer really is in label mode.",
+        "targets": [
+          "text:Printer is set to label mode."
+        ]
+      },
+      {
+        "text": "In the Windows direct label picker, use Connect & save when enabled. On other pages, wait for the chosen printer to be saved and review its status.",
+        "targets": [
+          "text:Connect & save"
+        ]
+      },
+      {
+        "text": "After saving the correct printer, open your label or receipt as appropriate, preview and manually print one test copy. Stop if output is incorrect; do not start a batch.",
+        "targets": []
+      }
+    ]
+  },
+  {
+    "id": "pc-usb-cable",
+    "title": "USB cable charges but does not connect",
+    "category": "Printing & connection",
+    "section": "USB & OTG",
+    "destination": "printer",
+    "aliases": [
+      "usb charging only cable printer",
+      "usb printer data cable",
+      "printer usb cable problem",
+      "usb cable not connecting printer"
+    ],
+    "steps": [
+      {
+        "text": "USB setup is available on Windows, Mac and compatible Android tablets in landscape. PosiBook does not expose direct USB setup on Android phones or iPhone/iPad. Check your model supports the desired transport.",
+        "targets": []
+      },
+      {
+        "text": "Replace charging-only or damaged cables with a known data-capable cable of the correct type. Reconnect both ends directly and test another working port.",
+        "targets": []
+      },
+      {
+        "text": "On Windows for labels, click Select printer to open the printer picker. On the other connection pages, continue to the transport tabs if shown.",
+        "targets": [
+          "text:Select printer"
+        ]
+      },
+      {
+        "text": "Choose USB if the tab is visible. If this transport is already selected, continue.",
+        "targets": [
+          "text:USB"
+        ]
+      },
+      {
+        "text": "Tap Refresh printers if detection has not finished. Wait for the list to update.",
+        "targets": [
+          "tooltip:Refresh printers"
+        ]
+      },
+      {
+        "text": "Select the actual printer by its matching name or model in the detected list. If several devices look alike, check the model label; do not choose a random device.",
+        "targets": []
+      },
+      {
+        "text": "In the Windows direct label picker, check Printer is set to label mode. Only confirm this if your printer really is in label mode.",
+        "targets": [
+          "text:Printer is set to label mode."
+        ]
+      },
+      {
+        "text": "In the Windows direct label picker, use Connect & save when enabled. On other pages, wait for the chosen printer to be saved and review its status.",
+        "targets": [
+          "text:Connect & save"
+        ]
+      },
+      {
+        "text": "After saving the correct printer, open your label or receipt as appropriate, preview and manually print one test copy. Stop if output is incorrect; do not start a batch.",
+        "targets": []
+      }
+    ]
+  },
+  {
+    "id": "pc-usb-hub",
+    "title": "USB printer through hub or docking station",
+    "category": "Printing & connection",
+    "section": "USB & OTG",
+    "destination": "printer",
+    "aliases": [
+      "usb hub printer not detected",
+      "usb dock printer not working",
+      "printer through usb hub"
+    ],
+    "steps": [
+      {
+        "text": "USB setup is available on Windows, Mac and compatible Android tablets in landscape. PosiBook does not expose direct USB setup on Android phones or iPhone/iPad. Check your model supports the desired transport.",
+        "targets": []
+      },
+      {
+        "text": "Temporarily remove the hub, extension or dock and connect directly. If this works, use a compatible powered hub or data-capable dock as recommended by the manufacturer.",
+        "targets": []
+      },
+      {
+        "text": "On Windows for labels, click Select printer to open the printer picker. On the other connection pages, continue to the transport tabs if shown.",
+        "targets": [
+          "text:Select printer"
+        ]
+      },
+      {
+        "text": "Choose USB if the tab is visible. If this transport is already selected, continue.",
+        "targets": [
+          "text:USB"
+        ]
+      },
+      {
+        "text": "Tap Refresh printers if detection has not finished. Wait for the list to update.",
+        "targets": [
+          "tooltip:Refresh printers"
+        ]
+      },
+      {
+        "text": "Select the actual printer by its matching name or model in the detected list. If several devices look alike, check the model label; do not choose a random device.",
+        "targets": []
+      },
+      {
+        "text": "In the Windows direct label picker, check Printer is set to label mode. Only confirm this if your printer really is in label mode.",
+        "targets": [
+          "text:Printer is set to label mode."
+        ]
+      },
+      {
+        "text": "In the Windows direct label picker, use Connect & save when enabled. On other pages, wait for the chosen printer to be saved and review its status.",
+        "targets": [
+          "text:Connect & save"
+        ]
+      },
+      {
+        "text": "After saving the correct printer, open your label or receipt as appropriate, preview and manually print one test copy. Stop if output is incorrect; do not start a batch.",
+        "targets": []
+      }
+    ]
+  },
+  {
+    "id": "pc-usb-driver",
+    "title": "Use an installed Windows USB label driver",
+    "category": "Printing & connection",
+    "section": "USB & OTG",
+    "destination": "printer",
+    "aliases": [
+      "usb printer driver install",
+      "usb label printer driver",
+      "windows installed printer driver",
+      "use installed printer driver",
+      "driver se printer connect"
+    ],
+    "steps": [
+      {
+        "text": "USB setup is available on Windows, Mac and compatible Android tablets in landscape. PosiBook does not expose direct USB setup on Android phones or iPhone/iPad. Check your model supports the desired transport.",
+        "targets": []
+      },
+      {
+        "text": "Install the compatible driver supplied by the printer manufacturer. Check Windows Printers & scanners shows the correct device and paper size. If direct discovery is not appropriate, use the installed driver.",
+        "targets": []
+      },
+      {
+        "text": "On Windows for labels, click Select printer to open the printer picker. On the other connection pages, continue to the transport tabs if shown.",
+        "targets": [
+          "text:Select printer"
+        ]
+      },
+      {
+        "text": "Choose USB if the tab is visible. If this transport is already selected, continue.",
+        "targets": [
+          "text:USB"
+        ]
+      },
+      {
+        "text": "On Windows label connection, choose Use installed printer driver if the correct direct interface is unavailable and you installed the model’s compatible label driver.",
+        "targets": [
+          "text:Use installed printer driver"
+        ]
+      },
+      {
+        "text": "Select the actual installed printer queue and choose the correct label size in its driver preferences.",
+        "targets": []
+      },
+      {
+        "text": "After saving the correct printer, open your label or receipt as appropriate, preview and manually print one test copy. Stop if output is incorrect; do not start a batch.",
+        "targets": []
+      }
+    ]
+  },
+  {
+    "id": "pc-usb-queue",
+    "title": "USB printer visible in Windows but not direct discovery",
+    "category": "Printing & connection",
+    "section": "USB & OTG",
+    "destination": "printer",
+    "aliases": [
+      "usb printer installed but not detected in app",
+      "windows printer queue not showing",
+      "usb printer visible in windows not app"
+    ],
+    "steps": [
+      {
+        "text": "USB setup is available on Windows, Mac and compatible Android tablets in landscape. PosiBook does not expose direct USB setup on Android phones or iPhone/iPad. Check your model supports the desired transport.",
+        "targets": []
+      },
+      {
+        "text": "A Windows print queue may be installed even when the printer does not expose a supported direct USB interface. Check the correct queue in Windows, then use the driver route rather than forcing direct detection.",
+        "targets": []
+      },
+      {
+        "text": "On Windows for labels, click Select printer to open the printer picker. On the other connection pages, continue to the transport tabs if shown.",
+        "targets": [
+          "text:Select printer"
+        ]
+      },
+      {
+        "text": "Choose USB if the tab is visible. If this transport is already selected, continue.",
+        "targets": [
+          "text:USB"
+        ]
+      },
+      {
+        "text": "On Windows label connection, choose Use installed printer driver if the correct direct interface is unavailable and you installed the model’s compatible label driver.",
+        "targets": [
+          "text:Use installed printer driver"
+        ]
+      },
+      {
+        "text": "Select the actual installed printer queue and choose the correct label size in its driver preferences.",
+        "targets": []
+      },
+      {
+        "text": "After saving the correct printer, open your label or receipt as appropriate, preview and manually print one test copy. Stop if output is incorrect; do not start a batch.",
+        "targets": []
+      }
+    ]
+  },
+  {
+    "id": "pc-usb-other-family",
+    "title": "USB printer listed under other printer families",
+    "category": "Printing & connection",
+    "section": "USB & OTG",
+    "destination": "printer",
+    "aliases": [
+      "usb other printer families detected",
+      "usb printer incompatible family",
+      "usb printer wrong model",
+      "usb other printer family"
+    ],
+    "steps": [
+      {
+        "text": "USB setup is available on Windows, Mac and compatible Android tablets in landscape. PosiBook does not expose direct USB setup on Android phones or iPhone/iPad. Check your model supports the desired transport.",
+        "targets": []
+      },
+      {
+        "text": "The direct picker can separate incompatible printer families or sizes. Do not choose a different model to force printing. Verify the exact model and label stock; on Windows use its compatible installed driver when appropriate.",
+        "targets": []
+      },
+      {
+        "text": "On Windows for labels, click Select printer to open the printer picker. On the other connection pages, continue to the transport tabs if shown.",
+        "targets": [
+          "text:Select printer"
+        ]
+      },
+      {
+        "text": "Choose USB if the tab is visible. If this transport is already selected, continue.",
+        "targets": [
+          "text:USB"
+        ]
+      },
+      {
+        "text": "Tap Refresh printers if detection has not finished. Wait for the list to update.",
+        "targets": [
+          "tooltip:Refresh printers"
+        ]
+      },
+      {
+        "text": "Record the visible connection error or state; share only the printer model and error with support. Do not share private account data.",
+        "targets": []
+      },
+      {
+        "text": "If unsupported, contact POSIFLOW with the exact model and error.",
+        "targets": []
+      }
+    ]
+  },
+  {
+    "id": "pc-usb-label-mode",
+    "title": "USB printer asks for label mode confirmation",
+    "category": "Printing & connection",
+    "section": "USB & OTG",
+    "destination": "printer",
+    "aliases": [
+      "usb label mode confirmation",
+      "printer set to label mode usb",
+      "usb printer label mode"
+    ],
+    "steps": [
+      {
+        "text": "USB setup is available on Windows, Mac and compatible Android tablets in landscape. PosiBook does not expose direct USB setup on Android phones or iPhone/iPad. Check your model supports the desired transport.",
+        "targets": []
+      },
+      {
+        "text": "For a dual-mode model, select its label mode using the manufacturer’s instructions and load label stock before confirming. Never confirm a mode you have not checked.",
+        "targets": []
+      },
+      {
+        "text": "On Windows for labels, click Select printer to open the printer picker. On the other connection pages, continue to the transport tabs if shown.",
+        "targets": [
+          "text:Select printer"
+        ]
+      },
+      {
+        "text": "Choose USB if the tab is visible. If this transport is already selected, continue.",
+        "targets": [
+          "text:USB"
+        ]
+      },
+      {
+        "text": "Tap Refresh printers if detection has not finished. Wait for the list to update.",
+        "targets": [
+          "tooltip:Refresh printers"
+        ]
+      },
+      {
+        "text": "Select the actual printer by its matching name or model in the detected list. If several devices look alike, check the model label; do not choose a random device.",
+        "targets": []
+      },
+      {
+        "text": "In the Windows direct label picker, check Printer is set to label mode. Only confirm this if your printer really is in label mode.",
+        "targets": [
+          "text:Printer is set to label mode."
+        ]
+      },
+      {
+        "text": "In the Windows direct label picker, use Connect & save when enabled. On other pages, wait for the chosen printer to be saved and review its status.",
+        "targets": [
+          "text:Connect & save"
+        ]
+      },
+      {
+        "text": "After saving the correct printer, open your label or receipt as appropriate, preview and manually print one test copy. Stop if output is incorrect; do not start a batch.",
+        "targets": []
+      }
+    ]
+  },
+  {
+    "id": "pc-usb-receipt",
+    "title": "Connect a USB receipt printer for billing",
+    "category": "Printing & connection",
+    "section": "USB & OTG",
+    "destination": "printer",
+    "aliases": [
+      "connect usb receipt printer",
+      "usb billing printer connection",
+      "posibook billing usb printer",
+      "usb pos receipt printer",
+      "usb thermal receipt printer",
+      "connect KP307 via USB",
+      "KP307 USB connection",
+      "connect PSF-588 via USB",
+      "PSF-588 USB connection",
+      "connect SRS-588 via USB",
+      "SRS-588 USB connection"
+    ],
+    "steps": [
+      {
+        "text": "USB setup is available on Windows, Mac and compatible Android tablets in landscape. PosiBook does not expose direct USB setup on Android phones or iPhone/iPad. Check your model supports the desired transport.",
+        "targets": []
+      },
+      {
+        "text": "Check the printer supports receipt printing (ESC/POS where required), connect its data cable and load receipt paper. This guide opens billing printer settings, not label assignment.",
+        "targets": []
+      },
+      {
+        "text": "On Windows for labels, click Select printer to open the printer picker. On the other connection pages, continue to the transport tabs if shown.",
+        "targets": []
+      },
+      {
+        "text": "Choose USB if the tab is visible. If this transport is already selected, continue.",
+        "targets": [
+          "text:USB"
+        ]
+      },
+      {
+        "text": "Tap Refresh printers if detection has not finished. Wait for the list to update.",
+        "targets": [
+          "tooltip:Refresh printers"
+        ]
+      },
+      {
+        "text": "Select the actual printer by its matching name or model in the detected list. If several devices look alike, check the model label; do not choose a random device.",
+        "targets": []
+      },
+      {
+        "text": "Wait for the selected billing printer to be saved. Verify the receipt printer assignment; do not replace another saved printer by mistake.",
+        "targets": []
+      },
+      {
+        "text": "After saving the correct printer, open your label or receipt as appropriate, preview and manually print one test copy. Stop if output is incorrect; do not start a batch.",
+        "targets": []
+      }
+    ]
+  },
+  {
+    "id": "pc-usb-reconnect",
+    "title": "Reconnect a saved USB printer",
+    "category": "Printing & connection",
+    "section": "USB & OTG",
+    "destination": "printer",
+    "aliases": [
+      "usb printer disconnected reconnect",
+      "reconnect usb printer",
+      "saved usb printer not connected"
+    ],
+    "steps": [
+      {
+        "text": "USB setup is available on Windows, Mac and compatible Android tablets in landscape. PosiBook does not expose direct USB setup on Android phones or iPhone/iPad. Check your model supports the desired transport.",
+        "targets": []
+      },
+      {
+        "text": "Wait until printing finishes, reconnect the cable and ensure the same model remains powered. A saved assignment does not prove the USB device is physically present.",
+        "targets": []
+      },
+      {
+        "text": "On Windows for labels, click Select printer to open the printer picker. On the other connection pages, continue to the transport tabs if shown.",
+        "targets": [
+          "text:Select printer"
+        ]
+      },
+      {
+        "text": "Choose USB if the tab is visible. If this transport is already selected, continue.",
+        "targets": [
+          "text:USB"
+        ]
+      },
+      {
+        "text": "If the saved printer shows Reconnect, use it once when the printer is powered on. Otherwise refresh and choose the matching printer again.",
+        "targets": [
+          "text:Reconnect"
+        ]
+      },
+      {
+        "text": "Tap Refresh printers if detection has not finished. Wait for the list to update.",
+        "targets": [
+          "tooltip:Refresh printers"
+        ]
+      },
+      {
+        "text": "Select the actual printer by its matching name or model in the detected list. If several devices look alike, check the model label; do not choose a random device.",
+        "targets": []
+      },
+      {
+        "text": "In the Windows direct label picker, check Printer is set to label mode. Only confirm this if your printer really is in label mode.",
+        "targets": [
+          "text:Printer is set to label mode."
+        ]
+      },
+      {
+        "text": "In the Windows direct label picker, use Connect & save when enabled. On other pages, wait for the chosen printer to be saved and review its status.",
+        "targets": [
+          "text:Connect & save"
+        ]
+      },
+      {
+        "text": "After saving the correct printer, open your label or receipt as appropriate, preview and manually print one test copy. Stop if output is incorrect; do not start a batch.",
+        "targets": []
+      }
+    ]
+  },
+  {
+    "id": "pc-usb-detected-status",
+    "title": "USB detected but not connected or printing",
+    "category": "Printing & connection",
+    "section": "USB & OTG",
+    "destination": "printer",
+    "aliases": [
+      "usb detected not connected",
+      "usb detected but not printing",
+      "usb printer detected not working"
+    ],
+    "steps": [
+      {
+        "text": "USB setup is available on Windows, Mac and compatible Android tablets in landscape. PosiBook does not expose direct USB setup on Android phones or iPhone/iPad. Check your model supports the desired transport.",
+        "targets": []
+      },
+      {
+        "text": "USB detected indicates a device was found, not that it can print the selected job. Confirm the correct device, model, label mode and stock. Use one manual test after connecting.",
+        "targets": []
+      },
+      {
+        "text": "On Windows for labels, click Select printer to open the printer picker. On the other connection pages, continue to the transport tabs if shown.",
+        "targets": [
+          "text:Select printer"
+        ]
+      },
+      {
+        "text": "Choose USB if the tab is visible. If this transport is already selected, continue.",
+        "targets": [
+          "text:USB"
+        ]
+      },
+      {
+        "text": "Tap Refresh printers if detection has not finished. Wait for the list to update.",
+        "targets": [
+          "tooltip:Refresh printers"
+        ]
+      },
+      {
+        "text": "Select the actual printer by its matching name or model in the detected list. If several devices look alike, check the model label; do not choose a random device.",
+        "targets": []
+      },
+      {
+        "text": "In the Windows direct label picker, check Printer is set to label mode. Only confirm this if your printer really is in label mode.",
+        "targets": [
+          "text:Printer is set to label mode."
+        ]
+      },
+      {
+        "text": "In the Windows direct label picker, use Connect & save when enabled. On other pages, wait for the chosen printer to be saved and review its status.",
+        "targets": [
+          "text:Connect & save"
+        ]
+      },
+      {
+        "text": "After saving the correct printer, open your label or receipt as appropriate, preview and manually print one test copy. Stop if output is incorrect; do not start a batch.",
+        "targets": []
+      }
+    ]
+  },
+  {
+    "id": "pc-usb-disconnect",
+    "title": "Safely unplug a USB printer",
+    "category": "Printing & connection",
+    "section": "USB & OTG",
+    "destination": "printer",
+    "aliases": [
+      "disconnect usb printer",
+      "remove usb cable printer safely",
+      "unplug usb printer",
+      "usb printer remove safely"
+    ],
+    "steps": [
+      {
+        "text": "USB setup is available on Windows, Mac and compatible Android tablets in landscape. PosiBook does not expose direct USB setup on Android phones or iPhone/iPad. Check your model supports the desired transport.",
+        "targets": []
+      },
+      {
+        "text": "Wait for ongoing printing to complete. If a job is stuck, cancel it using the normal print controls or OS queue. Only then disconnect the cable; a saved printer may remain assigned.",
+        "targets": []
+      },
+      {
+        "text": "Reconnect the same printer and reopen its settings before sending another job.",
+        "targets": []
+      }
+    ]
+  },
+  {
+    "id": "pc-usb-switch",
+    "title": "Switch from Bluetooth to USB printer",
+    "category": "Printing & connection",
+    "section": "USB & OTG",
+    "destination": "printer",
+    "aliases": [
+      "switch bluetooth to usb",
+      "change printer bluetooth to usb",
+      "use usb instead of bluetooth",
+      "bluetooth se usb printer"
+    ],
+    "steps": [
+      {
+        "text": "USB setup is available on Windows, Mac and compatible Android tablets in landscape. PosiBook does not expose direct USB setup on Android phones or iPhone/iPad. Check your model supports the desired transport.",
+        "targets": []
+      },
+      {
+        "text": "Wait for jobs to finish. Confirm the current model supports USB and connect its cable. Choose USB in the connection screen; save only the actual printer you want to use.",
+        "targets": []
+      },
+      {
+        "text": "On Windows for labels, click Select printer to open the printer picker. On the other connection pages, continue to the transport tabs if shown.",
+        "targets": [
+          "text:Select printer"
+        ]
+      },
+      {
+        "text": "Choose USB if the tab is visible. If this transport is already selected, continue.",
+        "targets": [
+          "text:USB"
+        ]
+      },
+      {
+        "text": "Tap Refresh printers if detection has not finished. Wait for the list to update.",
+        "targets": [
+          "tooltip:Refresh printers"
+        ]
+      },
+      {
+        "text": "Select the actual printer by its matching name or model in the detected list. If several devices look alike, check the model label; do not choose a random device.",
+        "targets": []
+      },
+      {
+        "text": "In the Windows direct label picker, check Printer is set to label mode. Only confirm this if your printer really is in label mode.",
+        "targets": [
+          "text:Printer is set to label mode."
+        ]
+      },
+      {
+        "text": "In the Windows direct label picker, use Connect & save when enabled. On other pages, wait for the chosen printer to be saved and review its status.",
+        "targets": [
+          "text:Connect & save"
+        ]
+      },
+      {
+        "text": "After saving the correct printer, open your label or receipt as appropriate, preview and manually print one test copy. Stop if output is incorrect; do not start a batch.",
+        "targets": []
+      }
+    ]
+  },
+  {
+    "id": "pc-usb-intermittent",
+    "title": "USB printer keeps disconnecting",
+    "category": "Printing & connection",
+    "section": "USB & OTG",
+    "destination": "printer",
+    "aliases": [
+      "usb printer keeps disconnecting",
+      "usb intermittent connection",
+      "usb printer connection drops",
+      "usb printer disconnects repeatedly"
+    ],
+    "steps": [
+      {
+        "text": "USB setup is available on Windows, Mac and compatible Android tablets in landscape. PosiBook does not expose direct USB setup on Android phones or iPhone/iPad. Check your model supports the desired transport.",
+        "targets": []
+      },
+      {
+        "text": "Check the cable/port is firmly seated, remove unreliable hubs and make sure the printer has stable power. Do not repeatedly unplug during print jobs.",
+        "targets": []
+      },
+      {
+        "text": "On Windows for labels, click Select printer to open the printer picker. On the other connection pages, continue to the transport tabs if shown.",
+        "targets": [
+          "text:Select printer"
+        ]
+      },
+      {
+        "text": "Choose USB if the tab is visible. If this transport is already selected, continue.",
+        "targets": [
+          "text:USB"
+        ]
+      },
+      {
+        "text": "Tap Refresh printers if detection has not finished. Wait for the list to update.",
+        "targets": [
+          "tooltip:Refresh printers"
+        ]
+      },
+      {
+        "text": "Record the visible connection error or state; share only the printer model and error with support. Do not share private account data.",
+        "targets": []
+      },
+      {
+        "text": "Reconnect after printing stops; if unstable on multiple ports/cables, contact support with the model.",
+        "targets": []
+      }
+    ]
+  },
+  {
+    "id": "pc-usb-multiple",
+    "title": "Choose correct printer when multiple USB devices appear",
+    "category": "Printing & connection",
+    "section": "USB & OTG",
+    "destination": "printer",
+    "aliases": [
+      "multiple usb printers",
+      "two usb printers select",
+      "wrong usb printer selected",
+      "choose usb printer device"
+    ],
+    "steps": [
+      {
+        "text": "USB setup is available on Windows, Mac and compatible Android tablets in landscape. PosiBook does not expose direct USB setup on Android phones or iPhone/iPad. Check your model supports the desired transport.",
+        "targets": []
+      },
+      {
+        "text": "Compare the physical model/device label. If names are identical, disconnect unused printers only after their print jobs finish, then refresh the list.",
+        "targets": []
+      },
+      {
+        "text": "On Windows for labels, click Select printer to open the printer picker. On the other connection pages, continue to the transport tabs if shown.",
+        "targets": [
+          "text:Select printer"
+        ]
+      },
+      {
+        "text": "Choose USB if the tab is visible. If this transport is already selected, continue.",
+        "targets": [
+          "text:USB"
+        ]
+      },
+      {
+        "text": "Tap Refresh printers if detection has not finished. Wait for the list to update.",
+        "targets": [
+          "tooltip:Refresh printers"
+        ]
+      },
+      {
+        "text": "Select the actual printer by its matching name or model in the detected list. If several devices look alike, check the model label; do not choose a random device.",
+        "targets": []
+      },
+      {
+        "text": "In the Windows direct label picker, check Printer is set to label mode. Only confirm this if your printer really is in label mode.",
+        "targets": [
+          "text:Printer is set to label mode."
+        ]
+      },
+      {
+        "text": "In the Windows direct label picker, use Connect & save when enabled. On other pages, wait for the chosen printer to be saved and review its status.",
+        "targets": [
+          "text:Connect & save"
+        ]
+      },
+      {
+        "text": "After saving the correct printer, open your label or receipt as appropriate, preview and manually print one test copy. Stop if output is incorrect; do not start a batch.",
+        "targets": []
+      }
+    ]
+  },
+  {
+    "id": "pc-usb-usb-busy",
+    "title": "USB printer busy or access denied on desktop",
+    "category": "Printing & connection",
+    "section": "USB & OTG",
+    "destination": "printer",
+    "aliases": [
+      "usb printer busy",
+      "usb printer access denied windows",
+      "usb port in use printer",
+      "direct usb device busy"
+    ],
+    "steps": [
+      {
+        "text": "USB setup is available on Windows, Mac and compatible Android tablets in landscape. PosiBook does not expose direct USB setup on Android phones or iPhone/iPad. Check your model supports the desired transport.",
+        "targets": []
+      },
+      {
+        "text": "Wait for jobs to finish and close another printing utility that is using this interface. Do not remove system drivers or stop secure system services. If Windows uses an installed queue, choose the supported driver route if direct access fails.",
+        "targets": []
+      },
+      {
+        "text": "On Windows for labels, click Select printer to open the printer picker. On the other connection pages, continue to the transport tabs if shown.",
+        "targets": [
+          "text:Select printer"
+        ]
+      },
+      {
+        "text": "Choose USB if the tab is visible. If this transport is already selected, continue.",
+        "targets": [
+          "text:USB"
+        ]
+      },
+      {
+        "text": "Tap Refresh printers if detection has not finished. Wait for the list to update.",
+        "targets": [
+          "tooltip:Refresh printers"
+        ]
+      },
+      {
+        "text": "Record the visible connection error or state; share only the printer model and error with support. Do not share private account data.",
+        "targets": []
+      }
+    ]
+  },
+  {
+    "id": "pc-usb-copy-error",
+    "title": "USB stops during a multiple-copy print",
+    "category": "Printing & connection",
+    "section": "USB & OTG",
+    "destination": "printer",
+    "aliases": [
+      "usb printing stops after one copy",
+      "usb multiple copies stop",
+      "usb print batch interrupted"
+    ],
+    "steps": [
+      {
+        "text": "USB setup is available on Windows, Mac and compatible Android tablets in landscape. PosiBook does not expose direct USB setup on Android phones or iPhone/iPad. Check your model supports the desired transport.",
+        "targets": []
+      },
+      {
+        "text": "Stop sending repeat jobs. Wait for printing to finish, count the copies that actually printed, check stable power/cable and retry only a single copy. Resume only the remaining quantity if the output is correct.",
+        "targets": []
+      },
+      {
+        "text": "On Windows for labels, click Select printer to open the printer picker. On the other connection pages, continue to the transport tabs if shown.",
+        "targets": [
+          "text:Select printer"
+        ]
+      },
+      {
+        "text": "Choose USB if the tab is visible. If this transport is already selected, continue.",
+        "targets": [
+          "text:USB"
+        ]
+      },
+      {
+        "text": "Tap Refresh printers if detection has not finished. Wait for the list to update.",
+        "targets": [
+          "tooltip:Refresh printers"
+        ]
+      },
+      {
+        "text": "Record the visible connection error or state; share only the printer model and error with support. Do not share private account data.",
+        "targets": []
+      }
+    ]
+  },
+  {
+    "id": "pc-bluetooth-connect",
+    "title": "Connect a printer via Bluetooth",
+    "category": "Printing & connection",
+    "section": "Bluetooth",
+    "destination": "printer",
+    "aliases": [
+      "connect printer via bluetooth",
+      "how to connect bluetooth printer",
+      "bluetooth se printer connect kare",
+      "bluetooth printer kaise connect kare",
+      "ब्लूटूथ से प्रिंटर कैसे जोड़ें",
+      "Bluetooth થી પ્રિન્ટર જોડવું",
+      "Bluetooth ने प्रिंटर जोडायचा",
+      "connect PSF-20 via Bluetooth",
+      "PSF-20 Bluetooth connection",
+      "connect SRS20 via Bluetooth",
+      "SRS20 Bluetooth connection",
+      "connect PSF-58D via Bluetooth",
+      "PSF-58D Bluetooth connection",
+      "connect CD410 via Bluetooth",
+      "CD410 Bluetooth connection",
+      "connect CH421 via Bluetooth",
+      "CH421 Bluetooth connection",
+      "connect PSF421 via Bluetooth",
+      "PSF421 Bluetooth connection"
+    ],
+    "steps": [
+      {
+        "text": "Power on the printer, load the correct paper, and turn on Bluetooth. The app can read the Bluetooth state on supported Android and iOS devices; on desktop check the system settings. Use only compatible printer interfaces.",
+        "targets": []
+      },
+      {
+        "text": "Keep your powered printer near the device. On Android and iOS use only a compatible printer; on Windows and Mac check system Bluetooth pairing if needed.",
+        "targets": []
+      },
+      {
+        "text": "On Windows for labels, click Select printer to open the printer picker. On the other connection pages, continue to the transport tabs if shown.",
+        "targets": [
+          "text:Select printer"
+        ]
+      },
+      {
+        "text": "Choose Bluetooth if the tab is visible. If this transport is already selected, continue.",
+        "targets": [
+          "text:Bluetooth"
+        ]
+      },
+      {
+        "text": "Tap Refresh printers if detection has not finished. Wait for the list to update.",
+        "targets": [
+          "tooltip:Refresh printers"
+        ]
+      },
+      {
+        "text": "Select the actual printer by its matching name or model in the detected list. If several devices look alike, check the model label; do not choose a random device.",
+        "targets": []
+      },
+      {
+        "text": "In the Windows direct label picker, check Printer is set to label mode. Only confirm this if your printer really is in label mode.",
+        "targets": [
+          "text:Printer is set to label mode."
+        ]
+      },
+      {
+        "text": "In the Windows direct label picker, use Connect & save when enabled. On other pages, wait for the chosen printer to be saved and review its status.",
+        "targets": [
+          "text:Connect & save"
+        ]
+      },
+      {
+        "text": "After saving the correct printer, open your label or receipt as appropriate, preview and manually print one test copy. Stop if output is incorrect; do not start a batch.",
+        "targets": []
+      }
+    ]
+  },
+  {
+    "id": "pc-bluetooth-off",
+    "title": "Bluetooth is turned off",
+    "category": "Printing & connection",
+    "section": "Bluetooth",
+    "destination": "printer",
+    "aliases": [
+      "bluetooth off printer",
+      "printer bluetooth off",
+      "bluetooth is off",
+      "bluetooth band hai",
+      "ब्लूटूथ बंद है",
+      "બ્લૂટૂથ બંધ છે"
+    ],
+    "steps": [
+      {
+        "text": "Power on the printer, load the correct paper, and turn on Bluetooth. The app can read the Bluetooth state on supported Android and iOS devices; on desktop check the system settings. Use only compatible printer interfaces.",
+        "targets": []
+      },
+      {
+        "text": "If Posi shows that Bluetooth is off, open the device’s Bluetooth settings and turn it on. Posi does not turn it on for you. Return and recheck.",
+        "targets": []
+      },
+      {
+        "text": "On Windows for labels, click Select printer to open the printer picker. On the other connection pages, continue to the transport tabs if shown.",
+        "targets": [
+          "text:Select printer"
+        ]
+      },
+      {
+        "text": "Choose Bluetooth if the tab is visible. If this transport is already selected, continue.",
+        "targets": [
+          "text:Bluetooth"
+        ]
+      },
+      {
+        "text": "Tap Refresh printers if detection has not finished. Wait for the list to update.",
+        "targets": [
+          "tooltip:Refresh printers"
+        ]
+      },
+      {
+        "text": "Record the visible connection error or state; share only the printer model and error with support. Do not share private account data.",
+        "targets": []
+      }
+    ]
+  },
+  {
+    "id": "pc-bluetooth-permission",
+    "title": "Allow Bluetooth or Nearby devices permission",
+    "category": "Printing & connection",
+    "section": "Bluetooth",
+    "destination": "printer",
+    "aliases": [
+      "bluetooth permission denied",
+      "nearby devices permission printer",
+      "bluetooth permission printer",
+      "bluetooth access denied",
+      "ब्लूटूथ अनुमति"
+    ],
+    "steps": [
+      {
+        "text": "Power on the printer, load the correct paper, and turn on Bluetooth. The app can read the Bluetooth state on supported Android and iOS devices; on desktop check the system settings. Use only compatible printer interfaces.",
+        "targets": []
+      },
+      {
+        "text": "Allow Bluetooth/Nearby devices for PosiBook in device settings when the app asks. On older Android versions discovery may also require location permission. Enable only the permissions required by your OS.",
+        "targets": []
+      },
+      {
+        "text": "On Windows for labels, click Select printer to open the printer picker. On the other connection pages, continue to the transport tabs if shown.",
+        "targets": [
+          "text:Select printer"
+        ]
+      },
+      {
+        "text": "Choose Bluetooth if the tab is visible. If this transport is already selected, continue.",
+        "targets": [
+          "text:Bluetooth"
+        ]
+      },
+      {
+        "text": "Tap Refresh printers if detection has not finished. Wait for the list to update.",
+        "targets": [
+          "tooltip:Refresh printers"
+        ]
+      },
+      {
+        "text": "Record the visible connection error or state; share only the printer model and error with support. Do not share private account data.",
+        "targets": []
+      }
+    ]
+  },
+  {
+    "id": "pc-bluetooth-not-found",
+    "title": "Bluetooth printer not showing in nearby list",
+    "category": "Printing & connection",
+    "section": "Bluetooth",
+    "destination": "printer",
+    "aliases": [
+      "bluetooth printer not showing",
+      "bluetooth printer not detected",
+      "bluetooth printer not found",
+      "printer bluetooth nahi dikh raha",
+      "ब्लूटूथ प्रिंटर नहीं दिख रहा",
+      "Bluetooth પ્રિન્ટર દેખાતું નથી"
+    ],
+    "steps": [
+      {
+        "text": "Power on the printer, load the correct paper, and turn on Bluetooth. The app can read the Bluetooth state on supported Android and iOS devices; on desktop check the system settings. Use only compatible printer interfaces.",
+        "targets": []
+      },
+      {
+        "text": "Power-cycle the printer only when no job is running. Keep it nearby, ensure Bluetooth is on, and check whether another device is already connected.",
+        "targets": []
+      },
+      {
+        "text": "On Windows for labels, click Select printer to open the printer picker. On the other connection pages, continue to the transport tabs if shown.",
+        "targets": [
+          "text:Select printer"
+        ]
+      },
+      {
+        "text": "Choose Bluetooth if the tab is visible. If this transport is already selected, continue.",
+        "targets": [
+          "text:Bluetooth"
+        ]
+      },
+      {
+        "text": "Tap Refresh printers if detection has not finished. Wait for the list to update.",
+        "targets": [
+          "tooltip:Refresh printers"
+        ]
+      },
+      {
+        "text": "Select the actual printer by its matching name or model in the detected list. If several devices look alike, check the model label; do not choose a random device.",
+        "targets": []
+      },
+      {
+        "text": "In the Windows direct label picker, check Printer is set to label mode. Only confirm this if your printer really is in label mode.",
+        "targets": [
+          "text:Printer is set to label mode."
+        ]
+      },
+      {
+        "text": "In the Windows direct label picker, use Connect & save when enabled. On other pages, wait for the chosen printer to be saved and review its status.",
+        "targets": [
+          "text:Connect & save"
+        ]
+      },
+      {
+        "text": "After saving the correct printer, open your label or receipt as appropriate, preview and manually print one test copy. Stop if output is incorrect; do not start a batch.",
+        "targets": []
+      }
+    ]
+  },
+  {
+    "id": "pc-bluetooth-show-all",
+    "title": "Find a Bluetooth printer with an unfamiliar name",
+    "category": "Printing & connection",
+    "section": "Bluetooth",
+    "destination": "printer",
+    "aliases": [
+      "bluetooth printer unknown name",
+      "show all bluetooth devices",
+      "printer name not showing bluetooth",
+      "bluetooth printer name different"
+    ],
+    "steps": [
+      {
+        "text": "Power on the printer, load the correct paper, and turn on Bluetooth. The app can read the Bluetooth state on supported Android and iOS devices; on desktop check the system settings. Use only compatible printer interfaces.",
+        "targets": []
+      },
+      {
+        "text": "Check the model name printed on the printer; some devices advertise a different name. Do not pair scanners, headphones or unrelated equipment.",
+        "targets": []
+      },
+      {
+        "text": "On Windows for labels, click Select printer to open the printer picker. On the other connection pages, continue to the transport tabs if shown.",
+        "targets": [
+          "text:Select printer"
+        ]
+      },
+      {
+        "text": "Choose Bluetooth if the tab is visible. If this transport is already selected, continue.",
+        "targets": [
+          "text:Bluetooth"
+        ]
+      },
+      {
+        "text": "Tap Refresh printers if detection has not finished. Wait for the list to update.",
+        "targets": [
+          "tooltip:Refresh printers"
+        ]
+      },
+      {
+        "text": "If available, tap Show all nearby devices. Select only the printer you recognize.",
+        "targets": [
+          "text:Show all nearby devices"
+        ]
+      },
+      {
+        "text": "In the Windows direct label picker, check Printer is set to label mode. Only confirm this if your printer really is in label mode.",
+        "targets": [
+          "text:Printer is set to label mode."
+        ]
+      },
+      {
+        "text": "In the Windows direct label picker, use Connect & save when enabled. On other pages, wait for the chosen printer to be saved and review its status.",
+        "targets": [
+          "text:Connect & save"
+        ]
+      },
+      {
+        "text": "After saving the correct printer, open your label or receipt as appropriate, preview and manually print one test copy. Stop if output is incorrect; do not start a batch.",
+        "targets": []
+      }
+    ]
+  },
+  {
+    "id": "pc-bluetooth-pair",
+    "title": "Pair a Bluetooth printer with the device",
+    "category": "Printing & connection",
+    "section": "Bluetooth",
+    "destination": "printer",
+    "aliases": [
+      "pair bluetooth printer",
+      "bluetooth printer pairing",
+      "how to pair bluetooth printer",
+      "printer pair kaise kare"
+    ],
+    "steps": [
+      {
+        "text": "Power on the printer, load the correct paper, and turn on Bluetooth. The app can read the Bluetooth state on supported Android and iOS devices; on desktop check the system settings. Use only compatible printer interfaces.",
+        "targets": []
+      },
+      {
+        "text": "Follow the system pairing prompt if needed. Use the PIN specified in your printer’s manual; Posi does not guess or store a PIN. Some BLE devices connect inside the app without a separate system pair.",
+        "targets": []
+      },
+      {
+        "text": "On Windows for labels, click Select printer to open the printer picker. On the other connection pages, continue to the transport tabs if shown.",
+        "targets": [
+          "text:Select printer"
+        ]
+      },
+      {
+        "text": "Choose Bluetooth if the tab is visible. If this transport is already selected, continue.",
+        "targets": [
+          "text:Bluetooth"
+        ]
+      },
+      {
+        "text": "If the Bluetooth settings link is shown, open it to check pairing. Otherwise open your device Settings yourself. Return to PosiBook after checking.",
+        "targets": [
+          "text:Bluetooth settings"
+        ]
+      },
+      {
+        "text": "Tap Refresh printers if detection has not finished. Wait for the list to update.",
+        "targets": [
+          "tooltip:Refresh printers"
+        ]
+      },
+      {
+        "text": "Select the actual printer by its matching name or model in the detected list. If several devices look alike, check the model label; do not choose a random device.",
+        "targets": []
+      },
+      {
+        "text": "In the Windows direct label picker, check Printer is set to label mode. Only confirm this if your printer really is in label mode.",
+        "targets": [
+          "text:Printer is set to label mode."
+        ]
+      },
+      {
+        "text": "In the Windows direct label picker, use Connect & save when enabled. On other pages, wait for the chosen printer to be saved and review its status.",
+        "targets": [
+          "text:Connect & save"
+        ]
+      },
+      {
+        "text": "After saving the correct printer, open your label or receipt as appropriate, preview and manually print one test copy. Stop if output is incorrect; do not start a batch.",
+        "targets": []
+      }
+    ]
+  },
+  {
+    "id": "pc-bluetooth-pin",
+    "title": "Bluetooth printer asks for a pairing PIN",
+    "category": "Printing & connection",
+    "section": "Bluetooth",
+    "destination": "printer",
+    "aliases": [
+      "bluetooth printer pin",
+      "printer pairing code",
+      "bluetooth password printer",
+      "printer ka bluetooth password",
+      "bluetooth pin kya hai"
+    ],
+    "steps": [
+      {
+        "text": "Power on the printer, load the correct paper, and turn on Bluetooth. The app can read the Bluetooth state on supported Android and iOS devices; on desktop check the system settings. Use only compatible printer interfaces.",
+        "targets": []
+      },
+      {
+        "text": "Use the pairing code printed on the device or supplied in its model-specific manual. Do not enter your account OTP, banking PIN or a guessed code. If the code is rejected, check that you chose the correct printer.",
+        "targets": []
+      },
+      {
+        "text": "On Windows for labels, click Select printer to open the printer picker. On the other connection pages, continue to the transport tabs if shown.",
+        "targets": [
+          "text:Select printer"
+        ]
+      },
+      {
+        "text": "Choose Bluetooth if the tab is visible. If this transport is already selected, continue.",
+        "targets": [
+          "text:Bluetooth"
+        ]
+      },
+      {
+        "text": "If the Bluetooth settings link is shown, open it to check pairing. Otherwise open your device Settings yourself. Return to PosiBook after checking.",
+        "targets": [
+          "text:Bluetooth settings"
+        ]
+      },
+      {
+        "text": "Tap Refresh printers if detection has not finished. Wait for the list to update.",
+        "targets": [
+          "tooltip:Refresh printers"
+        ]
+      },
+      {
+        "text": "Select the actual printer by its matching name or model in the detected list. If several devices look alike, check the model label; do not choose a random device.",
+        "targets": []
+      },
+      {
+        "text": "In the Windows direct label picker, check Printer is set to label mode. Only confirm this if your printer really is in label mode.",
+        "targets": [
+          "text:Printer is set to label mode."
+        ]
+      },
+      {
+        "text": "In the Windows direct label picker, use Connect & save when enabled. On other pages, wait for the chosen printer to be saved and review its status.",
+        "targets": [
+          "text:Connect & save"
+        ]
+      },
+      {
+        "text": "After saving the correct printer, open your label or receipt as appropriate, preview and manually print one test copy. Stop if output is incorrect; do not start a batch.",
+        "targets": []
+      }
+    ]
+  },
+  {
+    "id": "pc-bluetooth-windows",
+    "title": "Connect Bluetooth printer on Windows",
+    "category": "Printing & connection",
+    "section": "Bluetooth",
+    "destination": "printer",
+    "aliases": [
+      "windows bluetooth printer",
+      "connect bluetooth printer windows",
+      "bluetooth printer laptop windows 11"
+    ],
+    "steps": [
+      {
+        "text": "Power on the printer, load the correct paper, and turn on Bluetooth. The app can read the Bluetooth state on supported Android and iOS devices; on desktop check the system settings. Use only compatible printer interfaces.",
+        "targets": []
+      },
+      {
+        "text": "Check that Windows Bluetooth is enabled and the printer appears in Bluetooth & devices. Pair only if your model requires it. Some models use a compatible driver rather than direct Bluetooth.",
+        "targets": []
+      },
+      {
+        "text": "On Windows for labels, click Select printer to open the printer picker. On the other connection pages, continue to the transport tabs if shown.",
+        "targets": [
+          "text:Select printer"
+        ]
+      },
+      {
+        "text": "Choose Bluetooth if the tab is visible. If this transport is already selected, continue.",
+        "targets": [
+          "text:Bluetooth"
+        ]
+      },
+      {
+        "text": "Tap Refresh printers if detection has not finished. Wait for the list to update.",
+        "targets": [
+          "tooltip:Refresh printers"
+        ]
+      },
+      {
+        "text": "Select the actual printer by its matching name or model in the detected list. If several devices look alike, check the model label; do not choose a random device.",
+        "targets": []
+      },
+      {
+        "text": "In the Windows direct label picker, check Printer is set to label mode. Only confirm this if your printer really is in label mode.",
+        "targets": [
+          "text:Printer is set to label mode."
+        ]
+      },
+      {
+        "text": "In the Windows direct label picker, use Connect & save when enabled. On other pages, wait for the chosen printer to be saved and review its status.",
+        "targets": [
+          "text:Connect & save"
+        ]
+      },
+      {
+        "text": "After saving the correct printer, open your label or receipt as appropriate, preview and manually print one test copy. Stop if output is incorrect; do not start a batch.",
+        "targets": []
+      }
+    ]
+  },
+  {
+    "id": "pc-bluetooth-mac",
+    "title": "Connect Bluetooth printer on Mac",
+    "category": "Printing & connection",
+    "section": "Bluetooth",
+    "destination": "printer",
+    "aliases": [
+      "mac bluetooth printer",
+      "connect bluetooth printer macbook",
+      "bluetooth label printer macos"
+    ],
+    "steps": [
+      {
+        "text": "Power on the printer, load the correct paper, and turn on Bluetooth. The app can read the Bluetooth state on supported Android and iOS devices; on desktop check the system settings. Use only compatible printer interfaces.",
+        "targets": []
+      },
+      {
+        "text": "Enable Bluetooth in macOS System Settings and check the printer model supports the Mac connection type integrated by PosiBook. Pair in System Settings if the model requires it.",
+        "targets": []
+      },
+      {
+        "text": "On Windows for labels, click Select printer to open the printer picker. On the other connection pages, continue to the transport tabs if shown.",
+        "targets": [
+          "text:Select printer"
+        ]
+      },
+      {
+        "text": "Choose Bluetooth if the tab is visible. If this transport is already selected, continue.",
+        "targets": [
+          "text:Bluetooth"
+        ]
+      },
+      {
+        "text": "If the Bluetooth settings link is shown, open it to check pairing. Otherwise open your device Settings yourself. Return to PosiBook after checking.",
+        "targets": [
+          "text:Bluetooth settings"
+        ]
+      },
+      {
+        "text": "Tap Refresh printers if detection has not finished. Wait for the list to update.",
+        "targets": [
+          "tooltip:Refresh printers"
+        ]
+      },
+      {
+        "text": "Select the actual printer by its matching name or model in the detected list. If several devices look alike, check the model label; do not choose a random device.",
+        "targets": []
+      },
+      {
+        "text": "In the Windows direct label picker, check Printer is set to label mode. Only confirm this if your printer really is in label mode.",
+        "targets": [
+          "text:Printer is set to label mode."
+        ]
+      },
+      {
+        "text": "In the Windows direct label picker, use Connect & save when enabled. On other pages, wait for the chosen printer to be saved and review its status.",
+        "targets": [
+          "text:Connect & save"
+        ]
+      },
+      {
+        "text": "After saving the correct printer, open your label or receipt as appropriate, preview and manually print one test copy. Stop if output is incorrect; do not start a batch.",
+        "targets": []
+      }
+    ]
+  },
+  {
+    "id": "pc-bluetooth-android",
+    "title": "Connect Bluetooth printer on Android",
+    "category": "Printing & connection",
+    "section": "Bluetooth",
+    "destination": "printer",
+    "aliases": [
+      "android bluetooth printer connection",
+      "connect printer android bluetooth",
+      "android phone bluetooth printer"
+    ],
+    "steps": [
+      {
+        "text": "Power on the printer, load the correct paper, and turn on Bluetooth. The app can read the Bluetooth state on supported Android and iOS devices; on desktop check the system settings. Use only compatible printer interfaces.",
+        "targets": []
+      },
+      {
+        "text": "On Android allow Nearby devices/Bluetooth as requested, turn on the printer and keep it close. Use the real nearby device list inside PosiBook.",
+        "targets": []
+      },
+      {
+        "text": "On Windows for labels, click Select printer to open the printer picker. On the other connection pages, continue to the transport tabs if shown.",
+        "targets": [
+          "text:Select printer"
+        ]
+      },
+      {
+        "text": "Choose Bluetooth if the tab is visible. If this transport is already selected, continue.",
+        "targets": [
+          "text:Bluetooth"
+        ]
+      },
+      {
+        "text": "Tap Refresh printers if detection has not finished. Wait for the list to update.",
+        "targets": [
+          "tooltip:Refresh printers"
+        ]
+      },
+      {
+        "text": "Select the actual printer by its matching name or model in the detected list. If several devices look alike, check the model label; do not choose a random device.",
+        "targets": []
+      },
+      {
+        "text": "In the Windows direct label picker, check Printer is set to label mode. Only confirm this if your printer really is in label mode.",
+        "targets": [
+          "text:Printer is set to label mode."
+        ]
+      },
+      {
+        "text": "In the Windows direct label picker, use Connect & save when enabled. On other pages, wait for the chosen printer to be saved and review its status.",
+        "targets": [
+          "text:Connect & save"
+        ]
+      },
+      {
+        "text": "After saving the correct printer, open your label or receipt as appropriate, preview and manually print one test copy. Stop if output is incorrect; do not start a batch.",
+        "targets": []
+      }
+    ]
+  },
+  {
+    "id": "pc-bluetooth-ios",
+    "title": "Connect compatible Bluetooth printer on iPhone or iPad",
+    "category": "Printing & connection",
+    "section": "Bluetooth",
+    "destination": "printer",
+    "aliases": [
+      "iphone bluetooth printer",
+      "ipad bluetooth printer",
+      "ios bluetooth printer connect",
+      "iphone printer bluetooth connection"
+    ],
+    "steps": [
+      {
+        "text": "Power on the printer, load the correct paper, and turn on Bluetooth. The app can read the Bluetooth state on supported Android and iOS devices; on desktop check the system settings. Use only compatible printer interfaces.",
+        "targets": []
+      },
+      {
+        "text": "iOS discovery requires an app-compatible Bluetooth interface, commonly BLE. A printer paired in system settings alone is not proof that the label protocol is supported in PosiBook. Allow Bluetooth access and check your model compatibility.",
+        "targets": []
+      },
+      {
+        "text": "On Windows for labels, click Select printer to open the printer picker. On the other connection pages, continue to the transport tabs if shown.",
+        "targets": [
+          "text:Select printer"
+        ]
+      },
+      {
+        "text": "Choose Bluetooth if the tab is visible. If this transport is already selected, continue.",
+        "targets": [
+          "text:Bluetooth"
+        ]
+      },
+      {
+        "text": "Tap Refresh printers if detection has not finished. Wait for the list to update.",
+        "targets": [
+          "tooltip:Refresh printers"
+        ]
+      },
+      {
+        "text": "Select the actual printer by its matching name or model in the detected list. If several devices look alike, check the model label; do not choose a random device.",
+        "targets": []
+      },
+      {
+        "text": "In the Windows direct label picker, check Printer is set to label mode. Only confirm this if your printer really is in label mode.",
+        "targets": [
+          "text:Printer is set to label mode."
+        ]
+      },
+      {
+        "text": "In the Windows direct label picker, use Connect & save when enabled. On other pages, wait for the chosen printer to be saved and review its status.",
+        "targets": [
+          "text:Connect & save"
+        ]
+      },
+      {
+        "text": "After saving the correct printer, open your label or receipt as appropriate, preview and manually print one test copy. Stop if output is incorrect; do not start a batch.",
+        "targets": []
+      }
+    ]
+  },
+  {
+    "id": "pc-bluetooth-ble",
+    "title": "Bluetooth Classic versus BLE compatibility",
+    "category": "Printing & connection",
+    "section": "Bluetooth",
+    "destination": "printer",
+    "aliases": [
+      "ble printer vs bluetooth classic",
+      "ble bluetooth label printer",
+      "bluetooth classic ios printer",
+      "ble printer not compatible"
+    ],
+    "steps": [
+      {
+        "text": "Power on the printer, load the correct paper, and turn on Bluetooth. The app can read the Bluetooth state on supported Android and iOS devices; on desktop check the system settings. Use only compatible printer interfaces.",
+        "targets": []
+      },
+      {
+        "text": "Bluetooth Classic and BLE are different communication interfaces, and support depends on the printer, OS and integrated protocol. Some Bluetooth Classic printers may work on Android/Windows but not iOS. Do not force an unsupported connection.",
+        "targets": []
+      },
+      {
+        "text": "Check the printer model and its supported interfaces; select only a compatible printer in PosiBook.",
+        "targets": []
+      }
+    ]
+  },
+  {
+    "id": "pc-bluetooth-paired-not-connected",
+    "title": "Printer paired but not connected",
+    "category": "Printing & connection",
+    "section": "Bluetooth",
+    "destination": "printer",
+    "aliases": [
+      "bluetooth paired not connected",
+      "printer paired but not connected",
+      "paired printer not printing",
+      "bluetooth paired printer not connected"
+    ],
+    "steps": [
+      {
+        "text": "Power on the printer, load the correct paper, and turn on Bluetooth. The app can read the Bluetooth state on supported Android and iOS devices; on desktop check the system settings. Use only compatible printer interfaces.",
+        "targets": []
+      },
+      {
+        "text": "System pairing is not the same as an active printing connection. Close competing printer apps after jobs finish and keep the printer powered on. Reconnect from PosiBook.",
+        "targets": []
+      },
+      {
+        "text": "On Windows for labels, click Select printer to open the printer picker. On the other connection pages, continue to the transport tabs if shown.",
+        "targets": [
+          "text:Select printer"
+        ]
+      },
+      {
+        "text": "Choose Bluetooth if the tab is visible. If this transport is already selected, continue.",
+        "targets": [
+          "text:Bluetooth"
+        ]
+      },
+      {
+        "text": "If the saved printer shows Reconnect, use it once when the printer is powered on. Otherwise refresh and choose the matching printer again.",
+        "targets": [
+          "text:Reconnect"
+        ]
+      },
+      {
+        "text": "Tap Refresh printers if detection has not finished. Wait for the list to update.",
+        "targets": [
+          "tooltip:Refresh printers"
+        ]
+      },
+      {
+        "text": "Select the actual printer by its matching name or model in the detected list. If several devices look alike, check the model label; do not choose a random device.",
+        "targets": []
+      },
+      {
+        "text": "In the Windows direct label picker, check Printer is set to label mode. Only confirm this if your printer really is in label mode.",
+        "targets": [
+          "text:Printer is set to label mode."
+        ]
+      },
+      {
+        "text": "In the Windows direct label picker, use Connect & save when enabled. On other pages, wait for the chosen printer to be saved and review its status.",
+        "targets": [
+          "text:Connect & save"
+        ]
+      },
+      {
+        "text": "After saving the correct printer, open your label or receipt as appropriate, preview and manually print one test copy. Stop if output is incorrect; do not start a batch.",
+        "targets": []
+      }
+    ]
+  },
+  {
+    "id": "pc-bluetooth-reconnect",
+    "title": "Reconnect saved Bluetooth printer",
+    "category": "Printing & connection",
+    "section": "Bluetooth",
+    "destination": "printer",
+    "aliases": [
+      "reconnect bluetooth printer",
+      "bluetooth saved printer reconnect",
+      "printer bluetooth disconnected reconnect"
+    ],
+    "steps": [
+      {
+        "text": "Power on the printer, load the correct paper, and turn on Bluetooth. The app can read the Bluetooth state on supported Android and iOS devices; on desktop check the system settings. Use only compatible printer interfaces.",
+        "targets": []
+      },
+      {
+        "text": "Turn on the saved printer and keep it nearby. If it was disconnected intentionally, reconnect it yourself; do not pair it again unnecessarily.",
+        "targets": []
+      },
+      {
+        "text": "On Windows for labels, click Select printer to open the printer picker. On the other connection pages, continue to the transport tabs if shown.",
+        "targets": [
+          "text:Select printer"
+        ]
+      },
+      {
+        "text": "Choose Bluetooth if the tab is visible. If this transport is already selected, continue.",
+        "targets": [
+          "text:Bluetooth"
+        ]
+      },
+      {
+        "text": "If the saved printer shows Reconnect, use it once when the printer is powered on. Otherwise refresh and choose the matching printer again.",
+        "targets": [
+          "text:Reconnect"
+        ]
+      },
+      {
+        "text": "Tap Refresh printers if detection has not finished. Wait for the list to update.",
+        "targets": [
+          "tooltip:Refresh printers"
+        ]
+      },
+      {
+        "text": "Select the actual printer by its matching name or model in the detected list. If several devices look alike, check the model label; do not choose a random device.",
+        "targets": []
+      },
+      {
+        "text": "In the Windows direct label picker, check Printer is set to label mode. Only confirm this if your printer really is in label mode.",
+        "targets": [
+          "text:Printer is set to label mode."
+        ]
+      },
+      {
+        "text": "In the Windows direct label picker, use Connect & save when enabled. On other pages, wait for the chosen printer to be saved and review its status.",
+        "targets": [
+          "text:Connect & save"
+        ]
+      },
+      {
+        "text": "After saving the correct printer, open your label or receipt as appropriate, preview and manually print one test copy. Stop if output is incorrect; do not start a batch.",
+        "targets": []
+      }
+    ]
+  },
+  {
+    "id": "pc-bluetooth-disconnect",
+    "title": "Disconnect Bluetooth printer safely",
+    "category": "Printing & connection",
+    "section": "Bluetooth",
+    "destination": "printer",
+    "aliases": [
+      "disconnect bluetooth printer",
+      "unpair bluetooth printer from app",
+      "pause bluetooth printer",
+      "bluetooth printer disconnect kaise kare"
+    ],
+    "steps": [
+      {
+        "text": "Power on the printer, load the correct paper, and turn on Bluetooth. The app can read the Bluetooth state on supported Android and iOS devices; on desktop check the system settings. Use only compatible printer interfaces.",
+        "targets": []
+      },
+      {
+        "text": "Wait for all print jobs to complete. Disconnect in PosiBook when available; removing the system pairing is a separate action and usually not needed.",
+        "targets": []
+      },
+      {
+        "text": "On Windows for labels, click Select printer to open the printer picker. On the other connection pages, continue to the transport tabs if shown.",
+        "targets": [
+          "text:Select printer"
+        ]
+      },
+      {
+        "text": "Choose Bluetooth if the tab is visible. If this transport is already selected, continue.",
+        "targets": [
+          "text:Bluetooth"
+        ]
+      },
+      {
+        "text": "Wait until every print job finishes. If the actual saved Bluetooth printer shows Disconnect, tap it to pause that connection. The saved printer can be retained.",
+        "targets": [
+          "text:Disconnect"
+        ]
+      },
+      {
+        "text": "On Mac, or when Disconnect is not offered, use system Bluetooth settings only if necessary after checking no jobs are running.",
+        "targets": []
+      }
+    ]
+  },
+  {
+    "id": "pc-bluetooth-switch",
+    "title": "Switch from USB to Bluetooth printer",
+    "category": "Printing & connection",
+    "section": "Bluetooth",
+    "destination": "printer",
+    "aliases": [
+      "switch usb to bluetooth",
+      "change usb printer to bluetooth",
+      "use bluetooth instead of usb",
+      "usb se bluetooth printer"
+    ],
+    "steps": [
+      {
+        "text": "Power on the printer, load the correct paper, and turn on Bluetooth. The app can read the Bluetooth state on supported Android and iOS devices; on desktop check the system settings. Use only compatible printer interfaces.",
+        "targets": []
+      },
+      {
+        "text": "Finish all active jobs. Verify the selected printer supports Bluetooth and enable the radio. Select the Bluetooth transport; save the correct device only.",
+        "targets": []
+      },
+      {
+        "text": "On Windows for labels, click Select printer to open the printer picker. On the other connection pages, continue to the transport tabs if shown.",
+        "targets": [
+          "text:Select printer"
+        ]
+      },
+      {
+        "text": "Choose Bluetooth if the tab is visible. If this transport is already selected, continue.",
+        "targets": [
+          "text:Bluetooth"
+        ]
+      },
+      {
+        "text": "Tap Refresh printers if detection has not finished. Wait for the list to update.",
+        "targets": [
+          "tooltip:Refresh printers"
+        ]
+      },
+      {
+        "text": "Select the actual printer by its matching name or model in the detected list. If several devices look alike, check the model label; do not choose a random device.",
+        "targets": []
+      },
+      {
+        "text": "In the Windows direct label picker, check Printer is set to label mode. Only confirm this if your printer really is in label mode.",
+        "targets": [
+          "text:Printer is set to label mode."
+        ]
+      },
+      {
+        "text": "In the Windows direct label picker, use Connect & save when enabled. On other pages, wait for the chosen printer to be saved and review its status.",
+        "targets": [
+          "text:Connect & save"
+        ]
+      },
+      {
+        "text": "After saving the correct printer, open your label or receipt as appropriate, preview and manually print one test copy. Stop if output is incorrect; do not start a batch.",
+        "targets": []
+      }
+    ]
+  },
+  {
+    "id": "pc-bluetooth-receipt",
+    "title": "Connect Bluetooth receipt printer for billing",
+    "category": "Printing & connection",
+    "section": "Bluetooth",
+    "destination": "printer",
+    "aliases": [
+      "connect bluetooth receipt printer",
+      "bluetooth billing printer",
+      "posibook billing bluetooth printer",
+      "bluetooth pos receipt printer",
+      "connect KP307 via Bluetooth",
+      "KP307 Bluetooth connection",
+      "connect PSF-588 via Bluetooth",
+      "PSF-588 Bluetooth connection",
+      "connect SRS-588 via Bluetooth",
+      "SRS-588 Bluetooth connection"
+    ],
+    "steps": [
+      {
+        "text": "Power on the printer, load the correct paper, and turn on Bluetooth. The app can read the Bluetooth state on supported Android and iOS devices; on desktop check the system settings. Use only compatible printer interfaces.",
+        "targets": []
+      },
+      {
+        "text": "Switch on a receipt-capable printer and load receipt paper. Check receipt protocol support, then use the billing printer assignment.",
+        "targets": []
+      },
+      {
+        "text": "On Windows for labels, click Select printer to open the printer picker. On the other connection pages, continue to the transport tabs if shown.",
+        "targets": []
+      },
+      {
+        "text": "Choose Bluetooth if the tab is visible. If this transport is already selected, continue.",
+        "targets": [
+          "text:Bluetooth"
+        ]
+      },
+      {
+        "text": "Tap Refresh printers if detection has not finished. Wait for the list to update.",
+        "targets": [
+          "tooltip:Refresh printers"
+        ]
+      },
+      {
+        "text": "Select the actual printer by its matching name or model in the detected list. If several devices look alike, check the model label; do not choose a random device.",
+        "targets": []
+      },
+      {
+        "text": "Wait for the selected billing printer to be saved. Verify the receipt printer assignment; do not replace another saved printer by mistake.",
+        "targets": []
+      },
+      {
+        "text": "After saving the correct printer, open your label or receipt as appropriate, preview and manually print one test copy. Stop if output is incorrect; do not start a batch.",
+        "targets": []
+      }
+    ]
+  },
+  {
+    "id": "pc-bluetooth-shared",
+    "title": "Use same compatible Bluetooth printer for labels and billing",
+    "category": "Printing & connection",
+    "section": "Bluetooth",
+    "destination": "printer",
+    "aliases": [
+      "same bluetooth printer label billing",
+      "bluetooth dual mode printer label receipt",
+      "share bluetooth label printer billing",
+      "one bluetooth printer labels bills"
+    ],
+    "steps": [
+      {
+        "text": "Power on the printer, load the correct paper, and turn on Bluetooth. The app can read the Bluetooth state on supported Android and iOS devices; on desktop check the system settings. Use only compatible printer interfaces.",
+        "targets": []
+      },
+      {
+        "text": "Only share a printer if it supports both label and receipt output. Check the correct paper and printer mode for each job. Do not change the saved label assignment blindly.",
+        "targets": []
+      },
+      {
+        "text": "On Windows for labels, click Select printer to open the printer picker. On the other connection pages, continue to the transport tabs if shown.",
+        "targets": []
+      },
+      {
+        "text": "Choose Bluetooth if the tab is visible. If this transport is already selected, continue.",
+        "targets": [
+          "text:Bluetooth"
+        ]
+      },
+      {
+        "text": "Tap Refresh printers if detection has not finished. Wait for the list to update.",
+        "targets": [
+          "tooltip:Refresh printers"
+        ]
+      },
+      {
+        "text": "Record the visible connection error or state; share only the printer model and error with support. Do not share private account data.",
+        "targets": []
+      },
+      {
+        "text": "If Use your label printer is offered, tap Use and confirm receipt compatibility and paper mode.",
+        "targets": [
+          "text:Use"
+        ]
+      },
+      {
+        "text": "After saving the correct printer, open your label or receipt as appropriate, preview and manually print one test copy. Stop if output is incorrect; do not start a batch.",
+        "targets": []
+      }
+    ]
+  },
+  {
+    "id": "pc-bluetooth-drops",
+    "title": "Bluetooth printer disconnects repeatedly",
+    "category": "Printing & connection",
+    "section": "Bluetooth",
+    "destination": "printer",
+    "aliases": [
+      "bluetooth printer keeps disconnecting",
+      "bluetooth printer connection drops",
+      "bluetooth printing disconnect again",
+      "bluetooth baar baar disconnect"
+    ],
+    "steps": [
+      {
+        "text": "Power on the printer, load the correct paper, and turn on Bluetooth. The app can read the Bluetooth state on supported Android and iOS devices; on desktop check the system settings. Use only compatible printer interfaces.",
+        "targets": []
+      },
+      {
+        "text": "Stay close to the printer, charge or power it as recommended, and close other apps that may be holding the same printer connection. Check interference and avoid moving away during printing.",
+        "targets": []
+      },
+      {
+        "text": "On Windows for labels, click Select printer to open the printer picker. On the other connection pages, continue to the transport tabs if shown.",
+        "targets": [
+          "text:Select printer"
+        ]
+      },
+      {
+        "text": "Choose Bluetooth if the tab is visible. If this transport is already selected, continue.",
+        "targets": [
+          "text:Bluetooth"
+        ]
+      },
+      {
+        "text": "Tap Refresh printers if detection has not finished. Wait for the list to update.",
+        "targets": [
+          "tooltip:Refresh printers"
+        ]
+      },
+      {
+        "text": "Record the visible connection error or state; share only the printer model and error with support. Do not share private account data.",
+        "targets": []
+      }
+    ]
+  },
+  {
+    "id": "pc-bluetooth-slow",
+    "title": "Bluetooth printer takes too long to connect",
+    "category": "Printing & connection",
+    "section": "Bluetooth",
+    "destination": "printer",
+    "aliases": [
+      "bluetooth printer slow connecting",
+      "bluetooth connection timeout printer",
+      "printer connecting stuck bluetooth",
+      "bluetooth printer timeout"
+    ],
+    "steps": [
+      {
+        "text": "Power on the printer, load the correct paper, and turn on Bluetooth. The app can read the Bluetooth state on supported Android and iOS devices; on desktop check the system settings. Use only compatible printer interfaces.",
+        "targets": []
+      },
+      {
+        "text": "Wait for active scans to complete; do not repeatedly tap Connect. Check power and Bluetooth settings. Restart the printer only after ongoing jobs finish.",
+        "targets": []
+      },
+      {
+        "text": "On Windows for labels, click Select printer to open the printer picker. On the other connection pages, continue to the transport tabs if shown.",
+        "targets": [
+          "text:Select printer"
+        ]
+      },
+      {
+        "text": "Choose Bluetooth if the tab is visible. If this transport is already selected, continue.",
+        "targets": [
+          "text:Bluetooth"
+        ]
+      },
+      {
+        "text": "If the saved printer shows Reconnect, use it once when the printer is powered on. Otherwise refresh and choose the matching printer again.",
+        "targets": [
+          "text:Reconnect"
+        ]
+      },
+      {
+        "text": "Tap Refresh printers if detection has not finished. Wait for the list to update.",
+        "targets": [
+          "tooltip:Refresh printers"
+        ]
+      },
+      {
+        "text": "Select the actual printer by its matching name or model in the detected list. If several devices look alike, check the model label; do not choose a random device.",
+        "targets": []
+      },
+      {
+        "text": "In the Windows direct label picker, check Printer is set to label mode. Only confirm this if your printer really is in label mode.",
+        "targets": [
+          "text:Printer is set to label mode."
+        ]
+      },
+      {
+        "text": "In the Windows direct label picker, use Connect & save when enabled. On other pages, wait for the chosen printer to be saved and review its status.",
+        "targets": [
+          "text:Connect & save"
+        ]
+      },
+      {
+        "text": "After saving the correct printer, open your label or receipt as appropriate, preview and manually print one test copy. Stop if output is incorrect; do not start a batch.",
+        "targets": []
+      }
+    ]
+  },
+  {
+    "id": "pc-bluetooth-another-device",
+    "title": "Bluetooth printer already connected to another device",
+    "category": "Printing & connection",
+    "section": "Bluetooth",
+    "destination": "printer",
+    "aliases": [
+      "bluetooth printer connected other phone",
+      "printer connected to another device",
+      "bluetooth printer busy other device",
+      "bluetooth printer paired another phone"
+    ],
+    "steps": [
+      {
+        "text": "Power on the printer, load the correct paper, and turn on Bluetooth. The app can read the Bluetooth state on supported Android and iOS devices; on desktop check the system settings. Use only compatible printer interfaces.",
+        "targets": []
+      },
+      {
+        "text": "If your model supports only one active host, finish jobs on the other phone/computer and disconnect it there. Then return to this device and refresh.",
+        "targets": []
+      },
+      {
+        "text": "On Windows for labels, click Select printer to open the printer picker. On the other connection pages, continue to the transport tabs if shown.",
+        "targets": [
+          "text:Select printer"
+        ]
+      },
+      {
+        "text": "Choose Bluetooth if the tab is visible. If this transport is already selected, continue.",
+        "targets": [
+          "text:Bluetooth"
+        ]
+      },
+      {
+        "text": "Tap Refresh printers if detection has not finished. Wait for the list to update.",
+        "targets": [
+          "tooltip:Refresh printers"
+        ]
+      },
+      {
+        "text": "Select the actual printer by its matching name or model in the detected list. If several devices look alike, check the model label; do not choose a random device.",
+        "targets": []
+      },
+      {
+        "text": "In the Windows direct label picker, check Printer is set to label mode. Only confirm this if your printer really is in label mode.",
+        "targets": [
+          "text:Printer is set to label mode."
+        ]
+      },
+      {
+        "text": "In the Windows direct label picker, use Connect & save when enabled. On other pages, wait for the chosen printer to be saved and review its status.",
+        "targets": [
+          "text:Connect & save"
+        ]
+      },
+      {
+        "text": "After saving the correct printer, open your label or receipt as appropriate, preview and manually print one test copy. Stop if output is incorrect; do not start a batch.",
+        "targets": []
+      }
+    ]
+  },
+  {
+    "id": "pc-bluetooth-wrong-printer",
+    "title": "Multiple nearby Bluetooth printers: select the right one",
+    "category": "Printing & connection",
+    "section": "Bluetooth",
+    "destination": "printer",
+    "aliases": [
+      "wrong bluetooth printer selected",
+      "multiple bluetooth printers same name",
+      "two bluetooth printers nearby",
+      "choose bluetooth printer model"
+    ],
+    "steps": [
+      {
+        "text": "Power on the printer, load the correct paper, and turn on Bluetooth. The app can read the Bluetooth state on supported Android and iOS devices; on desktop check the system settings. Use only compatible printer interfaces.",
+        "targets": []
+      },
+      {
+        "text": "Check the exact model/label and known pairing before selecting. If identical devices are nearby, power off unused ones only when their jobs have finished. Do not choose a random nearby device.",
+        "targets": []
+      },
+      {
+        "text": "On Windows for labels, click Select printer to open the printer picker. On the other connection pages, continue to the transport tabs if shown.",
+        "targets": [
+          "text:Select printer"
+        ]
+      },
+      {
+        "text": "Choose Bluetooth if the tab is visible. If this transport is already selected, continue.",
+        "targets": [
+          "text:Bluetooth"
+        ]
+      },
+      {
+        "text": "Tap Refresh printers if detection has not finished. Wait for the list to update.",
+        "targets": [
+          "tooltip:Refresh printers"
+        ]
+      },
+      {
+        "text": "Select the actual printer by its matching name or model in the detected list. If several devices look alike, check the model label; do not choose a random device.",
+        "targets": []
+      },
+      {
+        "text": "In the Windows direct label picker, check Printer is set to label mode. Only confirm this if your printer really is in label mode.",
+        "targets": [
+          "text:Printer is set to label mode."
+        ]
+      },
+      {
+        "text": "In the Windows direct label picker, use Connect & save when enabled. On other pages, wait for the chosen printer to be saved and review its status.",
+        "targets": [
+          "text:Connect & save"
+        ]
+      },
+      {
+        "text": "After saving the correct printer, open your label or receipt as appropriate, preview and manually print one test copy. Stop if output is incorrect; do not start a batch.",
+        "targets": []
+      }
+    ]
+  },
+  {
+    "id": "pc-bluetooth-garbage",
+    "title": "Bluetooth printer prints strange characters",
+    "category": "Printing & connection",
+    "section": "Bluetooth",
+    "destination": "printer",
+    "aliases": [
+      "bluetooth printer garbage characters",
+      "bluetooth random symbols print",
+      "bluetooth printer gibberish",
+      "bluetooth wrong printer command"
+    ],
+    "steps": [
+      {
+        "text": "Power on the printer, load the correct paper, and turn on Bluetooth. The app can read the Bluetooth state on supported Android and iOS devices; on desktop check the system settings. Use only compatible printer interfaces.",
+        "targets": []
+      },
+      {
+        "text": "Stop repeated jobs. A wrong protocol, unsupported driver or incorrect label/receipt mode can cause garbage output. Confirm the exact model and mode before testing a single copy.",
+        "targets": []
+      },
+      {
+        "text": "On Windows for labels, click Select printer to open the printer picker. On the other connection pages, continue to the transport tabs if shown.",
+        "targets": [
+          "text:Select printer"
+        ]
+      },
+      {
+        "text": "Choose Bluetooth if the tab is visible. If this transport is already selected, continue.",
+        "targets": [
+          "text:Bluetooth"
+        ]
+      },
+      {
+        "text": "Tap Refresh printers if detection has not finished. Wait for the list to update.",
+        "targets": [
+          "tooltip:Refresh printers"
+        ]
+      },
+      {
+        "text": "Record the visible connection error or state; share only the printer model and error with support. Do not share private account data.",
+        "targets": []
+      }
+    ]
+  },
+  {
+    "id": "pc-bluetooth-copies",
+    "title": "Bluetooth printing stops during multiple copies",
+    "category": "Printing & connection",
+    "section": "Bluetooth",
+    "destination": "printer",
+    "aliases": [
+      "bluetooth printer stops after one copy",
+      "bluetooth batch print interrupted",
+      "bluetooth multiple copies not printing",
+      "bluetooth printing stops mid batch"
+    ],
+    "steps": [
+      {
+        "text": "Power on the printer, load the correct paper, and turn on Bluetooth. The app can read the Bluetooth state on supported Android and iOS devices; on desktop check the system settings. Use only compatible printer interfaces.",
+        "targets": []
+      },
+      {
+        "text": "Pause the batch, count printed copies, check connection and remaining stock. Test one copy first. Retry only the unfinished quantity, not the entire batch.",
+        "targets": []
+      },
+      {
+        "text": "On Windows for labels, click Select printer to open the printer picker. On the other connection pages, continue to the transport tabs if shown.",
+        "targets": [
+          "text:Select printer"
+        ]
+      },
+      {
+        "text": "Choose Bluetooth if the tab is visible. If this transport is already selected, continue.",
+        "targets": [
+          "text:Bluetooth"
+        ]
+      },
+      {
+        "text": "Tap Refresh printers if detection has not finished. Wait for the list to update.",
+        "targets": [
+          "tooltip:Refresh printers"
+        ]
+      },
+      {
+        "text": "Record the visible connection error or state; share only the printer model and error with support. Do not share private account data.",
+        "targets": []
+      }
+    ]
+  },
+  {
+    "id": "pc-bluetooth-saved-off",
+    "title": "Printer switched off but still says connected",
+    "category": "Printing & connection",
+    "section": "Bluetooth",
+    "destination": "printer",
+    "aliases": [
+      "bluetooth printer off shows connected",
+      "printer power off but connected",
+      "bluetooth connected status wrong",
+      "printer switched off connected"
+    ],
+    "steps": [
+      {
+        "text": "Power on the printer, load the correct paper, and turn on Bluetooth. The app can read the Bluetooth state on supported Android and iOS devices; on desktop check the system settings. Use only compatible printer interfaces.",
+        "targets": []
+      },
+      {
+        "text": "Do not trust a stale screen status as proof of a live connection. Check the printer’s physical power; wait for the app status to refresh. Avoid sending new jobs until it is ready.",
+        "targets": []
+      },
+      {
+        "text": "On Windows for labels, click Select printer to open the printer picker. On the other connection pages, continue to the transport tabs if shown.",
+        "targets": [
+          "text:Select printer"
+        ]
+      },
+      {
+        "text": "Choose Bluetooth if the tab is visible. If this transport is already selected, continue.",
+        "targets": [
+          "text:Bluetooth"
+        ]
+      },
+      {
+        "text": "Tap Refresh printers if detection has not finished. Wait for the list to update.",
+        "targets": [
+          "tooltip:Refresh printers"
+        ]
+      },
+      {
+        "text": "Record the visible connection error or state; share only the printer model and error with support. Do not share private account data.",
+        "targets": []
+      },
+      {
+        "text": "Reconnect after power is restored and manually verify one print.",
+        "targets": []
+      }
+    ]
+  }
+]

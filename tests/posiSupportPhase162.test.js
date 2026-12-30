@@ -5,7 +5,7 @@ const {catalogue,byId,selectCandidates,validateAnswer,prompt}=require('../posi-s
 test('260 additional Quick Billing topics use actual allowlisted control selectors',()=>{
   const added=catalogue.filter(a=>a.id.startsWith('qb-'));
   assert.equal(added.length,260);
-  assert.equal(catalogue.length,549);
+  assert.equal(catalogue.filter(a=>!a.id.startsWith('pc-')).length,549);
   assert.equal(new Set(catalogue.map(a=>a.id)).size,catalogue.length);
   assert.equal(new Set(added.map(a=>a.section)).size,21);
   assert.ok(added.every(a=>a.destination==='billing'&&a.category==='Quick Billing'&&a.steps.some(s=>s.targets.length)));
