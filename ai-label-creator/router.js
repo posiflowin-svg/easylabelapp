@@ -144,8 +144,8 @@ router.post('/generate',wrap(async(req,res)=>{
     d.fail(409,'AI_BUSY','Another AI design request is in progress. Please wait.');
   }
   try{
-    const generated=await provider.generateJson({prompt:d.makePrompt(input,prior)});
-    const design=d.build(generated.json,input,prior);
+    const generated=await require('./premium-engine').generate(input,prior,{legacyProvider:provider});
+    const design=generated.design;
     const output=await commit({req:input,user,job:entry,design,model:generated.model,usage:generated.usage,started});
     return res.json({success:true,state:'success',...output});
   }catch(err){

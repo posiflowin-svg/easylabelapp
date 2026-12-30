@@ -83,8 +83,8 @@ router.post('/generate',wrap(async(req,res)=>{
   }
   const match={_id:cfg.key,'active.id':id,['jobs.'+id+'.state']:'pending'};
   try{
-    const got=await provider.generateJson({prompt:d.makePrompt(input,prior)});
-    const result=d.build(got.json,input,prior);
+    const got=await require('./premium-engine').generate(input,prior,{legacyProvider:provider});
+    const result=got.design;
     const done=await c.updateOne(match,{$set:{active:null,['jobs.'+id+'.state']:'success',['jobs.'+id+'.result']:result}});
     if(done.modifiedCount!==1)d.fail(409,'REQUEST_EXPIRED','The private test request expired.');
   }catch(err){
