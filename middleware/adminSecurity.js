@@ -25,6 +25,8 @@ function apiPolicy(req,res,next) {
    if(allowed || (m==='GET'&&['/api/order/getById','/api/order/getOrdersByPhone'].includes(p))) return next();
    return requireAdmin(req,res,next);
  }
+ // Phase 164B: creator endpoints verify their own bearer session or private test code.
+ if(m==='GET' && /^\/api\/ai\/label-creator\/(?:test\/)?(?:balance|jobs\/[a-f0-9]{32})$/.test(p)) return next();
  if(starts('/api/ai') && m==='GET') return requireAdmin(req,res,next);
  if(starts('/api/walletuser') || starts('/api/wallettransaction') || p==='/api/import-users') return requireAdmin(req,res,next);
  if(starts('/api/appversion')) return (m==='GET'&&p==='/api/appversion/latest')?next():requireAdmin(req,res,next);
