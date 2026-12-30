@@ -4,7 +4,7 @@ const {Schema}=mongoose;
 const model=(name,s)=>mongoose.models[name]||mongoose.model(name,s);
 const challengeSchema=new Schema({
   phone:{type:String,required:true,unique:true},challengeId:{type:String,required:true,unique:true},
-  otpHash:String,state:String,attempts:Number,registrationHash:String,
+  otpHash:String,widgetRequestId:String,state:String,attempts:Number,registrationHash:String,
   expiresAt:Date,nextSendAt:Date,deleteAt:Date
 },{collection:'easy_label_account_otp'});
 challengeSchema.index({deleteAt:1},{expireAfterSeconds:0});

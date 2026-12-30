@@ -63,8 +63,15 @@ async function verifyOtp(challengeId,code,ip,registration){
   const attempt=await Challenge.findOneAndUpdate({challengeId,state:'sent',expiresAt:{$gt:new Date()},attempts:{$lt:5}},{$inc:{attempts:1}},{new:true}).lean();
   d.check(attempt,400,'OTP expired or too many attempts. Request a new OTP.');
   d.check(d.equal(attempt.otpHash,d.digest(challengeId,code)),400,'Incorrect OTP. Please try again.');
+  return completeVerifiedOtp(challengeId,registration);
+}
+// Internal transaction only: callers must establish OTP proof first.
+// Stage-only widget path uses a distinct state and binds the verified phone.
+async function completeVerifiedOtp(challengeId,registration,widgetPhone){
+  const filter={challengeId,state:widgetPhone===undefined?'sent':'widget_verifying',expiresAt:{$gt:new Date()}};
+  if(widgetPhone!==undefined)filter.phone=d.phoneNumber(widgetPhone);
   return transaction(async s=>{
-    const row=await Challenge.findOneAndUpdate({challengeId,state:'sent',expiresAt:{$gt:new Date()}},{$set:{state:'verified'},$unset:{otpHash:1}},{new:true,session:s});
+    const row=await Challenge.findOneAndUpdate(filter,{$set:{state:'verified'},$unset:{otpHash:1,widgetRequestId:1}},{new:true,session:s});
     d.check(row,409,'OTP already used or expired. Request a new OTP.');
     const {user,claim}=await findLegacy(row.phone,s);
     if(user){
@@ -201,4 +208,4 @@ async function updateBusiness(token,body){
   d.check(u,401,invalid);
   return {profile:d.profile(u,p.phone)};
 }
-module.exports={provisional,linkRegistration,updateBusiness,requestOtp,verifyOtp,register,refresh,revokeSession,authenticate,updateProfile,requestDeletion,findLegacy,bind};
+module.exports={provisional,linkRegistration,updateBusiness,requestOtp,verifyOtp,register,refresh,revokeSession,authenticate,updateProfile,requestDeletion,findLegacy,bind,completeVerifiedOtp,rate};
